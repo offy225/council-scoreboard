@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-11-29T03:28:07Z",
-  "scored": 288,
-  "won": 175,
+  "updated_at": "2026-11-29T03:58:07Z",
+  "scored": 289,
+  "won": 176,
   "lost": 113,
-  "win_rate": 0.6076388888888888,
-  "brier": 0.2354,
-  "log_loss": 0.6634,
+  "win_rate": 0.6089965397923875,
+  "brier": 0.2348,
+  "log_loss": 0.6623,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 260,
-      "won": 156,
+      "scored": 261,
+      "won": 157,
       "lost": 104,
-      "win_rate": 0.6,
-      "brier": 0.2365
+      "win_rate": 0.6015325670498084,
+      "brier": 0.2359
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3176,17 +3176,68 @@
       "result": "LOST",
       "price": 0.815,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-11-28",
+      "game": "PHI at HOU",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "HOU",
+      "prob": 0.7079,
+      "final": "HOU 131 \u00b7 PHI 93",
+      "result": "WON",
+      "price": 0.78,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
     {
-      "game": "PHI at HOU",
-      "pick": "HOU",
-      "prob": 0.7079,
+      "game": "WSH at CHA",
+      "pick": "CHA",
+      "prob": 0.55,
       "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.78,
-      "price_source": "reference"
+      "status": "OPEN"
+    },
+    {
+      "game": "DEN at DET",
+      "pick": "DET",
+      "prob": 0.6138,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "OKC at BKN",
+      "pick": "OKC",
+      "prob": 0.8933,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "LAL at HOU",
+      "pick": "HOU",
+      "prob": 0.649,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "BOS at DAL",
+      "pick": "BOS",
+      "prob": 0.7378,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "SA at MIL",
+      "pick": "SA",
+      "prob": 0.6165,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "NO at SAC",
+      "pick": "NO",
+      "prob": 0.6586,
+      "stake": 50.0,
+      "status": "OPEN"
     }
   ],
   "settled_bets": [
@@ -6282,32 +6333,43 @@
       "price": 0.815,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-11-28",
+      "game": "PHI at HOU",
+      "pick": "HOU",
+      "prob": 0.7079,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.78,
+      "price_source": "reference",
+      "profit": 14.1
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -251.85,
-    "total_won": 4748.15,
+    "balance": -237.75,
+    "total_won": 4762.25,
     "total_lost": 5050.0,
-    "settled_count": 263,
-    "ref_priced_count": 263
+    "settled_count": 264,
+    "ref_priced_count": 264
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "3/50",
-    "scored": 3,
-    "won": 1,
+    "progress": "4/50",
+    "scored": 4,
+    "won": 2,
     "lost": 2,
-    "win_rate": 0.3333,
-    "net": -62.28,
-    "per_bet": -20.76,
-    "net_ex_top": -100.0,
-    "control_per_bet": -28.07,
+    "win_rate": 0.5,
+    "net": -48.18,
+    "per_bet": -12.04,
+    "net_ex_top": -85.9,
+    "control_per_bet": -19.64,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 1,
-    "updated_at": "2026-11-29T03:28:22.690442+00:00"
+    "open_eligible": 0,
+    "updated_at": "2026-11-29T03:58:26.349093+00:00"
   }
 }
