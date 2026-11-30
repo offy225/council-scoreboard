@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:38:06Z",
+  "updated_at": "2026-11-30T03:57:00Z",
   "scored": 289,
   "won": 176,
   "lost": 113,
@@ -3238,6 +3238,62 @@
       "prob": 0.6586,
       "stake": 50.0,
       "status": "OPEN"
+    },
+    {
+      "game": "IND at CLE",
+      "pick": "CLE",
+      "prob": 0.761,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "MEM at PHI",
+      "pick": "PHI",
+      "prob": 0.5692,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "ATL at MIA",
+      "pick": "MIA",
+      "prob": 0.6132,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "NY at CHI",
+      "pick": "NY",
+      "prob": 0.563,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "TOR at HOU",
+      "pick": "HOU",
+      "prob": 0.691,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "LAC at PHX",
+      "pick": "LAC",
+      "prob": 0.5013,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "UTAH at GS",
+      "pick": "GS",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "status": "OPEN"
+    },
+    {
+      "game": "MIN at POR",
+      "pick": "MIN",
+      "prob": 0.5233,
+      "stake": 50.0,
+      "status": "OPEN"
     }
   ],
   "settled_bets": [
@@ -6370,6 +6426,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-11-29T13:38:25.132875+00:00"
+    "updated_at": "2026-11-30T03:57:21.652130+00:00"
   }
 }
