@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-11-30T13:39:27Z",
-  "scored": 289,
-  "won": 176,
+  "updated_at": "2026-12-01T02:28:12Z",
+  "scored": 291,
+  "won": 178,
   "lost": 113,
-  "win_rate": 0.6089965397923875,
-  "brier": 0.2348,
-  "log_loss": 0.6623,
+  "win_rate": 0.6116838487972509,
+  "brier": 0.2344,
+  "log_loss": 0.6615,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 261,
-      "won": 157,
+      "scored": 263,
+      "won": 159,
       "lost": 104,
-      "win_rate": 0.6015325670498084,
-      "brier": 0.2359
+      "win_rate": 0.6045627376425855,
+      "brier": 0.2354
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3187,23 +3187,29 @@
       "result": "WON",
       "price": 0.78,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-11-30",
+      "game": "WSH at CHA",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "CHA",
+      "prob": 0.55,
+      "final": "CHA 115 \u00b7 WSH 103",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-11-30",
+      "game": "DEN at DET",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "DET",
+      "prob": 0.6138,
+      "final": "DET 112 \u00b7 DEN 99",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
   "open_bets": [
-    {
-      "game": "WSH at CHA",
-      "pick": "CHA",
-      "prob": 0.55,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
-    {
-      "game": "DEN at DET",
-      "pick": "DET",
-      "prob": 0.6138,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "OKC at BKN",
       "pick": "OKC",
@@ -6400,6 +6406,22 @@
       "price": 0.78,
       "price_source": "reference",
       "profit": 14.1
+    },
+    {
+      "date": "2026-11-30",
+      "game": "WSH at CHA",
+      "pick": "CHA",
+      "prob": 0.55,
+      "stake": 50.0,
+      "result": "WON"
+    },
+    {
+      "date": "2026-11-30",
+      "game": "DEN at DET",
+      "pick": "DET",
+      "prob": 0.6138,
+      "stake": 50.0,
+      "result": "WON"
     }
   ],
   "wallet": {
@@ -6426,6 +6448,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-11-30T13:39:49.533650+00:00"
+    "updated_at": "2026-12-01T02:28:40.023824+00:00"
   }
 }
