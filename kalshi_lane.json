@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-01T03:28:22Z",
-  "scored": 294,
-  "won": 180,
+  "updated_at": "2026-12-01T03:43:08Z",
+  "scored": 295,
+  "won": 181,
   "lost": 114,
-  "win_rate": 0.6122448979591837,
-  "brier": 0.2338,
-  "log_loss": 0.6598,
+  "win_rate": 0.6135593220338983,
+  "brier": 0.2332,
+  "log_loss": 0.6586,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 266,
-      "won": 161,
+      "scored": 267,
+      "won": 162,
       "lost": 105,
-      "win_rate": 0.6052631578947368,
-      "brier": 0.2347
+      "win_rate": 0.6067415730337079,
+      "brier": 0.2341
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3230,6 +3230,16 @@
     },
     {
       "date": "2026-11-30",
+      "game": "BOS at DAL",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "BOS",
+      "prob": 0.7378,
+      "final": "DAL 101 \u00b7 BOS 125",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-11-30",
       "game": "SA at MIL",
       "model": "NBA v3.2 + PLATT",
       "pick": "SA",
@@ -3240,13 +3250,6 @@
     }
   ],
   "open_bets": [
-    {
-      "game": "BOS at DAL",
-      "pick": "BOS",
-      "prob": 0.7378,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "NO at SAC",
       "pick": "NO",
@@ -6450,6 +6453,14 @@
     },
     {
       "date": "2026-11-30",
+      "game": "BOS at DAL",
+      "pick": "BOS",
+      "prob": 0.7378,
+      "stake": 50.0,
+      "result": "WON"
+    },
+    {
+      "date": "2026-11-30",
       "game": "SA at MIL",
       "pick": "SA",
       "prob": 0.6165,
@@ -6481,6 +6492,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-12-01T03:28:43.697121+00:00"
+    "updated_at": "2026-12-01T03:43:31.116504+00:00"
   }
 }
