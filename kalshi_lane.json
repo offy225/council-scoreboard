@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-01T02:28:12Z",
-  "scored": 291,
-  "won": 178,
+  "updated_at": "2026-12-01T02:58:42Z",
+  "scored": 292,
+  "won": 179,
   "lost": 113,
-  "win_rate": 0.6116838487972509,
-  "brier": 0.2344,
-  "log_loss": 0.6615,
+  "win_rate": 0.613013698630137,
+  "brier": 0.2337,
+  "log_loss": 0.6596,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 263,
-      "won": 159,
+      "scored": 264,
+      "won": 160,
       "lost": 104,
-      "win_rate": 0.6045627376425855,
-      "brier": 0.2354
+      "win_rate": 0.6060606060606061,
+      "brier": 0.2346
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3207,16 +3207,19 @@
       "final": "DET 112 \u00b7 DEN 99",
       "result": "WON",
       "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-11-30",
+      "game": "OKC at BKN",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "OKC",
+      "prob": 0.8933,
+      "final": "BKN 101 \u00b7 OKC 109",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
   "open_bets": [
-    {
-      "game": "OKC at BKN",
-      "pick": "OKC",
-      "prob": 0.8933,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "LAL at HOU",
       "pick": "HOU",
@@ -6422,6 +6425,14 @@
       "prob": 0.6138,
       "stake": 50.0,
       "result": "WON"
+    },
+    {
+      "date": "2026-11-30",
+      "game": "OKC at BKN",
+      "pick": "OKC",
+      "prob": 0.8933,
+      "stake": 50.0,
+      "result": "WON"
     }
   ],
   "wallet": {
@@ -6448,6 +6459,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-12-01T02:28:40.023824+00:00"
+    "updated_at": "2026-12-01T02:59:09.504777+00:00"
   }
 }
