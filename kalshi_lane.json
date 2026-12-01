@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-01T03:58:54Z",
-  "scored": 295,
-  "won": 181,
+  "updated_at": "2026-12-01T05:43:04Z",
+  "scored": 296,
+  "won": 182,
   "lost": 114,
-  "win_rate": 0.6135593220338983,
-  "brier": 0.2332,
-  "log_loss": 0.6586,
+  "win_rate": 0.6148648648648649,
+  "brier": 0.2328,
+  "log_loss": 0.6578,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 267,
-      "won": 162,
+      "scored": 268,
+      "won": 163,
       "lost": 105,
-      "win_rate": 0.6067415730337079,
-      "brier": 0.2341
+      "win_rate": 0.6082089552238806,
+      "brier": 0.2336
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3247,16 +3247,19 @@
       "final": "MIL 132 \u00b7 SA 125",
       "result": "LOST",
       "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-11-30",
+      "game": "NO at SAC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "NO",
+      "prob": 0.6586,
+      "final": "SAC 105 \u00b7 NO 113",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
   "open_bets": [
-    {
-      "game": "NO at SAC",
-      "pick": "NO",
-      "prob": 0.6586,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "IND at CLE",
       "pick": "CLE",
@@ -6466,6 +6469,14 @@
       "prob": 0.6165,
       "stake": 50.0,
       "result": "LOST"
+    },
+    {
+      "date": "2026-11-30",
+      "game": "NO at SAC",
+      "pick": "NO",
+      "prob": 0.6586,
+      "stake": 50.0,
+      "result": "WON"
     }
   ],
   "wallet": {
@@ -6492,6 +6503,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-12-01T03:59:16.564307+00:00"
+    "updated_at": "2026-12-01T05:43:28.505845+00:00"
   }
 }
