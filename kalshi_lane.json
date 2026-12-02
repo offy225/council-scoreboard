@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-02T03:58:23Z",
-  "scored": 300,
-  "won": 184,
+  "updated_at": "2026-12-02T04:12:59Z",
+  "scored": 301,
+  "won": 185,
   "lost": 116,
-  "win_rate": 0.6133333333333333,
-  "brier": 0.2338,
-  "log_loss": 0.6601,
+  "win_rate": 0.6146179401993356,
+  "brier": 0.2334,
+  "log_loss": 0.6591,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 272,
-      "won": 165,
+      "scored": 273,
+      "won": 166,
       "lost": 107,
-      "win_rate": 0.6066176470588235,
-      "brier": 0.2347
+      "win_rate": 0.608058608058608,
+      "brier": 0.2342
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3297,16 +3297,19 @@
       "final": "CHI 123 \u00b7 NY 117",
       "result": "LOST",
       "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "TOR at HOU",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "HOU",
+      "prob": 0.691,
+      "final": "HOU 119 \u00b7 TOR 114",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
   "open_bets": [
-    {
-      "game": "TOR at HOU",
-      "pick": "HOU",
-      "prob": 0.691,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "LAC at PHX",
       "pick": "LAC",
@@ -6620,6 +6623,14 @@
       "prob": 0.563,
       "stake": 50.0,
       "result": "LOST"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "TOR at HOU",
+      "pick": "HOU",
+      "prob": 0.691,
+      "stake": 50.0,
+      "result": "WON"
     }
   ],
   "wallet": {
@@ -6646,6 +6657,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 10,
-    "updated_at": "2026-12-02T03:58:45.820102+00:00"
+    "updated_at": "2026-12-02T04:13:22.874847+00:00"
   }
 }
