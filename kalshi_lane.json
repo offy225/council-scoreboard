@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-02T04:12:59Z",
-  "scored": 301,
-  "won": 185,
+  "updated_at": "2026-12-02T04:43:08Z",
+  "scored": 302,
+  "won": 186,
   "lost": 116,
-  "win_rate": 0.6146179401993356,
+  "win_rate": 0.6158940397350994,
   "brier": 0.2334,
-  "log_loss": 0.6591,
+  "log_loss": 0.6592,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 273,
-      "won": 166,
+      "scored": 274,
+      "won": 167,
       "lost": 107,
-      "win_rate": 0.608058608058608,
-      "brier": 0.2342
+      "win_rate": 0.6094890510948905,
+      "brier": 0.2343
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3307,16 +3307,19 @@
       "final": "HOU 119 \u00b7 TOR 114",
       "result": "WON",
       "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "LAC at PHX",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "LAC",
+      "prob": 0.5013,
+      "final": "PHX 94 \u00b7 LAC 104",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
   "open_bets": [
-    {
-      "game": "LAC at PHX",
-      "pick": "LAC",
-      "prob": 0.5013,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "UTAH at GS",
       "pick": "GS",
@@ -6631,6 +6634,14 @@
       "prob": 0.691,
       "stake": 50.0,
       "result": "WON"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "LAC at PHX",
+      "pick": "LAC",
+      "prob": 0.5013,
+      "stake": 50.0,
+      "result": "WON"
     }
   ],
   "wallet": {
@@ -6657,6 +6668,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 10,
-    "updated_at": "2026-12-02T04:13:22.874847+00:00"
+    "updated_at": "2026-12-02T04:43:33.304207+00:00"
   }
 }
