@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-02T05:42:55Z",
-  "scored": 303,
-  "won": 186,
+  "updated_at": "2026-12-02T06:42:56Z",
+  "scored": 304,
+  "won": 187,
   "lost": 117,
-  "win_rate": 0.6138613861386139,
+  "win_rate": 0.6151315789473685,
   "brier": 0.2337,
   "log_loss": 0.6598,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 275,
-      "won": 167,
+      "scored": 276,
+      "won": 168,
       "lost": 108,
-      "win_rate": 0.6072727272727273,
+      "win_rate": 0.6086956521739131,
       "brier": 0.2346
     },
     {
@@ -3327,16 +3327,19 @@
       "final": "GS 110 \u00b7 UTAH 114",
       "result": "LOST",
       "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "MIN at POR",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIN",
+      "prob": 0.5233,
+      "final": "POR 104 \u00b7 MIN 113",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
   "open_bets": [
-    {
-      "game": "MIN at POR",
-      "pick": "MIN",
-      "prob": 0.5233,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "MEM at DET",
       "pick": "DET",
@@ -6653,6 +6656,14 @@
       "prob": 0.5733,
       "stake": 50.0,
       "result": "LOST"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "MIN at POR",
+      "pick": "MIN",
+      "prob": 0.5233,
+      "stake": 50.0,
+      "result": "WON"
     }
   ],
   "wallet": {
@@ -6679,6 +6690,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 10,
-    "updated_at": "2026-12-02T05:43:18.230107+00:00"
+    "updated_at": "2026-12-02T06:43:21.593859+00:00"
   }
 }
