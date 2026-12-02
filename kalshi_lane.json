@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-01T13:38:17Z",
-  "scored": 296,
-  "won": 182,
-  "lost": 114,
-  "win_rate": 0.6148648648648649,
-  "brier": 0.2328,
-  "log_loss": 0.6578,
+  "updated_at": "2026-12-02T02:28:06Z",
+  "scored": 298,
+  "won": 183,
+  "lost": 115,
+  "win_rate": 0.6140939597315436,
+  "brier": 0.2338,
+  "log_loss": 0.6601,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 268,
-      "won": 163,
-      "lost": 105,
-      "win_rate": 0.6082089552238806,
-      "brier": 0.2336
+      "scored": 270,
+      "won": 164,
+      "lost": 106,
+      "win_rate": 0.6074074074074074,
+      "brier": 0.2347
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3257,23 +3257,29 @@
       "final": "SAC 105 \u00b7 NO 113",
       "result": "WON",
       "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "IND at CLE",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "CLE",
+      "prob": 0.761,
+      "final": "CLE 107 \u00b7 IND 124",
+      "result": "LOST",
+      "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "MEM at PHI",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "PHI",
+      "prob": 0.5692,
+      "final": "PHI 103 \u00b7 MEM 97",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
   "open_bets": [
-    {
-      "game": "IND at CLE",
-      "pick": "CLE",
-      "prob": 0.761,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
-    {
-      "game": "MEM at PHI",
-      "pick": "PHI",
-      "prob": 0.5692,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "ATL at MIA",
       "pick": "MIA",
@@ -6477,6 +6483,22 @@
       "prob": 0.6586,
       "stake": 50.0,
       "result": "WON"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "IND at CLE",
+      "pick": "CLE",
+      "prob": 0.761,
+      "stake": 50.0,
+      "result": "LOST"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "MEM at PHI",
+      "pick": "PHI",
+      "prob": 0.5692,
+      "stake": 50.0,
+      "result": "WON"
     }
   ],
   "wallet": {
@@ -6503,6 +6525,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-12-01T13:38:46.999785+00:00"
+    "updated_at": "2026-12-02T02:28:30.681798+00:00"
   }
 }
