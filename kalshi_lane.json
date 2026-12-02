@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-02T02:43:03Z",
-  "scored": 298,
-  "won": 183,
+  "updated_at": "2026-12-02T03:13:05Z",
+  "scored": 299,
+  "won": 184,
   "lost": 115,
-  "win_rate": 0.6140939597315436,
-  "brier": 0.2338,
-  "log_loss": 0.6601,
+  "win_rate": 0.6153846153846154,
+  "brier": 0.2336,
+  "log_loss": 0.6595,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 270,
-      "won": 164,
+      "scored": 271,
+      "won": 165,
       "lost": 106,
-      "win_rate": 0.6074074074074074,
-      "brier": 0.2347
+      "win_rate": 0.6088560885608856,
+      "brier": 0.2344
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3277,16 +3277,19 @@
       "final": "PHI 103 \u00b7 MEM 97",
       "result": "WON",
       "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "ATL at MIA",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIA",
+      "prob": 0.6132,
+      "final": "MIA 105 \u00b7 ATL 100",
+      "result": "WON",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
   "open_bets": [
-    {
-      "game": "ATL at MIA",
-      "pick": "MIA",
-      "prob": 0.6132,
-      "stake": 50.0,
-      "status": "OPEN"
-    },
     {
       "game": "NY at CHI",
       "pick": "NY",
@@ -6499,6 +6502,14 @@
       "prob": 0.5692,
       "stake": 50.0,
       "result": "WON"
+    },
+    {
+      "date": "2026-12-01",
+      "game": "ATL at MIA",
+      "pick": "MIA",
+      "prob": 0.6132,
+      "stake": 50.0,
+      "result": "WON"
     }
   ],
   "wallet": {
@@ -6525,6 +6536,6 @@
     "first_half_net": null,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-12-02T02:43:25.395882+00:00"
+    "updated_at": "2026-12-02T03:13:28.727714+00:00"
   }
 }
