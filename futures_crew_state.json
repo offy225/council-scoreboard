@@ -1,0 +1,162 @@
+{
+  "updated_at": "2026-12-03T02:22:34.755082+00:00",
+  "crew_status": "waiting_for_keys",
+  "llm": {
+    "mode": "stub",
+    "providers_configured": []
+  },
+  "data": {
+    "source": "synthetic",
+    "label": "synthetic bars (grader input)"
+  },
+  "blocker": "Waiting on LLM keys \u2014 the loop runs on the canned stub spec until keys are wired in.",
+  "cycles": {
+    "total": 4,
+    "last_cycle": 4,
+    "last_started_at": "2026-12-03T02:19:07+00:00",
+    "passed": 0,
+    "killed": 0,
+    "duplicates_skipped": 9,
+    "awaiting": 3
+  },
+  "members": [
+    {
+      "key": "dash",
+      "name": "DASH",
+      "role": "Scout / Researcher",
+      "status": "waiting_for_keys",
+      "status_label": "Waiting for LLM keys",
+      "current_task": "Waiting for real LLM keys so the next cycle can find new ideas.",
+      "latest_output": "Cycle 4: stub returned the same 3 canned candidates again \u2014 3 duplicates skipped, 0 new",
+      "last_activity": "2026-12-03T02:19:07+00:00",
+      "queue": [
+        {
+          "id": "crew-c1-001",
+          "name": "OF Stacked-Delta Short, Tighter Re-entry",
+          "side": "short",
+          "parent_leg": "OF_Stacked_S",
+          "status": "awaiting_tradingview"
+        },
+        {
+          "id": "crew-c1-002",
+          "name": "MTF5 Afternoon Short, VWAP Rejection",
+          "side": "short",
+          "parent_leg": "MTF5_Short",
+          "status": "awaiting_tradingview"
+        },
+        {
+          "id": "crew-c1-003",
+          "name": "TS Long, Pullback to EMA 20",
+          "side": "long",
+          "parent_leg": "TS_Long",
+          "status": "awaiting_tradingview"
+        }
+      ],
+      "queue_note": "3 candidate(s) awaiting grading",
+      "source": "state.json cycles/candidates + logs/crew.log (crew.researcher)"
+    },
+    {
+      "key": "forge",
+      "name": "FORGE",
+      "role": "Coder",
+      "status": "waiting_for_keys",
+      "status_label": "Waiting for LLM keys",
+      "current_task": "wrote output/pine/MNQ_CREW_C2_003.pine (family=TS_Long, stop=20, target=6)",
+      "latest_output": "Latest Pine: MNQ_CREW_C2_003.pine (3257 bytes, 2026-12-03T02:10:35.915301+00:00)",
+      "last_activity": "2026-12-03T02:10:35+00:00",
+      "queue": [
+        {
+          "file": "MNQ_CREW_C1_001.pine",
+          "status": "written, ungraded"
+        },
+        {
+          "file": "MNQ_CREW_C1_002.pine",
+          "status": "written, ungraded"
+        },
+        {
+          "file": "MNQ_CREW_C1_003.pine",
+          "status": "written, ungraded"
+        },
+        {
+          "file": "MNQ_CREW_C2_001.pine",
+          "status": "written, ungraded"
+        },
+        {
+          "file": "MNQ_CREW_C2_002.pine",
+          "status": "written, ungraded"
+        },
+        {
+          "file": "MNQ_CREW_C2_003.pine",
+          "status": "written, ungraded"
+        }
+      ],
+      "queue_note": "6 Pine file(s) written, all ungraded",
+      "source": "output/pine/ directory + logs/crew.log (crew.coder)"
+    },
+    {
+      "key": "vera",
+      "name": "VERA",
+      "role": "Tester / Grader",
+      "status": "waiting_for_keys",
+      "status_label": "Waiting for LLM keys",
+      "current_task": "Waiting on the TradingView backtest + fresh-50K MC for the 3 awaiting candidate(s).",
+      "latest_output": "Nothing graded yet \u2014 0 grade files in output/grades/. Grading is Atlas's job: TradingView backtest + fresh-50K Monte Carlo in the browser; nothing for me to grade yet.",
+      "last_activity": null,
+      "queue": [
+        {
+          "id": "crew-c1-001",
+          "name": "OF Stacked-Delta Short, Tighter Re-entry",
+          "status": "awaiting_tradingview"
+        },
+        {
+          "id": "crew-c1-002",
+          "name": "MTF5 Afternoon Short, VWAP Rejection",
+          "status": "awaiting_tradingview"
+        },
+        {
+          "id": "crew-c1-003",
+          "name": "TS Long, Pullback to EMA 20",
+          "status": "awaiting_tradingview"
+        }
+      ],
+      "queue_note": "Exam bar \u2014 net > $0, PF >= 1.5, WR >= 60%, largest loss <= $31.10; fresh Tradeify 50K MC with friction. No results yet.",
+      "source": "output/grades/ (empty) + crew_feed.json grading contract"
+    },
+    {
+      "key": "chief",
+      "name": "CHIEF",
+      "role": "Overseer",
+      "status": "waiting_for_keys",
+      "status_label": "Waiting for LLM keys",
+      "current_task": "Duplicate-checking stub output \u2014 the stub LLM returned the same 3 canned candidates in cycles 2, 3 and 4, all skipped.",
+      "latest_output": "Cycle 4 done: 0 new, 0 passed, 0 killed, 3 duplicates skipped.",
+      "last_activity": "2026-12-03T02:19:07+00:00",
+      "queue": [
+        {
+          "id": "crew-c1-001",
+          "name": "OF Stacked-Delta Short, Tighter Re-entry",
+          "side": "short",
+          "parent_leg": "OF_Stacked_S",
+          "status": "awaiting_tradingview"
+        },
+        {
+          "id": "crew-c1-002",
+          "name": "MTF5 Afternoon Short, VWAP Rejection",
+          "side": "short",
+          "parent_leg": "MTF5_Short",
+          "status": "awaiting_tradingview"
+        },
+        {
+          "id": "crew-c1-003",
+          "name": "TS Long, Pullback to EMA 20",
+          "side": "long",
+          "parent_leg": "TS_Long",
+          "status": "awaiting_tradingview"
+        }
+      ],
+      "queue_note": "3 awaiting, 0 passed, 0 killed, 9 duplicates skipped across 4 cycle(s).",
+      "source": "state.json cycles/kills + logs/crew.log (crew)"
+    }
+  ],
+  "note": "Paper/backtest only. Nothing here trades live. Every panel is derived from real loop artifacts \u2014 nothing invented."
+}
