@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-02T13:38:11Z",
-  "scored": 304,
+  "updated_at": "2026-12-03T02:28:05Z",
+  "scored": 305,
   "won": 187,
-  "lost": 117,
-  "win_rate": 0.6151315789473685,
-  "brier": 0.2337,
-  "log_loss": 0.6598,
+  "lost": 118,
+  "win_rate": 0.6131147540983607,
+  "brier": 0.234,
+  "log_loss": 0.6603,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 276,
+      "scored": 277,
       "won": 168,
-      "lost": 108,
-      "win_rate": 0.6086956521739131,
-      "brier": 0.2346
+      "lost": 109,
+      "win_rate": 0.6064981949458483,
+      "brier": 0.2349
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3337,6 +3337,17 @@
       "final": "POR 104 \u00b7 MIN 113",
       "result": "WON",
       "margin_state": "NO PRICE FOUND"
+    },
+    {
+      "date": "2026-12-02",
+      "game": "DEN at PHI",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "DEN",
+      "prob": 0.5604,
+      "final": "PHI 119 \u00b7 DEN 103",
+      "result": "LOST",
+      "price": 0.675,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
@@ -3347,15 +3358,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.735,
-      "price_source": "reference"
-    },
-    {
-      "game": "DEN at PHI",
-      "pick": "DEN",
-      "prob": 0.5604,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.675,
       "price_source": "reference"
     },
     {
@@ -6664,32 +6666,43 @@
       "prob": 0.5233,
       "stake": 50.0,
       "result": "WON"
+    },
+    {
+      "date": "2026-12-02",
+      "game": "DEN at PHI",
+      "pick": "DEN",
+      "prob": 0.5604,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.675,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -237.75,
+    "balance": -287.75,
     "total_won": 4762.25,
-    "total_lost": 5050.0,
-    "settled_count": 264,
-    "ref_priced_count": 264
+    "total_lost": 5100.0,
+    "settled_count": 265,
+    "ref_priced_count": 265
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "4/50",
-    "scored": 4,
+    "progress": "5/50",
+    "scored": 5,
     "won": 2,
-    "lost": 2,
-    "win_rate": 0.5,
-    "net": -48.18,
-    "per_bet": -12.04,
-    "net_ex_top": -85.9,
-    "control_per_bet": -19.64,
+    "lost": 3,
+    "win_rate": 0.4,
+    "net": -98.18,
+    "per_bet": -19.64,
+    "net_ex_top": -135.9,
+    "control_per_bet": -24.7,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 10,
-    "updated_at": "2026-12-02T13:38:38.558269+00:00"
+    "open_eligible": 9,
+    "updated_at": "2026-12-03T02:28:29.571565+00:00"
   }
 }
