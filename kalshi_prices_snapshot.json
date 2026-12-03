@@ -1,100 +1,19 @@
 {
-  "fetched_at_utc": "2026-12-03T03:19:49Z",
-  "fetched_at_et": "2026-12-02 10:19 PM ET",
+  "fetched_at_utc": "2026-12-03T03:41:11Z",
+  "fetched_at_et": "2026-12-02 10:41 PM ET",
   "game_date": "2026-12-02",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
   "games": [
-    {
-      "event_ticker": "KXNBAGAME-26DEC02BKNOKC",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC02BKNOKC-OKC",
-          "team": "Oklahoma City",
-          "yes_price": 0.22,
-          "yes_bid": 0.21,
-          "yes_ask": 0.22,
-          "previous_price": 0.84,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC02BKNOKC-BKN",
-          "team": "Brooklyn",
-          "yes_price": 0.78,
-          "yes_bid": 0.77,
-          "yes_ask": 0.78,
-          "previous_price": 0.17,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC02INDATL",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC02INDATL-IND",
-          "team": "Indiana",
-          "yes_price": 0.99,
-          "yes_bid": 0.99,
-          "yes_ask": 1.0,
-          "previous_price": 0.31,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC02INDATL-ATL",
-          "team": "Atlanta",
-          "yes_price": 0.01,
-          "yes_bid": 0.0,
-          "yes_ask": 0.01,
-          "previous_price": 0.71,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC02LALNOP",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC02LALNOP-NOP",
-          "team": "New Orleans",
-          "yes_price": 0.06,
-          "yes_bid": 0.04,
-          "yes_ask": 0.06,
-          "previous_price": 0.26,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC02LALNOP-LAL",
-          "team": "Los Angeles L",
-          "yes_price": 0.96,
-          "yes_bid": 0.95,
-          "yes_ask": 0.96,
-          "previous_price": 0.76,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
     {
       "event_ticker": "KXNBAGAME-26DEC02MINLAC",
       "markets": [
         {
           "ticker": "KXNBAGAME-26DEC02MINLAC-MIN",
           "team": "Minnesota",
-          "yes_price": 0.61,
-          "yes_bid": 0.6,
-          "yes_ask": 0.61,
+          "yes_price": 0.62,
+          "yes_bid": 0.61,
+          "yes_ask": 0.62,
           "previous_price": 0.69,
           "volume": null,
           "open_interest": null,
@@ -103,64 +22,10 @@
         {
           "ticker": "KXNBAGAME-26DEC02MINLAC-LAC",
           "team": "Los Angeles C",
-          "yes_price": 0.4,
-          "yes_bid": 0.39,
-          "yes_ask": 0.4,
+          "yes_price": 0.39,
+          "yes_bid": 0.38,
+          "yes_ask": 0.39,
           "previous_price": 0.31,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC02NYKMIL",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC02NYKMIL-NYK",
-          "team": "New York",
-          "yes_price": 0.01,
-          "yes_bid": 0.0,
-          "yes_ask": 0.01,
-          "previous_price": 0.73,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC02NYKMIL-MIL",
-          "team": "Milwaukee",
-          "yes_price": 0.99,
-          "yes_bid": 0.99,
-          "yes_ask": 1.0,
-          "previous_price": 0.29,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC02ORLDAL",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC02ORLDAL-ORL",
-          "team": "Orlando",
-          "yes_price": 0.55,
-          "yes_bid": 0.54,
-          "yes_ask": 0.55,
-          "previous_price": 0.48,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC02ORLDAL-DAL",
-          "team": "Dallas",
-          "yes_price": 0.46,
-          "yes_bid": 0.45,
-          "yes_ask": 0.46,
-          "previous_price": 0.52,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -173,9 +38,9 @@
         {
           "ticker": "KXNBAGAME-26DEC02SACPHX-SAC",
           "team": "Sacramento",
-          "yes_price": 0.06,
-          "yes_bid": 0.05,
-          "yes_ask": 0.06,
+          "yes_price": 0.09,
+          "yes_bid": 0.08,
+          "yes_ask": 0.09,
           "previous_price": 0.23,
           "volume": null,
           "open_interest": null,
@@ -184,37 +49,10 @@
         {
           "ticker": "KXNBAGAME-26DEC02SACPHX-PHX",
           "team": "Phoenix",
-          "yes_price": 0.95,
-          "yes_bid": 0.94,
-          "yes_ask": 0.95,
-          "previous_price": 0.79,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC02TORSAS",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC02TORSAS-TOR",
-          "team": "Toronto",
-          "yes_price": 0.08,
-          "yes_bid": 0.08,
-          "yes_ask": 0.09,
-          "previous_price": 0.19,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC02TORSAS-SAS",
-          "team": "San Antonio",
-          "yes_price": 0.92,
+          "yes_price": 0.91,
           "yes_bid": 0.91,
           "yes_ask": 0.92,
-          "previous_price": 0.81,
+          "previous_price": 0.78,
           "volume": null,
           "open_interest": null,
           "status": "active"
