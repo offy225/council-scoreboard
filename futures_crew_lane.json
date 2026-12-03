@@ -1,0 +1,183 @@
+{
+  "updated_at": "2026-12-03T02:10:35+00:00",
+  "status": "waiting_for_keys",
+  "llm": {
+    "mode": "stub",
+    "providers_configured": []
+  },
+  "data": {
+    "source": "none",
+    "label": "no bars on disk"
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "started_at": "2026-12-03T02:10:23+00:00",
+      "candidates": 3,
+      "passed": 0,
+      "killed": 0,
+      "llm_provider": "stub"
+    },
+    {
+      "cycle": 2,
+      "started_at": "2026-12-03T02:10:35+00:00",
+      "candidates": 3,
+      "passed": 0,
+      "killed": 0,
+      "llm_provider": "stub"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "crew-c1-001",
+      "cycle": 1,
+      "name": "OF Stacked-Delta Short, Tighter Re-entry",
+      "side": "short",
+      "parent_leg": "OF_Stacked_S",
+      "entry_rule": "Short when price is below VWAP, the last 3 one-minute candles all close lower with rising volume, and the 5-min trend (EMA 20) is down; enter on the first pullback that fails to reclaim VWAP.",
+      "exit_rule": "Target 6 pts; stop 20 pts above entry; exit at 15:55 ET flat.",
+      "stop_pts": 20,
+      "target_pts": 6,
+      "session": "09:45-13:00 ET",
+      "rationale": "Variant of the proven OF stacked-delta short: adds a VWAP-reclaim failure filter so it only fires when sellers are still in control.",
+      "kills": "Chop days where price whipsaws around VWAP; a strong uptrend day where shorts get squeezed.",
+      "pine_file": "MNQ_CREW_C1_001.pine",
+      "graded_at": "2026-12-03T02:10:23+00:00",
+      "grade_status": "grader_missing",
+      "build": null,
+      "holdout": null,
+      "verdict": "NOT_GRADED",
+      "fail_reasons": [
+        "grader grader_missing"
+      ],
+      "data_source": null,
+      "data_label": null
+    },
+    {
+      "id": "crew-c1-002",
+      "cycle": 1,
+      "name": "MTF5 Afternoon Short, VWAP Rejection",
+      "side": "short",
+      "parent_leg": "MTF5_Short",
+      "entry_rule": "Between 12:00-15:00 ET, short when price pushes up into VWAP from below, rejects it (wick above VWAP, close back below), and the 5-min EMA 9 is falling.",
+      "exit_rule": "Target 6 pts; stop 20 pts above entry; exit at 15:55 ET flat.",
+      "stop_pts": 20,
+      "target_pts": 6,
+      "session": "12:00-15:00 ET",
+      "rationale": "Variant of the proven MTF5 afternoon short: the VWAP rejection adds a location filter to the afternoon trend.",
+      "kills": "Afternoon trend days that grind up through VWAP; low-volume holiday sessions.",
+      "pine_file": "MNQ_CREW_C1_002.pine",
+      "graded_at": "2026-12-03T02:10:23+00:00",
+      "grade_status": "grader_missing",
+      "build": null,
+      "holdout": null,
+      "verdict": "NOT_GRADED",
+      "fail_reasons": [
+        "grader grader_missing"
+      ],
+      "data_source": null,
+      "data_label": null
+    },
+    {
+      "id": "crew-c1-003",
+      "cycle": 1,
+      "name": "TS Long, Pullback to EMA 20",
+      "side": "long",
+      "parent_leg": "TS_Long",
+      "entry_rule": "Long when the 5-min EMA 20 is rising, price pulls back to touch EMA 20 without closing below it, then closes back above the prior candle high.",
+      "exit_rule": "Target 6 pts; stop 20 pts below entry; exit at 15:55 ET flat.",
+      "stop_pts": 20,
+      "target_pts": 6,
+      "session": "09:45-13:00 ET",
+      "rationale": "Variant of the proven TS trend-scalp long: the EMA-20 pullback keeps entries with the trend instead of chasing.",
+      "kills": "Downtrend/chop days where the EMA flattens and pullbacks keep failing.",
+      "pine_file": "MNQ_CREW_C1_003.pine",
+      "graded_at": "2026-12-03T02:10:23+00:00",
+      "grade_status": "grader_missing",
+      "build": null,
+      "holdout": null,
+      "verdict": "NOT_GRADED",
+      "fail_reasons": [
+        "grader grader_missing"
+      ],
+      "data_source": null,
+      "data_label": null
+    },
+    {
+      "id": "crew-c2-001",
+      "cycle": 2,
+      "name": "OF Stacked-Delta Short, Tighter Re-entry",
+      "side": "short",
+      "parent_leg": "OF_Stacked_S",
+      "entry_rule": "Short when price is below VWAP, the last 3 one-minute candles all close lower with rising volume, and the 5-min trend (EMA 20) is down; enter on the first pullback that fails to reclaim VWAP.",
+      "exit_rule": "Target 6 pts; stop 20 pts above entry; exit at 15:55 ET flat.",
+      "stop_pts": 20,
+      "target_pts": 6,
+      "session": "09:45-13:00 ET",
+      "rationale": "Variant of the proven OF stacked-delta short: adds a VWAP-reclaim failure filter so it only fires when sellers are still in control.",
+      "kills": "Chop days where price whipsaws around VWAP; a strong uptrend day where shorts get squeezed.",
+      "pine_file": "MNQ_CREW_C2_001.pine",
+      "graded_at": "2026-12-03T02:10:35+00:00",
+      "grade_status": "grader_missing",
+      "build": null,
+      "holdout": null,
+      "verdict": "NOT_GRADED",
+      "fail_reasons": [
+        "grader grader_missing"
+      ],
+      "data_source": null,
+      "data_label": null
+    },
+    {
+      "id": "crew-c2-002",
+      "cycle": 2,
+      "name": "MTF5 Afternoon Short, VWAP Rejection",
+      "side": "short",
+      "parent_leg": "MTF5_Short",
+      "entry_rule": "Between 12:00-15:00 ET, short when price pushes up into VWAP from below, rejects it (wick above VWAP, close back below), and the 5-min EMA 9 is falling.",
+      "exit_rule": "Target 6 pts; stop 20 pts above entry; exit at 15:55 ET flat.",
+      "stop_pts": 20,
+      "target_pts": 6,
+      "session": "12:00-15:00 ET",
+      "rationale": "Variant of the proven MTF5 afternoon short: the VWAP rejection adds a location filter to the afternoon trend.",
+      "kills": "Afternoon trend days that grind up through VWAP; low-volume holiday sessions.",
+      "pine_file": "MNQ_CREW_C2_002.pine",
+      "graded_at": "2026-12-03T02:10:35+00:00",
+      "grade_status": "grader_missing",
+      "build": null,
+      "holdout": null,
+      "verdict": "NOT_GRADED",
+      "fail_reasons": [
+        "grader grader_missing"
+      ],
+      "data_source": null,
+      "data_label": null
+    },
+    {
+      "id": "crew-c2-003",
+      "cycle": 2,
+      "name": "TS Long, Pullback to EMA 20",
+      "side": "long",
+      "parent_leg": "TS_Long",
+      "entry_rule": "Long when the 5-min EMA 20 is rising, price pulls back to touch EMA 20 without closing below it, then closes back above the prior candle high.",
+      "exit_rule": "Target 6 pts; stop 20 pts below entry; exit at 15:55 ET flat.",
+      "stop_pts": 20,
+      "target_pts": 6,
+      "session": "09:45-13:00 ET",
+      "rationale": "Variant of the proven TS trend-scalp long: the EMA-20 pullback keeps entries with the trend instead of chasing.",
+      "kills": "Downtrend/chop days where the EMA flattens and pullbacks keep failing.",
+      "pine_file": "MNQ_CREW_C2_003.pine",
+      "graded_at": "2026-12-03T02:10:35+00:00",
+      "grade_status": "grader_missing",
+      "build": null,
+      "holdout": null,
+      "verdict": "NOT_GRADED",
+      "fail_reasons": [
+        "grader grader_missing"
+      ],
+      "data_source": null,
+      "data_label": null
+    }
+  ],
+  "note": "Paper/backtest only. Nothing here trades live."
+}
