@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-03T04:27:25Z",
-  "fetched_at_et": "2026-12-02 11:27 PM ET",
+  "fetched_at_utc": "2026-12-03T04:36:29Z",
+  "fetched_at_et": "2026-12-02 11:36 PM ET",
   "game_date": "2026-12-02",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
@@ -11,10 +11,10 @@
         {
           "ticker": "KXNBAGAME-26DEC02MINLAC-MIN",
           "team": "Minnesota",
-          "yes_price": 0.28,
-          "yes_bid": 0.27,
-          "yes_ask": 0.28,
-          "previous_price": 0.67,
+          "yes_price": 0.11,
+          "yes_bid": 0.1,
+          "yes_ask": 0.11,
+          "previous_price": 0.66,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -22,37 +22,10 @@
         {
           "ticker": "KXNBAGAME-26DEC02MINLAC-LAC",
           "team": "Los Angeles C",
-          "yes_price": 0.73,
-          "yes_bid": 0.72,
-          "yes_ask": 0.73,
-          "previous_price": 0.33,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC02SACPHX",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC02SACPHX-SAC",
-          "team": "Sacramento",
-          "yes_price": 0.01,
-          "yes_bid": 0.0,
-          "yes_ask": 0.01,
-          "previous_price": 0.22,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC02SACPHX-PHX",
-          "team": "Phoenix",
-          "yes_price": 0.99,
-          "yes_bid": 0.99,
-          "yes_ask": 1.0,
-          "previous_price": 0.78,
+          "yes_price": 0.9,
+          "yes_bid": 0.89,
+          "yes_ask": 0.9,
+          "previous_price": 0.34,
           "volume": null,
           "open_interest": null,
           "status": "active"
