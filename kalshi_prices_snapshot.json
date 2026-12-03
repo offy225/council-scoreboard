@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-03T04:08:26Z",
-  "fetched_at_et": "2026-12-02 11:08 PM ET",
+  "fetched_at_utc": "2026-12-03T04:18:08Z",
+  "fetched_at_et": "2026-12-02 11:18 PM ET",
   "game_date": "2026-12-02",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
@@ -41,7 +41,7 @@
           "yes_price": 0.01,
           "yes_bid": 0.0,
           "yes_ask": 0.01,
-          "previous_price": 0.23,
+          "previous_price": 0.22,
           "volume": null,
           "open_interest": null,
           "status": "active"
