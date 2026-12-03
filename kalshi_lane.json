@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-03T02:28:05Z",
-  "scored": 305,
-  "won": 187,
+  "updated_at": "2026-12-03T02:58:27Z",
+  "scored": 307,
+  "won": 189,
   "lost": 118,
-  "win_rate": 0.6131147540983607,
-  "brier": 0.234,
-  "log_loss": 0.6603,
+  "win_rate": 0.6156351791530945,
+  "brier": 0.2328,
+  "log_loss": 0.6578,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 277,
-      "won": 168,
+      "scored": 279,
+      "won": 170,
       "lost": 109,
-      "win_rate": 0.6064981949458483,
-      "brier": 0.2349
+      "win_rate": 0.6093189964157706,
+      "brier": 0.2336
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3340,6 +3340,17 @@
     },
     {
       "date": "2026-12-02",
+      "game": "MEM at DET",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "DET",
+      "prob": 0.7429,
+      "final": "DET 97 \u00b7 MEM 89",
+      "result": "WON",
+      "price": 0.735,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-02",
       "game": "DEN at PHI",
       "model": "NBA v3.2 + PLATT",
       "pick": "DEN",
@@ -3348,27 +3359,20 @@
       "result": "LOST",
       "price": 0.675,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-02",
+      "game": "CHA at BOS",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "BOS",
+      "prob": 0.7724,
+      "final": "BOS 105 \u00b7 CHA 99",
+      "result": "WON",
+      "price": 0.845,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "MEM at DET",
-      "pick": "DET",
-      "prob": 0.7429,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.735,
-      "price_source": "reference"
-    },
-    {
-      "game": "CHA at BOS",
-      "pick": "BOS",
-      "prob": 0.7724,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.845,
-      "price_source": "reference"
-    },
     {
       "game": "ORL at DAL",
       "pick": "ORL",
@@ -6669,6 +6673,17 @@
     },
     {
       "date": "2026-12-02",
+      "game": "MEM at DET",
+      "pick": "DET",
+      "prob": 0.7429,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.735,
+      "price_source": "reference",
+      "profit": 18.03
+    },
+    {
+      "date": "2026-12-02",
       "game": "DEN at PHI",
       "pick": "DEN",
       "prob": 0.5604,
@@ -6677,32 +6692,43 @@
       "price": 0.675,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-02",
+      "game": "CHA at BOS",
+      "pick": "BOS",
+      "prob": 0.7724,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.845,
+      "price_source": "reference",
+      "profit": 9.17
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -287.75,
-    "total_won": 4762.25,
+    "balance": -260.55,
+    "total_won": 4789.45,
     "total_lost": 5100.0,
-    "settled_count": 265,
-    "ref_priced_count": 265
+    "settled_count": 267,
+    "ref_priced_count": 267
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "5/50",
-    "scored": 5,
-    "won": 2,
+    "progress": "7/50",
+    "scored": 7,
+    "won": 4,
     "lost": 3,
-    "win_rate": 0.4,
-    "net": -98.18,
-    "per_bet": -19.64,
-    "net_ex_top": -135.9,
-    "control_per_bet": -24.7,
+    "win_rate": 0.5714,
+    "net": -70.98,
+    "per_bet": -10.14,
+    "net_ex_top": -108.7,
+    "control_per_bet": -15.12,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 9,
-    "updated_at": "2026-12-03T02:28:29.571565+00:00"
+    "open_eligible": 7,
+    "updated_at": "2026-12-03T02:58:52.377576+00:00"
   }
 }
