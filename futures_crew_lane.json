@@ -1,12 +1,14 @@
 {
-  "updated_at": "2026-12-03T12:14:27+00:00",
+  "updated_at": "2026-12-03T13:34:36+00:00",
   "status": "running",
   "llm": {
     "mode": "live",
     "providers_configured": [
       "mistral",
       "groq",
-      "gemini"
+      "cohere",
+      "gemini",
+      "openrouter"
     ]
   },
   "data": {
@@ -143,6 +145,16 @@
       "duplicates_skipped": 0,
       "killed": 0,
       "llm_provider": "gemini"
+    },
+    {
+      "cycle": 13,
+      "started_at": "2026-12-03T13:34:20+00:00",
+      "candidates": 2,
+      "passed": 0,
+      "awaiting": 2,
+      "duplicates_skipped": 0,
+      "killed": 1,
+      "llm_provider": "cohere"
     }
   ],
   "candidates": [
@@ -446,6 +458,58 @@
       "rationale": "Failed breakout attempts at the opening range high trap eager morning momentum buyers, providing a high-probability mean-reversion short leg back toward the midpoint.",
       "kills": "A strong trending day where the opening range high acts as a launching pad rather than a ceiling, resulting in persistent upward drive.",
       "pine_file": "MNQ_CREW_C12_003.pine",
+      "graded_at": null,
+      "grade_status": "awaiting_atlas",
+      "build": null,
+      "holdout": null,
+      "verdict": "AWAITING_TRADINGVIEW",
+      "fail_reasons": [],
+      "data_source": null,
+      "data_label": null,
+      "handoff_ready": true,
+      "status": "awaiting_tradingview",
+      "reported_to_will": false
+    },
+    {
+      "id": "crew-c13-001",
+      "cycle": 13,
+      "name": "MTF5_Short_Variant",
+      "side": "short",
+      "parent_leg": "MTF5_Short",
+      "entry_rule": "12:30-14:30 ET. 5-min slope down, red day, price under VWAP, two green bars then a red bar breaking the prior low, with a confirmation of a lower low on the 1-min chart.",
+      "exit_rule": "Target or stop hit, or end of session.",
+      "stop_pts": 20,
+      "target_pts": 6,
+      "session": "Regular",
+      "rationale": "Narrows the time window and adds a 1-min confirmation to reduce false entries in choppy markets.",
+      "kills": "Choppy or sideways markets where price fails to sustain momentum after the initial break.",
+      "pine_file": "MNQ_CREW_C13_001.pine",
+      "graded_at": null,
+      "grade_status": "awaiting_atlas",
+      "build": null,
+      "holdout": null,
+      "verdict": "AWAITING_TRADINGVIEW",
+      "fail_reasons": [],
+      "data_source": null,
+      "data_label": null,
+      "handoff_ready": true,
+      "status": "awaiting_tradingview",
+      "reported_to_will": false
+    },
+    {
+      "id": "crew-c13-003",
+      "cycle": 13,
+      "name": "Reclaim_Short_Overnight",
+      "side": "short",
+      "parent_leg": "Reclaim",
+      "entry_rule": "23:00-03:00 ET. Reclaim setup with a failed reclaim attempt, confirmed by a bearish engulfing candle on the 5-min chart.",
+      "exit_rule": "Target or stop hit, or end of session.",
+      "stop_pts": 20,
+      "target_pts": 6,
+      "session": "Overnight",
+      "rationale": "Flips the reclaim setup to a short by looking for failed reclaim attempts with bearish confirmation, targeting overnight reversals.",
+      "kills": "Strong bullish momentum or successful reclaim attempts that invalidate the short thesis.",
+      "pine_file": "MNQ_CREW_C13_003.pine",
       "graded_at": null,
       "grade_status": "awaiting_atlas",
       "build": null,
