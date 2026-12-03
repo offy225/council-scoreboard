@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:43:41Z",
+  "updated_at": "2026-12-03T03:58:36Z",
   "scored": 313,
   "won": 191,
   "lost": 122,
@@ -3456,6 +3456,33 @@
       "status": "OPEN",
       "price": 0.69,
       "price_source": "reference"
+    },
+    {
+      "game": "WSH at MIA",
+      "pick": "MIA",
+      "prob": 0.6749,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.805,
+      "price_source": "reference"
+    },
+    {
+      "game": "CLE at CHI",
+      "pick": "CLE",
+      "prob": 0.6584,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.595,
+      "price_source": "reference"
+    },
+    {
+      "game": "UTAH at POR",
+      "pick": "POR",
+      "prob": 0.6548,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.78,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -6806,7 +6833,7 @@
     "control_per_bet": -17.98,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 2,
-    "updated_at": "2026-12-03T03:44:07.238898+00:00"
+    "open_eligible": 5,
+    "updated_at": "2026-12-03T03:58:59.208609+00:00"
   }
 }
