@@ -1,31 +1,31 @@
 {
-  "fetched_at_utc": "2026-12-04T00:58:34Z",
-  "fetched_at_et": "2026-12-03 07:58 PM ET",
-  "game_date": "2026-12-03",
+  "fetched_at_utc": "2026-12-04T17:00:15Z",
+  "fetched_at_et": "2026-12-04 12:00 PM ET",
+  "game_date": "2026-12-04",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
   "games": [
     {
-      "event_ticker": "KXNBAGAME-26DEC03CLECHI",
+      "event_ticker": "KXNBAGAME-26DEC04PHIATL",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC03CLECHI-CLE",
-          "team": "Cleveland",
-          "yes_price": 0.64,
-          "yes_bid": 0.63,
-          "yes_ask": 0.64,
-          "previous_price": 0.58,
+          "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
+          "team": "Philadelphia",
+          "yes_price": 0.53,
+          "yes_bid": 0.51,
+          "yes_ask": 0.53,
+          "previous_price": 0.54,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC03CLECHI-CHI",
-          "team": "Chicago",
-          "yes_price": 0.37,
-          "yes_bid": 0.37,
-          "yes_ask": 0.38,
-          "previous_price": 0.43,
+          "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
+          "team": "Atlanta",
+          "yes_price": 0.49,
+          "yes_bid": 0.48,
+          "yes_ask": 0.49,
+          "previous_price": 0.47,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -33,53 +33,26 @@
       ]
     },
     {
-      "event_ticker": "KXNBAGAME-26DEC03UTAPOR",
+      "event_ticker": "KXNBAGAME-26DEC04SASDAL",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC03UTAPOR-UTA",
-          "team": "Utah",
-          "yes_price": 0.22,
-          "yes_bid": 0.21,
-          "yes_ask": 0.22,
-          "previous_price": 0.21,
+          "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
+          "team": "San Antonio",
+          "yes_price": 0.76,
+          "yes_bid": 0.75,
+          "yes_ask": 0.76,
+          "previous_price": 0.74,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC03UTAPOR-POR",
-          "team": "Portland",
-          "yes_price": 0.78,
-          "yes_bid": 0.77,
-          "yes_ask": 0.78,
-          "previous_price": 0.8,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC03WASMIA",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC03WASMIA-WAS",
-          "team": "Washington",
-          "yes_price": 0.3,
-          "yes_bid": 0.29,
-          "yes_ask": 0.3,
-          "previous_price": 0.2,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC03WASMIA-MIA",
-          "team": "Miami",
-          "yes_price": 0.71,
-          "yes_bid": 0.7,
-          "yes_ask": 0.71,
-          "previous_price": 0.8,
+          "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
+          "team": "Dallas",
+          "yes_price": 0.25,
+          "yes_bid": 0.25,
+          "yes_ask": 0.26,
+          "previous_price": 0.27,
           "volume": null,
           "open_interest": null,
           "status": "active"
