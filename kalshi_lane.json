@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-03T13:38:07Z",
-  "scored": 315,
-  "won": 193,
+  "updated_at": "2026-12-04T03:13:12Z",
+  "scored": 316,
+  "won": 194,
   "lost": 122,
-  "win_rate": 0.6126984126984127,
-  "brier": 0.2355,
-  "log_loss": 0.6655,
+  "win_rate": 0.6139240506329114,
+  "brier": 0.2351,
+  "log_loss": 0.6646,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 287,
-      "won": 174,
+      "scored": 288,
+      "won": 175,
       "lost": 113,
-      "win_rate": 0.6062717770034843,
-      "brier": 0.2365
+      "win_rate": 0.6076388888888888,
+      "brier": 0.2361
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3458,18 +3458,20 @@
       "result": "WON",
       "price": 0.69,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-03",
+      "game": "WSH at MIA",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIA",
+      "prob": 0.6749,
+      "final": "MIA 125 \u00b7 WSH 121",
+      "result": "WON",
+      "price": 0.805,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "WSH at MIA",
-      "pick": "MIA",
-      "prob": 0.6749,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.805,
-      "price_source": "reference"
-    },
     {
       "game": "CLE at CHI",
       "pick": "CLE",
@@ -6834,32 +6836,43 @@
       "price": 0.69,
       "price_source": "reference",
       "profit": 22.46
+    },
+    {
+      "date": "2026-12-03",
+      "game": "WSH at MIA",
+      "pick": "MIA",
+      "prob": 0.6749,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.805,
+      "price_source": "reference",
+      "profit": 12.11
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -354.67,
-    "total_won": 4895.33,
+    "balance": -342.56,
+    "total_won": 4907.44,
     "total_lost": 5300.0,
-    "settled_count": 275,
-    "ref_priced_count": 275
+    "settled_count": 276,
+    "ref_priced_count": 276
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "14/50",
-    "scored": 14,
-    "won": 8,
+    "progress": "15/50",
+    "scored": 15,
+    "won": 9,
     "lost": 6,
-    "win_rate": 0.5714,
-    "net": -115.1,
-    "per_bet": -8.22,
-    "net_ex_top": -168.19,
-    "control_per_bet": -13.44,
+    "win_rate": 0.6,
+    "net": -102.99,
+    "per_bet": -6.87,
+    "net_ex_top": -156.08,
+    "control_per_bet": -11.94,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 3,
-    "updated_at": "2026-12-03T13:38:30.987157+00:00"
+    "open_eligible": 2,
+    "updated_at": "2026-12-04T03:13:39.873128+00:00"
   }
 }
