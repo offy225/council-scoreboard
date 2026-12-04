@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-04T03:13:12Z",
-  "scored": 316,
-  "won": 194,
+  "updated_at": "2026-12-04T03:58:26Z",
+  "scored": 317,
+  "won": 195,
   "lost": 122,
-  "win_rate": 0.6139240506329114,
-  "brier": 0.2351,
-  "log_loss": 0.6646,
+  "win_rate": 0.6151419558359621,
+  "brier": 0.2347,
+  "log_loss": 0.6638,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 288,
-      "won": 175,
+      "scored": 289,
+      "won": 176,
       "lost": 113,
-      "win_rate": 0.6076388888888888,
-      "brier": 0.2361
+      "win_rate": 0.6089965397923875,
+      "brier": 0.2357
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3469,18 +3469,20 @@
       "result": "WON",
       "price": 0.805,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-03",
+      "game": "CLE at CHI",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "CLE",
+      "prob": 0.6584,
+      "final": "CHI 104 \u00b7 CLE 116",
+      "result": "WON",
+      "price": 0.595,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "CLE at CHI",
-      "pick": "CLE",
-      "prob": 0.6584,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.595,
-      "price_source": "reference"
-    },
     {
       "game": "UTAH at POR",
       "pick": "POR",
@@ -3488,6 +3490,24 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.78,
+      "price_source": "reference"
+    },
+    {
+      "game": "PHI at ATL",
+      "pick": "ATL",
+      "prob": 0.5783,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.5,
+      "price_source": "reference"
+    },
+    {
+      "game": "SA at DAL",
+      "pick": "SA",
+      "prob": 0.5176,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.75,
       "price_source": "reference"
     }
   ],
@@ -6847,32 +6867,43 @@
       "price": 0.805,
       "price_source": "reference",
       "profit": 12.11
+    },
+    {
+      "date": "2026-12-03",
+      "game": "CLE at CHI",
+      "pick": "CLE",
+      "prob": 0.6584,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.595,
+      "price_source": "reference",
+      "profit": 34.03
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -342.56,
-    "total_won": 4907.44,
+    "balance": -308.52,
+    "total_won": 4941.48,
     "total_lost": 5300.0,
-    "settled_count": 276,
-    "ref_priced_count": 276
+    "settled_count": 277,
+    "ref_priced_count": 277
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "15/50",
-    "scored": 15,
-    "won": 9,
+    "progress": "16/50",
+    "scored": 16,
+    "won": 10,
     "lost": 6,
-    "win_rate": 0.6,
-    "net": -102.99,
-    "per_bet": -6.87,
-    "net_ex_top": -156.08,
-    "control_per_bet": -11.94,
+    "win_rate": 0.625,
+    "net": -68.96,
+    "per_bet": -4.31,
+    "net_ex_top": -122.05,
+    "control_per_bet": -9.39,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 2,
-    "updated_at": "2026-12-04T03:13:39.873128+00:00"
+    "open_eligible": 3,
+    "updated_at": "2026-12-04T03:58:53.352217+00:00"
   }
 }
