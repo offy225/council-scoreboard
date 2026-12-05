@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-05T04:12:54Z",
-  "scored": 319,
-  "won": 197,
+  "updated_at": "2026-12-05T05:27:52Z",
+  "scored": 320,
+  "won": 198,
   "lost": 122,
-  "win_rate": 0.6175548589341693,
+  "win_rate": 0.61875,
   "brier": 0.2342,
   "log_loss": 0.6627,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 291,
-      "won": 178,
+      "scored": 292,
+      "won": 179,
       "lost": 113,
-      "win_rate": 0.6116838487972509,
+      "win_rate": 0.613013698630137,
       "brier": 0.2351
     },
     {
@@ -3502,18 +3502,20 @@
       "result": "WON",
       "price": 0.5,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-04",
+      "game": "SA at DAL",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "SA",
+      "prob": 0.5176,
+      "final": "DAL 122 \u00b7 SA 129",
+      "result": "WON",
+      "price": 0.75,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "SA at DAL",
-      "pick": "SA",
-      "prob": 0.5176,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.75,
-      "price_source": "reference"
-    },
     {
       "game": "BOS at DET",
       "pick": "BOS",
@@ -6922,32 +6924,43 @@
       "price": 0.5,
       "price_source": "reference",
       "profit": 50.0
+    },
+    {
+      "date": "2026-12-04",
+      "game": "SA at DAL",
+      "pick": "SA",
+      "prob": 0.5176,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.75,
+      "price_source": "reference",
+      "profit": 16.67
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -244.42,
-    "total_won": 5005.58,
+    "balance": -227.75,
+    "total_won": 5022.25,
     "total_lost": 5300.0,
-    "settled_count": 279,
-    "ref_priced_count": 279
+    "settled_count": 280,
+    "ref_priced_count": 280
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "18/50",
-    "scored": 18,
-    "won": 12,
+    "progress": "19/50",
+    "scored": 19,
+    "won": 13,
     "lost": 6,
-    "win_rate": 0.6667,
-    "net": -4.86,
-    "per_bet": -0.27,
-    "net_ex_top": -57.95,
-    "control_per_bet": -5.24,
+    "win_rate": 0.6842,
+    "net": 11.81,
+    "per_bet": 0.62,
+    "net_ex_top": -41.28,
+    "control_per_bet": -4.2,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 3,
-    "updated_at": "2026-12-05T04:13:20.020129+00:00"
+    "open_eligible": 2,
+    "updated_at": "2026-12-05T05:28:14.650619+00:00"
   }
 }
