@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-04T13:38:16Z",
-  "scored": 318,
-  "won": 196,
+  "updated_at": "2026-12-05T02:43:09Z",
+  "scored": 319,
+  "won": 197,
   "lost": 122,
-  "win_rate": 0.6163522012578616,
-  "brier": 0.2344,
-  "log_loss": 0.6631,
+  "win_rate": 0.6175548589341693,
+  "brier": 0.2342,
+  "log_loss": 0.6627,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 290,
-      "won": 177,
+      "scored": 291,
+      "won": 178,
       "lost": 113,
-      "win_rate": 0.6103448275862069,
-      "brier": 0.2353
+      "win_rate": 0.6116838487972509,
+      "brier": 0.2351
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3491,18 +3491,20 @@
       "result": "WON",
       "price": 0.78,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-04",
+      "game": "PHI at ATL",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "ATL",
+      "prob": 0.5783,
+      "final": "ATL 107 \u00b7 PHI 98",
+      "result": "WON",
+      "price": 0.5,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "PHI at ATL",
-      "pick": "ATL",
-      "prob": 0.5783,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.5,
-      "price_source": "reference"
-    },
     {
       "game": "SA at DAL",
       "pick": "SA",
@@ -6891,32 +6893,43 @@
       "price": 0.78,
       "price_source": "reference",
       "profit": 14.1
+    },
+    {
+      "date": "2026-12-04",
+      "game": "PHI at ATL",
+      "pick": "ATL",
+      "prob": 0.5783,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.5,
+      "price_source": "reference",
+      "profit": 50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -294.42,
-    "total_won": 4955.58,
+    "balance": -244.42,
+    "total_won": 5005.58,
     "total_lost": 5300.0,
-    "settled_count": 278,
-    "ref_priced_count": 278
+    "settled_count": 279,
+    "ref_priced_count": 279
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "17/50",
-    "scored": 17,
-    "won": 11,
+    "progress": "18/50",
+    "scored": 18,
+    "won": 12,
     "lost": 6,
-    "win_rate": 0.6471,
-    "net": -54.86,
-    "per_bet": -3.23,
-    "net_ex_top": -107.95,
-    "control_per_bet": -8.15,
+    "win_rate": 0.6667,
+    "net": -4.86,
+    "per_bet": -0.27,
+    "net_ex_top": -57.95,
+    "control_per_bet": -5.24,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 2,
-    "updated_at": "2026-12-04T13:38:44.370858+00:00"
+    "open_eligible": 1,
+    "updated_at": "2026-12-05T02:43:37.113493+00:00"
   }
 }
