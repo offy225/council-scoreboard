@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T02:43:09Z",
+  "updated_at": "2026-12-05T03:57:51Z",
   "scored": 319,
   "won": 197,
   "lost": 122,
@@ -3513,6 +3513,24 @@
       "status": "OPEN",
       "price": 0.75,
       "price_source": "reference"
+    },
+    {
+      "game": "BOS at DET",
+      "pick": "BOS",
+      "prob": 0.5066,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.63,
+      "price_source": "reference"
+    },
+    {
+      "game": "MEM at POR",
+      "pick": "POR",
+      "prob": 0.6655,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.61,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -6929,7 +6947,7 @@
     "control_per_bet": -5.24,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 1,
-    "updated_at": "2026-12-05T02:43:37.113493+00:00"
+    "open_eligible": 3,
+    "updated_at": "2026-12-05T03:58:18.721675+00:00"
   }
 }
