@@ -1,31 +1,31 @@
 {
-  "fetched_at_utc": "2026-12-04T17:00:15Z",
-  "fetched_at_et": "2026-12-04 12:00 PM ET",
-  "game_date": "2026-12-04",
+  "fetched_at_utc": "2026-12-05T17:00:14Z",
+  "fetched_at_et": "2026-12-05 12:00 PM ET",
+  "game_date": "2026-12-05",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
   "games": [
     {
-      "event_ticker": "KXNBAGAME-26DEC04PHIATL",
+      "event_ticker": "KXNBAGAME-26DEC05BOSDET",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC04PHIATL-PHI",
-          "team": "Philadelphia",
-          "yes_price": 0.53,
-          "yes_bid": 0.51,
-          "yes_ask": 0.53,
-          "previous_price": 0.54,
+          "ticker": "KXNBAGAME-26DEC05BOSDET-DET",
+          "team": "Detroit",
+          "yes_price": 0.35,
+          "yes_bid": 0.34,
+          "yes_ask": 0.35,
+          "previous_price": 0.43,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC04PHIATL-ATL",
-          "team": "Atlanta",
-          "yes_price": 0.49,
-          "yes_bid": 0.48,
-          "yes_ask": 0.49,
-          "previous_price": 0.47,
+          "ticker": "KXNBAGAME-26DEC05BOSDET-BOS",
+          "team": "Boston",
+          "yes_price": 0.66,
+          "yes_bid": 0.65,
+          "yes_ask": 0.66,
+          "previous_price": 0.59,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -33,26 +33,26 @@
       ]
     },
     {
-      "event_ticker": "KXNBAGAME-26DEC04SASDAL",
+      "event_ticker": "KXNBAGAME-26DEC05MEMPOR",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC04SASDAL-SAS",
-          "team": "San Antonio",
-          "yes_price": 0.76,
-          "yes_bid": 0.75,
-          "yes_ask": 0.76,
-          "previous_price": 0.74,
+          "ticker": "KXNBAGAME-26DEC05MEMPOR-POR",
+          "team": "Portland",
+          "yes_price": 0.63,
+          "yes_bid": 0.63,
+          "yes_ask": 0.64,
+          "previous_price": 0.65,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC04SASDAL-DAL",
-          "team": "Dallas",
-          "yes_price": 0.25,
-          "yes_bid": 0.25,
-          "yes_ask": 0.26,
-          "previous_price": 0.27,
+          "ticker": "KXNBAGAME-26DEC05MEMPOR-MEM",
+          "team": "Memphis",
+          "yes_price": 0.38,
+          "yes_bid": 0.37,
+          "yes_ask": 0.38,
+          "previous_price": 0.38,
           "volume": null,
           "open_interest": null,
           "status": "active"
