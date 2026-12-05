@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-05T17:00:14Z",
-  "fetched_at_et": "2026-12-05 12:00 PM ET",
+  "fetched_at_utc": "2026-12-05T21:30:47Z",
+  "fetched_at_et": "2026-12-05 04:30 PM ET",
   "game_date": "2026-12-05",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
@@ -14,7 +14,7 @@
           "yes_price": 0.35,
           "yes_bid": 0.34,
           "yes_ask": 0.35,
-          "previous_price": 0.43,
+          "previous_price": 0.44,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -25,7 +25,7 @@
           "yes_price": 0.66,
           "yes_bid": 0.65,
           "yes_ask": 0.66,
-          "previous_price": 0.59,
+          "previous_price": 0.58,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -38,10 +38,10 @@
         {
           "ticker": "KXNBAGAME-26DEC05MEMPOR-POR",
           "team": "Portland",
-          "yes_price": 0.63,
-          "yes_bid": 0.63,
-          "yes_ask": 0.64,
-          "previous_price": 0.65,
+          "yes_price": 0.6,
+          "yes_bid": 0.59,
+          "yes_ask": 0.6,
+          "previous_price": 0.66,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -49,10 +49,10 @@
         {
           "ticker": "KXNBAGAME-26DEC05MEMPOR-MEM",
           "team": "Memphis",
-          "yes_price": 0.38,
-          "yes_bid": 0.37,
-          "yes_ask": 0.38,
-          "previous_price": 0.38,
+          "yes_price": 0.4,
+          "yes_bid": 0.39,
+          "yes_ask": 0.4,
+          "previous_price": 0.36,
           "volume": null,
           "open_interest": null,
           "status": "active"
