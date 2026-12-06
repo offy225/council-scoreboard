@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T03:13:04Z",
+  "updated_at": "2026-12-06T03:59:25Z",
   "scored": 321,
   "won": 199,
   "lost": 122,
@@ -3535,6 +3535,69 @@
       "status": "OPEN",
       "price": 0.61,
       "price_source": "reference"
+    },
+    {
+      "game": "PHX at HOU",
+      "pick": "HOU",
+      "prob": 0.7341,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.785,
+      "price_source": "reference"
+    },
+    {
+      "game": "MIL at UTAH",
+      "pick": "UTAH",
+      "prob": 0.6795,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.58,
+      "price_source": "reference"
+    },
+    {
+      "game": "ORL at CLE",
+      "pick": "CLE",
+      "prob": 0.6142,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.54,
+      "price_source": "reference"
+    },
+    {
+      "game": "WSH at NY",
+      "pick": "NY",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.815,
+      "price_source": "reference"
+    },
+    {
+      "game": "LAC at MIN",
+      "pick": "MIN",
+      "prob": 0.6285,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.725,
+      "price_source": "reference"
+    },
+    {
+      "game": "LAL at OKC",
+      "pick": "OKC",
+      "prob": 0.7306,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.445,
+      "price_source": "reference"
+    },
+    {
+      "game": "SAC at DEN",
+      "pick": "DEN",
+      "prob": 0.8273,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.865,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -6973,7 +7036,7 @@
     "control_per_bet": -2.67,
     "first_half_net": null,
     "last_half_net": null,
-    "open_eligible": 1,
-    "updated_at": "2026-12-06T03:13:25.633994+00:00"
+    "open_eligible": 7,
+    "updated_at": "2026-12-06T03:59:47.967689+00:00"
   }
 }
