@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:43:03Z",
+  "updated_at": "2026-12-07T03:58:08Z",
   "scored": 328,
   "won": 202,
   "lost": 126,
@@ -3612,6 +3612,42 @@
       "status": "OPEN",
       "price": 0.865,
       "price_source": "reference"
+    },
+    {
+      "game": "MIA at IND",
+      "pick": "MIA",
+      "prob": 0.66,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.505,
+      "price_source": "reference"
+    },
+    {
+      "game": "CHA at TOR",
+      "pick": "TOR",
+      "prob": 0.6466,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.68,
+      "price_source": "reference"
+    },
+    {
+      "game": "BKN at CHI",
+      "pick": "CHI",
+      "prob": 0.6156,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.575,
+      "price_source": "reference"
+    },
+    {
+      "game": "GS at NO",
+      "pick": "NO",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.415,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -7127,7 +7163,7 @@
     "control_per_bet": -6.55,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 1,
-    "updated_at": "2026-12-07T02:43:25.671321+00:00"
+    "open_eligible": 3,
+    "updated_at": "2026-12-07T03:58:32.000459+00:00"
   }
 }
