@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-07T03:58:08Z",
-  "scored": 328,
-  "won": 202,
+  "updated_at": "2026-12-07T04:27:59Z",
+  "scored": 329,
+  "won": 203,
   "lost": 126,
-  "win_rate": 0.6158536585365854,
-  "brier": 0.2353,
-  "log_loss": 0.665,
+  "win_rate": 0.6170212765957447,
+  "brier": 0.2347,
+  "log_loss": 0.6635,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 300,
-      "won": 183,
+      "scored": 301,
+      "won": 184,
       "lost": 117,
-      "win_rate": 0.61,
-      "brier": 0.2362
+      "win_rate": 0.6112956810631229,
+      "brier": 0.2356
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3601,18 +3601,20 @@
       "result": "LOST",
       "price": 0.445,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-06",
+      "game": "SAC at DEN",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "DEN",
+      "prob": 0.8273,
+      "final": "DEN 115 \u00b7 SAC 102",
+      "result": "WON",
+      "price": 0.865,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "SAC at DEN",
-      "pick": "DEN",
-      "prob": 0.8273,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.865,
-      "price_source": "reference"
-    },
     {
       "game": "MIA at IND",
       "pick": "MIA",
@@ -7138,32 +7140,43 @@
       "price": 0.445,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-06",
+      "game": "SAC at DEN",
+      "pick": "DEN",
+      "prob": 0.8273,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.865,
+      "price_source": "reference",
+      "profit": 7.8
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -329.52,
-    "total_won": 5120.48,
+    "balance": -321.72,
+    "total_won": 5128.28,
     "total_lost": 5500.0,
-    "settled_count": 288,
-    "ref_priced_count": 288
+    "settled_count": 289,
+    "ref_priced_count": 289
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "26/50",
-    "scored": 26,
-    "won": 17,
+    "progress": "27/50",
+    "scored": 27,
+    "won": 18,
     "lost": 9,
-    "win_rate": 0.6538,
-    "net": -39.95,
-    "per_bet": -1.54,
-    "net_ex_top": -93.04,
-    "control_per_bet": -6.55,
+    "win_rate": 0.6667,
+    "net": -32.15,
+    "per_bet": -1.19,
+    "net_ex_top": -85.24,
+    "control_per_bet": -6.07,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 3,
-    "updated_at": "2026-12-07T03:58:32.000459+00:00"
+    "open_eligible": 2,
+    "updated_at": "2026-12-07T04:28:27.805055+00:00"
   }
 }
