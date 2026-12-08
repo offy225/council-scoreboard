@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-07T13:38:01Z",
-  "scored": 329,
+  "updated_at": "2026-12-08T02:43:05Z",
+  "scored": 330,
   "won": 203,
-  "lost": 126,
-  "win_rate": 0.6170212765957447,
-  "brier": 0.2347,
-  "log_loss": 0.6635,
+  "lost": 127,
+  "win_rate": 0.6151515151515151,
+  "brier": 0.2353,
+  "log_loss": 0.6648,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 301,
+      "scored": 302,
       "won": 184,
-      "lost": 117,
-      "win_rate": 0.6112956810631229,
-      "brier": 0.2356
+      "lost": 118,
+      "win_rate": 0.609271523178808,
+      "brier": 0.2362
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3612,18 +3612,20 @@
       "result": "WON",
       "price": 0.865,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-07",
+      "game": "MIA at IND",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIA",
+      "prob": 0.66,
+      "final": "IND 138 \u00b7 MIA 110",
+      "result": "LOST",
+      "price": 0.505,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "MIA at IND",
-      "pick": "MIA",
-      "prob": 0.66,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.505,
-      "price_source": "reference"
-    },
     {
       "game": "CHA at TOR",
       "pick": "TOR",
@@ -7151,15 +7153,26 @@
       "price": 0.865,
       "price_source": "reference",
       "profit": 7.8
+    },
+    {
+      "date": "2026-12-07",
+      "game": "MIA at IND",
+      "pick": "MIA",
+      "prob": 0.66,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.505,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -321.72,
+    "balance": -371.72,
     "total_won": 5128.28,
-    "total_lost": 5500.0,
-    "settled_count": 289,
-    "ref_priced_count": 289
+    "total_lost": 5550.0,
+    "settled_count": 290,
+    "ref_priced_count": 290
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -7177,6 +7190,6 @@
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 2,
-    "updated_at": "2026-12-07T13:38:23.852314+00:00"
+    "updated_at": "2026-12-08T02:43:32.126271+00:00"
   }
 }
