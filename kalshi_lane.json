@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-08T02:43:05Z",
-  "scored": 330,
-  "won": 203,
-  "lost": 127,
-  "win_rate": 0.6151515151515151,
-  "brier": 0.2353,
-  "log_loss": 0.6648,
+  "updated_at": "2026-12-08T03:28:09Z",
+  "scored": 332,
+  "won": 204,
+  "lost": 128,
+  "win_rate": 0.6144578313253012,
+  "brier": 0.2354,
+  "log_loss": 0.665,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 302,
-      "won": 184,
-      "lost": 118,
-      "win_rate": 0.609271523178808,
-      "brier": 0.2362
+      "scored": 304,
+      "won": 185,
+      "lost": 119,
+      "win_rate": 0.6085526315789473,
+      "brier": 0.2363
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3623,27 +3623,31 @@
       "result": "LOST",
       "price": 0.505,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-07",
       "game": "CHA at TOR",
+      "model": "NBA v3.2 + PLATT",
       "pick": "TOR",
       "prob": 0.6466,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "TOR 117 \u00b7 CHA 111",
+      "result": "WON",
       "price": 0.68,
       "price_source": "reference"
     },
     {
+      "date": "2026-12-07",
       "game": "BKN at CHI",
+      "model": "NBA v3.2 + PLATT",
       "pick": "CHI",
       "prob": 0.6156,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "CHI 91 \u00b7 BKN 118",
+      "result": "LOST",
       "price": 0.575,
       "price_source": "reference"
-    },
+    }
+  ],
+  "open_bets": [
     {
       "game": "GS at NO",
       "pick": "NO",
@@ -7164,32 +7168,54 @@
       "price": 0.505,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-07",
+      "game": "CHA at TOR",
+      "pick": "TOR",
+      "prob": 0.6466,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.68,
+      "price_source": "reference",
+      "profit": 23.53
+    },
+    {
+      "date": "2026-12-07",
+      "game": "BKN at CHI",
+      "pick": "CHI",
+      "prob": 0.6156,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.575,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -371.72,
-    "total_won": 5128.28,
-    "total_lost": 5550.0,
-    "settled_count": 290,
-    "ref_priced_count": 290
+    "balance": -398.19,
+    "total_won": 5151.81,
+    "total_lost": 5600.0,
+    "settled_count": 292,
+    "ref_priced_count": 292
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "27/50",
-    "scored": 27,
-    "won": 18,
-    "lost": 9,
-    "win_rate": 0.6667,
-    "net": -32.15,
-    "per_bet": -1.19,
-    "net_ex_top": -85.24,
-    "control_per_bet": -6.07,
+    "progress": "29/50",
+    "scored": 29,
+    "won": 19,
+    "lost": 10,
+    "win_rate": 0.6552,
+    "net": -58.62,
+    "per_bet": -2.02,
+    "net_ex_top": -111.71,
+    "control_per_bet": -7.84,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 2,
-    "updated_at": "2026-12-08T02:43:32.126271+00:00"
+    "open_eligible": 0,
+    "updated_at": "2026-12-08T03:28:35.487526+00:00"
   }
 }
