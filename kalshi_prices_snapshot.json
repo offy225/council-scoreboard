@@ -1,30 +1,30 @@
 {
-  "fetched_at_utc": "2026-12-08T00:58:39Z",
-  "fetched_at_et": "2026-12-07 07:58 PM ET",
-  "game_date": "2026-12-07",
+  "fetched_at_utc": "2026-12-08T17:00:14Z",
+  "fetched_at_et": "2026-12-08 12:00 PM ET",
+  "game_date": "2026-12-08",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
   "games": [
     {
-      "event_ticker": "KXNBAGAME-26DEC07BKNCHI",
+      "event_ticker": "KXNBAGAME-26DEC08BOSATL",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC07BKNCHI-CHI",
-          "team": "Chicago",
-          "yes_price": 0.52,
-          "yes_bid": 0.51,
-          "yes_ask": 0.52,
-          "previous_price": 0.6,
+          "ticker": "KXNBAGAME-26DEC08BOSATL-BOS",
+          "team": "Boston",
+          "yes_price": 0.65,
+          "yes_bid": 0.64,
+          "yes_ask": 0.65,
+          "previous_price": 0.62,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC07BKNCHI-BKN",
-          "team": "Brooklyn",
-          "yes_price": 0.49,
-          "yes_bid": 0.47,
-          "yes_ask": 0.49,
+          "ticker": "KXNBAGAME-26DEC08BOSATL-ATL",
+          "team": "Atlanta",
+          "yes_price": 0.36,
+          "yes_bid": 0.35,
+          "yes_ask": 0.36,
           "previous_price": 0.4,
           "volume": null,
           "open_interest": null,
@@ -33,80 +33,26 @@
       ]
     },
     {
-      "event_ticker": "KXNBAGAME-26DEC07CHATOR",
+      "event_ticker": "KXNBAGAME-26DEC08SASMEM",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC07CHATOR-TOR",
-          "team": "Toronto",
-          "yes_price": 0.52,
-          "yes_bid": 0.51,
-          "yes_ask": 0.52,
-          "previous_price": 0.68,
+          "ticker": "KXNBAGAME-26DEC08SASMEM-SAS",
+          "team": "San Antonio",
+          "yes_price": 0.76,
+          "yes_bid": 0.75,
+          "yes_ask": 0.76,
+          "previous_price": 0.75,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC07CHATOR-CHA",
-          "team": "Charlotte",
-          "yes_price": 0.49,
-          "yes_bid": 0.48,
-          "yes_ask": 0.49,
-          "previous_price": 0.33,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC07GSWNOP",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC07GSWNOP-NOP",
-          "team": "New Orleans",
-          "yes_price": 0.44,
-          "yes_bid": 0.43,
-          "yes_ask": 0.44,
-          "previous_price": 0.39,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC07GSWNOP-GSW",
-          "team": "Golden State",
-          "yes_price": 0.58,
-          "yes_bid": 0.57,
-          "yes_ask": 0.58,
-          "previous_price": 0.62,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC07MIAIND",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC07MIAIND-MIA",
-          "team": "Miami",
-          "yes_price": 0.46,
-          "yes_bid": 0.45,
-          "yes_ask": 0.46,
-          "previous_price": 0.5,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC07MIAIND-IND",
-          "team": "Indiana",
-          "yes_price": 0.55,
-          "yes_bid": 0.54,
-          "yes_ask": 0.55,
-          "previous_price": 0.52,
+          "ticker": "KXNBAGAME-26DEC08SASMEM-MEM",
+          "team": "Memphis",
+          "yes_price": 0.25,
+          "yes_bid": 0.24,
+          "yes_ask": 0.25,
+          "previous_price": 0.27,
           "volume": null,
           "open_interest": null,
           "status": "active"
