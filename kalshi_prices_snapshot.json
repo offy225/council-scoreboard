@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-08T20:58:33Z",
-  "fetched_at_et": "2026-12-08 03:58 PM ET",
+  "fetched_at_utc": "2026-12-09T00:58:34Z",
+  "fetched_at_et": "2026-12-08 07:58 PM ET",
   "game_date": "2026-12-08",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
@@ -11,10 +11,10 @@
         {
           "ticker": "KXNBAGAME-26DEC08BOSATL-BOS",
           "team": "Boston",
-          "yes_price": 0.64,
-          "yes_bid": 0.64,
-          "yes_ask": 0.65,
-          "previous_price": 0.62,
+          "yes_price": 0.84,
+          "yes_bid": 0.83,
+          "yes_ask": 0.84,
+          "previous_price": 0.63,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -22,10 +22,10 @@
         {
           "ticker": "KXNBAGAME-26DEC08BOSATL-ATL",
           "team": "Atlanta",
-          "yes_price": 0.36,
-          "yes_bid": 0.35,
-          "yes_ask": 0.36,
-          "previous_price": 0.4,
+          "yes_price": 0.17,
+          "yes_bid": 0.16,
+          "yes_ask": 0.17,
+          "previous_price": 0.38,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -38,10 +38,10 @@
         {
           "ticker": "KXNBAGAME-26DEC08SASMEM-SAS",
           "team": "San Antonio",
-          "yes_price": 0.77,
-          "yes_bid": 0.77,
-          "yes_ask": 0.78,
-          "previous_price": 0.74,
+          "yes_price": 0.79,
+          "yes_bid": 0.78,
+          "yes_ask": 0.79,
+          "previous_price": 0.77,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -49,10 +49,10 @@
         {
           "ticker": "KXNBAGAME-26DEC08SASMEM-MEM",
           "team": "Memphis",
-          "yes_price": 0.23,
-          "yes_bid": 0.22,
-          "yes_ask": 0.23,
-          "previous_price": 0.26,
+          "yes_price": 0.22,
+          "yes_bid": 0.21,
+          "yes_ask": 0.22,
+          "previous_price": 0.25,
           "volume": null,
           "open_interest": null,
           "status": "active"
