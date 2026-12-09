@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-09T02:43:00Z",
-  "scored": 334,
+  "updated_at": "2026-12-09T05:28:02Z",
+  "scored": 335,
   "won": 205,
-  "lost": 129,
-  "win_rate": 0.6137724550898204,
-  "brier": 0.2354,
-  "log_loss": 0.6649,
+  "lost": 130,
+  "win_rate": 0.6119402985074627,
+  "brier": 0.2355,
+  "log_loss": 0.6652,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 306,
+      "scored": 307,
       "won": 186,
-      "lost": 120,
-      "win_rate": 0.6078431372549019,
-      "brier": 0.2363
+      "lost": 121,
+      "win_rate": 0.6058631921824105,
+      "brier": 0.2365
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3666,17 +3666,19 @@
       "final": "ATL 97 \u00b7 BOS 111",
       "result": "WON",
       "margin_state": "NO PRICE FOUND"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-08",
       "game": "SA at MEM",
+      "model": "NBA v3.2 + PLATT",
       "pick": "MEM",
       "prob": 0.5317,
-      "stake": 50.0,
-      "status": "OPEN"
+      "final": "MEM 91 \u00b7 SA 109",
+      "result": "LOST",
+      "margin_state": "NO PRICE FOUND"
     }
   ],
+  "open_bets": [],
   "settled_bets": [
     {
       "date": "2026-10-16",
@@ -7228,6 +7230,14 @@
       "prob": 0.6309,
       "stake": 50.0,
       "result": "WON"
+    },
+    {
+      "date": "2026-12-08",
+      "game": "SA at MEM",
+      "pick": "MEM",
+      "prob": 0.5317,
+      "stake": 50.0,
+      "result": "LOST"
     }
   ],
   "wallet": {
@@ -7254,6 +7264,6 @@
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-12-09T02:43:25.960671+00:00"
+    "updated_at": "2026-12-09T05:28:29.459812+00:00"
   }
 }
