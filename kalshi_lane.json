@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T05:43:22Z",
-  "scored": 346,
-  "won": 210,
-  "lost": 136,
-  "win_rate": 0.6069364161849711,
-  "brier": 0.2372,
-  "log_loss": 0.669,
+  "updated_at": "2026-12-11T06:13:30Z",
+  "scored": 348,
+  "won": 211,
+  "lost": 137,
+  "win_rate": 0.6063218390804598,
+  "brier": 0.2378,
+  "log_loss": 0.6702,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 318,
-      "won": 191,
-      "lost": 127,
-      "win_rate": 0.60062893081761,
-      "brier": 0.2382
+      "scored": 320,
+      "won": 192,
+      "lost": 128,
+      "win_rate": 0.6,
+      "brier": 0.2389
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3789,6 +3789,17 @@
     },
     {
       "date": "2026-12-10",
+      "game": "UTAH at LAL",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "LAL",
+      "prob": 0.6888,
+      "final": "LAL 119 \u00b7 UTAH 120",
+      "result": "LOST",
+      "price": 0.685,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-10",
       "game": "MIN at SAC",
       "model": "NBA v3.2 + PLATT",
       "pick": "MIN",
@@ -3797,27 +3808,20 @@
       "result": "LOST",
       "price": 0.775,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-10",
+      "game": "HOU at LAC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "HOU",
+      "prob": 0.5391,
+      "final": "LAC 113 \u00b7 HOU 127",
+      "result": "WON",
+      "price": 0.78,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "UTAH at LAL",
-      "pick": "LAL",
-      "prob": 0.6888,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.685,
-      "price_source": "reference"
-    },
-    {
-      "game": "HOU at LAC",
-      "pick": "HOU",
-      "prob": 0.5391,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.78,
-      "price_source": "reference"
-    },
     {
       "game": "SA at BOS",
       "pick": "BOS",
@@ -7500,6 +7504,17 @@
     },
     {
       "date": "2026-12-10",
+      "game": "UTAH at LAL",
+      "pick": "LAL",
+      "prob": 0.6888,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.685,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-10",
       "game": "MIN at SAC",
       "pick": "MIN",
       "prob": 0.8095,
@@ -7508,32 +7523,43 @@
       "price": 0.775,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-10",
+      "game": "HOU at LAC",
+      "pick": "HOU",
+      "prob": 0.5391,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.78,
+      "price_source": "reference",
+      "profit": 14.1
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -462.72,
-    "total_won": 5437.28,
-    "total_lost": 5950.0,
-    "settled_count": 304,
-    "ref_priced_count": 304
+    "balance": -498.62,
+    "total_won": 5451.38,
+    "total_lost": 6000.0,
+    "settled_count": 306,
+    "ref_priced_count": 306
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "31/50",
-    "scored": 31,
-    "won": 21,
+    "progress": "32/50",
+    "scored": 32,
+    "won": 22,
     "lost": 10,
-    "win_rate": 0.6774,
-    "net": 7.04,
-    "per_bet": 0.23,
-    "net_ex_top": -46.05,
-    "control_per_bet": -7.18,
+    "win_rate": 0.6875,
+    "net": 21.14,
+    "per_bet": 0.66,
+    "net_ex_top": -31.95,
+    "control_per_bet": -7.64,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 1,
-    "updated_at": "2026-12-11T05:43:55.331328+00:00"
+    "open_eligible": 0,
+    "updated_at": "2026-12-11T06:14:02.426471+00:00"
   }
 }
