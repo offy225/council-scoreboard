@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:43:05Z",
+  "updated_at": "2026-12-11T03:58:15Z",
   "scored": 343,
   "won": 209,
   "lost": 134,
@@ -3811,6 +3811,15 @@
       "status": "OPEN",
       "price": 0.78,
       "price_source": "reference"
+    },
+    {
+      "game": "SA at BOS",
+      "pick": "BOS",
+      "prob": 0.7749,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.445,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -7486,6 +7495,6 @@
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 1,
-    "updated_at": "2026-12-11T03:43:34.058824+00:00"
+    "updated_at": "2026-12-11T03:58:44.453821+00:00"
   }
 }
