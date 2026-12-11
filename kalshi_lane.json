@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T04:43:16Z",
-  "scored": 344,
+  "updated_at": "2026-12-11T05:43:22Z",
+  "scored": 346,
   "won": 210,
-  "lost": 134,
-  "win_rate": 0.6104651162790697,
-  "brier": 0.2358,
-  "log_loss": 0.6657,
+  "lost": 136,
+  "win_rate": 0.6069364161849711,
+  "brier": 0.2372,
+  "log_loss": 0.669,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 316,
+      "scored": 318,
       "won": 191,
-      "lost": 125,
-      "win_rate": 0.6044303797468354,
-      "brier": 0.2367
+      "lost": 127,
+      "win_rate": 0.60062893081761,
+      "brier": 0.2382
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3775,18 +3775,31 @@
       "result": "WON",
       "price": 0.595,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-10",
       "game": "DEN at GS",
+      "model": "NBA v3.2 + PLATT",
       "pick": "DEN",
       "prob": 0.5437,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "GS 142 \u00b7 DEN 117",
+      "result": "LOST",
       "price": 0.515,
       "price_source": "reference"
     },
+    {
+      "date": "2026-12-10",
+      "game": "MIN at SAC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIN",
+      "prob": 0.8095,
+      "final": "SAC 109 \u00b7 MIN 106",
+      "result": "LOST",
+      "price": 0.775,
+      "price_source": "reference"
+    }
+  ],
+  "open_bets": [
     {
       "game": "UTAH at LAL",
       "pick": "LAL",
@@ -3794,15 +3807,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.685,
-      "price_source": "reference"
-    },
-    {
-      "game": "MIN at SAC",
-      "pick": "MIN",
-      "prob": 0.8095,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.775,
       "price_source": "reference"
     },
     {
@@ -7482,15 +7486,37 @@
       "price": 0.595,
       "price_source": "reference",
       "profit": 34.03
+    },
+    {
+      "date": "2026-12-10",
+      "game": "DEN at GS",
+      "pick": "DEN",
+      "prob": 0.5437,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.515,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-10",
+      "game": "MIN at SAC",
+      "pick": "MIN",
+      "prob": 0.8095,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.775,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -362.72,
+    "balance": -462.72,
     "total_won": 5437.28,
-    "total_lost": 5850.0,
-    "settled_count": 302,
-    "ref_priced_count": 302
+    "total_lost": 5950.0,
+    "settled_count": 304,
+    "ref_priced_count": 304
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -7504,10 +7530,10 @@
     "net": 7.04,
     "per_bet": 0.23,
     "net_ex_top": -46.05,
-    "control_per_bet": -5.19,
+    "control_per_bet": -7.18,
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 1,
-    "updated_at": "2026-12-11T04:43:45.502843+00:00"
+    "updated_at": "2026-12-11T05:43:55.331328+00:00"
   }
 }
