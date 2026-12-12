@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T13:38:02Z",
-  "scored": 348,
-  "won": 211,
+  "updated_at": "2026-12-12T03:43:04Z",
+  "scored": 349,
+  "won": 212,
   "lost": 137,
-  "win_rate": 0.6063218390804598,
-  "brier": 0.2378,
-  "log_loss": 0.6702,
+  "win_rate": 0.6074498567335244,
+  "brier": 0.2373,
+  "log_loss": 0.6691,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 320,
-      "won": 192,
+      "scored": 321,
+      "won": 193,
       "lost": 128,
-      "win_rate": 0.6,
-      "brier": 0.2389
+      "win_rate": 0.6012461059190031,
+      "brier": 0.2383
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3819,19 +3819,20 @@
       "result": "WON",
       "price": 0.78,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-11",
       "game": "SA at BOS",
+      "model": "NBA v3.2 + PLATT",
       "pick": "BOS",
       "prob": 0.7749,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "BOS 94 \u00b7 SA 84",
+      "result": "WON",
       "price": 0.445,
       "price_source": "reference"
     }
   ],
+  "open_bets": [],
   "settled_bets": [
     {
       "date": "2026-10-16",
@@ -7534,15 +7535,26 @@
       "price": 0.78,
       "price_source": "reference",
       "profit": 14.1
+    },
+    {
+      "date": "2026-12-11",
+      "game": "SA at BOS",
+      "pick": "BOS",
+      "prob": 0.7749,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.445,
+      "price_source": "reference",
+      "profit": 62.36
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -498.62,
-    "total_won": 5451.38,
+    "balance": -436.26,
+    "total_won": 5513.74,
     "total_lost": 6000.0,
-    "settled_count": 306,
-    "ref_priced_count": 306
+    "settled_count": 307,
+    "ref_priced_count": 307
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -7560,6 +7572,6 @@
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 0,
-    "updated_at": "2026-12-11T13:38:31.190767+00:00"
+    "updated_at": "2026-12-12T03:43:40.452942+00:00"
   }
 }
