@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:43:04Z",
+  "updated_at": "2026-12-12T03:57:21Z",
   "scored": 349,
   "won": 212,
   "lost": 137,
@@ -3832,7 +3832,80 @@
       "price_source": "reference"
     }
   ],
-  "open_bets": [],
+  "open_bets": [
+    {
+      "game": "MIL at MEM",
+      "pick": "MEM",
+      "prob": 0.6441,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.765,
+      "price_source": "reference"
+    },
+    {
+      "game": "CHA at WSH",
+      "pick": "WSH",
+      "prob": 0.5755,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.505,
+      "price_source": "reference"
+    },
+    {
+      "game": "ORL at PHI",
+      "pick": "PHI",
+      "prob": 0.5201,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.575,
+      "price_source": "reference"
+    },
+    {
+      "game": "GS at CLE",
+      "pick": "CLE",
+      "prob": 0.6425,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.56,
+      "price_source": "reference"
+    },
+    {
+      "game": "NY at MIA",
+      "pick": "MIA",
+      "prob": 0.6546,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.56,
+      "price_source": "reference"
+    },
+    {
+      "game": "MIN at PHX",
+      "pick": "MIN",
+      "prob": 0.6025,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.555,
+      "price_source": "reference"
+    },
+    {
+      "game": "DEN at UTAH",
+      "pick": "DEN",
+      "prob": 0.5437,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.655,
+      "price_source": "reference"
+    },
+    {
+      "game": "ATL at POR",
+      "pick": "POR",
+      "prob": 0.5859,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.535,
+      "price_source": "reference"
+    }
+  ],
   "settled_bets": [
     {
       "date": "2026-10-16",
@@ -7571,7 +7644,7 @@
     "control_per_bet": -7.64,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 0,
-    "updated_at": "2026-12-12T03:43:40.452942+00:00"
+    "open_eligible": 7,
+    "updated_at": "2026-12-12T03:58:03.572468+00:00"
   }
 }
