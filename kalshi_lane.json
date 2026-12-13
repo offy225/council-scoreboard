@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:43:07Z",
+  "updated_at": "2026-12-13T03:58:11Z",
   "scored": 353,
   "won": 213,
   "lost": 140,
@@ -3912,6 +3912,60 @@
       "status": "OPEN",
       "price": 0.535,
       "price_source": "reference"
+    },
+    {
+      "game": "BOS at BKN",
+      "pick": "BOS",
+      "prob": 0.8572,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.755,
+      "price_source": "reference"
+    },
+    {
+      "game": "TOR at OKC",
+      "pick": "OKC",
+      "prob": 0.7436,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.615,
+      "price_source": "reference"
+    },
+    {
+      "game": "DET at IND",
+      "pick": "DET",
+      "prob": 0.6833,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.48,
+      "price_source": "reference"
+    },
+    {
+      "game": "HOU at CHI",
+      "pick": "HOU",
+      "prob": 0.7603,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.79,
+      "price_source": "reference"
+    },
+    {
+      "game": "LAC at SA",
+      "pick": "LAC",
+      "prob": 0.5235,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.32,
+      "price_source": "reference"
+    },
+    {
+      "game": "NO at SAC",
+      "pick": "NO",
+      "prob": 0.6514,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.595,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -7696,7 +7750,7 @@
     "control_per_bet": -8.29,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 3,
-    "updated_at": "2026-12-13T03:43:36.912597+00:00"
+    "open_eligible": 5,
+    "updated_at": "2026-12-13T03:58:44.742089+00:00"
   }
 }
