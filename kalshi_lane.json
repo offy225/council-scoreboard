@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-13T22:43:03Z",
-  "scored": 358,
-  "won": 217,
+  "updated_at": "2026-12-13T23:12:55Z",
+  "scored": 359,
+  "won": 218,
   "lost": 141,
-  "win_rate": 0.6061452513966481,
-  "brier": 0.2368,
-  "log_loss": 0.668,
+  "win_rate": 0.6072423398328691,
+  "brier": 0.2364,
+  "log_loss": 0.6669,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 330,
-      "won": 198,
+      "scored": 331,
+      "won": 199,
       "lost": 132,
-      "win_rate": 0.6,
-      "brier": 0.2378
+      "win_rate": 0.6012084592145015,
+      "brier": 0.2373
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3929,18 +3929,20 @@
       "result": "WON",
       "price": 0.755,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-13",
+      "game": "TOR at OKC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "OKC",
+      "prob": 0.7436,
+      "final": "OKC 116 \u00b7 TOR 110",
+      "result": "WON",
+      "price": 0.615,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "TOR at OKC",
-      "pick": "OKC",
-      "prob": 0.7436,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.615,
-      "price_source": "reference"
-    },
     {
       "game": "DET at IND",
       "pick": "DET",
@@ -7790,15 +7792,26 @@
       "price": 0.755,
       "price_source": "reference",
       "profit": 16.23
+    },
+    {
+      "date": "2026-12-13",
+      "game": "TOR at OKC",
+      "pick": "OKC",
+      "prob": 0.7436,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.615,
+      "price_source": "reference",
+      "profit": 31.3
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -498.96,
-    "total_won": 5651.04,
+    "balance": -467.66,
+    "total_won": 5682.34,
     "total_lost": 6200.0,
-    "settled_count": 316,
-    "ref_priced_count": 316
+    "settled_count": 317,
+    "ref_priced_count": 317
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -7816,6 +7829,6 @@
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 2,
-    "updated_at": "2026-12-13T22:43:33.148590+00:00"
+    "updated_at": "2026-12-13T23:13:18.998538+00:00"
   }
 }
