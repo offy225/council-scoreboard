@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-13T03:13:07Z",
-  "scored": 352,
+  "updated_at": "2026-12-13T03:43:07Z",
+  "scored": 353,
   "won": 213,
-  "lost": 139,
-  "win_rate": 0.6051136363636364,
-  "brier": 0.2373,
-  "log_loss": 0.6691,
+  "lost": 140,
+  "win_rate": 0.603399433427762,
+  "brier": 0.2378,
+  "log_loss": 0.6701,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 324,
+      "scored": 325,
       "won": 194,
-      "lost": 130,
-      "win_rate": 0.5987654320987654,
-      "brier": 0.2384
+      "lost": 131,
+      "win_rate": 0.5969230769230769,
+      "brier": 0.2389
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3863,18 +3863,20 @@
       "result": "LOST",
       "price": 0.575,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-12",
+      "game": "GS at CLE",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "CLE",
+      "prob": 0.6425,
+      "final": "CLE 106 \u00b7 GS 116",
+      "result": "LOST",
+      "price": 0.56,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "GS at CLE",
-      "pick": "CLE",
-      "prob": 0.6425,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.56,
-      "price_source": "reference"
-    },
     {
       "game": "NY at MIA",
       "pick": "MIA",
@@ -7658,32 +7660,43 @@
       "price": 0.575,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-12",
+      "game": "GS at CLE",
+      "pick": "CLE",
+      "prob": 0.6425,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.56,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -520.9,
+    "balance": -570.9,
     "total_won": 5529.1,
-    "total_lost": 6100.0,
-    "settled_count": 310,
-    "ref_priced_count": 310
+    "total_lost": 6150.0,
+    "settled_count": 311,
+    "ref_priced_count": 311
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "35/50",
-    "scored": 35,
+    "progress": "36/50",
+    "scored": 36,
     "won": 23,
-    "lost": 12,
-    "win_rate": 0.6571,
-    "net": -63.5,
-    "per_bet": -1.81,
-    "net_ex_top": -116.59,
-    "control_per_bet": -7.48,
+    "lost": 13,
+    "win_rate": 0.6389,
+    "net": -113.5,
+    "per_bet": -3.15,
+    "net_ex_top": -166.59,
+    "control_per_bet": -8.29,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 4,
-    "updated_at": "2026-12-13T03:13:38.745506+00:00"
+    "open_eligible": 3,
+    "updated_at": "2026-12-13T03:43:36.912597+00:00"
   }
 }
