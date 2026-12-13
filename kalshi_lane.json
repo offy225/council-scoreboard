@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-13T13:38:10Z",
-  "scored": 357,
-  "won": 216,
+  "updated_at": "2026-12-13T22:43:03Z",
+  "scored": 358,
+  "won": 217,
   "lost": 141,
-  "win_rate": 0.6050420168067226,
-  "brier": 0.2375,
-  "log_loss": 0.6694,
+  "win_rate": 0.6061452513966481,
+  "brier": 0.2368,
+  "log_loss": 0.668,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 329,
-      "won": 197,
+      "scored": 330,
+      "won": 198,
       "lost": 132,
-      "win_rate": 0.5987841945288754,
-      "brier": 0.2385
+      "win_rate": 0.6,
+      "brier": 0.2378
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3918,18 +3918,20 @@
       "result": "LOST",
       "price": 0.535,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-13",
+      "game": "BOS at BKN",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "BOS",
+      "prob": 0.8572,
+      "final": "BKN 105 \u00b7 BOS 115",
+      "result": "WON",
+      "price": 0.755,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "BOS at BKN",
-      "pick": "BOS",
-      "prob": 0.8572,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.755,
-      "price_source": "reference"
-    },
     {
       "game": "TOR at OKC",
       "pick": "OKC",
@@ -7777,15 +7779,26 @@
       "price": 0.535,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-13",
+      "game": "BOS at BKN",
+      "pick": "BOS",
+      "prob": 0.8572,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.755,
+      "price_source": "reference",
+      "profit": 16.23
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -515.19,
-    "total_won": 5634.81,
+    "balance": -498.96,
+    "total_won": 5651.04,
     "total_lost": 6200.0,
-    "settled_count": 315,
-    "ref_priced_count": 315
+    "settled_count": 316,
+    "ref_priced_count": 316
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -7803,6 +7816,6 @@
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 2,
-    "updated_at": "2026-12-13T13:38:41.881700+00:00"
+    "updated_at": "2026-12-13T22:43:33.148590+00:00"
   }
 }
