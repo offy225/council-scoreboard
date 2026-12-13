@@ -1,139 +1,58 @@
 {
-  "fetched_at_utc": "2026-12-13T00:58:36Z",
-  "fetched_at_et": "2026-12-12 07:58 PM ET",
-  "game_date": "2026-12-12",
+  "fetched_at_utc": "2026-12-13T16:58:32Z",
+  "fetched_at_et": "2026-12-13 11:58 AM ET",
+  "game_date": "2026-12-13",
   "series": "KXNBAGAME",
   "source": "Kalshi public API (api.elections.kalshi.com), read-only",
   "games": [
     {
-      "event_ticker": "KXNBAGAME-26DEC12ATLPOR",
+      "event_ticker": "KXNBAGAME-26DEC13BOSBKN",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC12ATLPOR-POR",
-          "team": "Portland",
+          "ticker": "KXNBAGAME-26DEC13BOSBKN-BOS",
+          "team": "Boston",
+          "yes_price": 0.75,
+          "yes_bid": 0.73,
+          "yes_ask": 0.75,
+          "previous_price": 0.74,
+          "volume": null,
+          "open_interest": null,
+          "status": "active"
+        },
+        {
+          "ticker": "KXNBAGAME-26DEC13BOSBKN-BKN",
+          "team": "Brooklyn",
+          "yes_price": 0.27,
+          "yes_bid": 0.26,
+          "yes_ask": 0.27,
+          "previous_price": 0.26,
+          "volume": null,
+          "open_interest": null,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXNBAGAME-26DEC13DETIND",
+      "markets": [
+        {
+          "ticker": "KXNBAGAME-26DEC13DETIND-IND",
+          "team": "Indiana",
           "yes_price": 0.53,
           "yes_bid": 0.52,
           "yes_ask": 0.53,
-          "previous_price": 0.56,
+          "previous_price": 0.53,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC12ATLPOR-ATL",
-          "team": "Atlanta",
-          "yes_price": 0.49,
-          "yes_bid": 0.47,
-          "yes_ask": 0.49,
-          "previous_price": 0.46,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC12CHAWAS",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC12CHAWAS-WAS",
-          "team": "Washington",
-          "yes_price": 0.9,
-          "yes_bid": 0.9,
-          "yes_ask": 0.91,
-          "previous_price": 0.5,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC12CHAWAS-CHA",
-          "team": "Charlotte",
-          "yes_price": 0.08,
-          "yes_bid": 0.08,
-          "yes_ask": 0.09,
-          "previous_price": 0.5,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC12DENUTA",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC12DENUTA-UTA",
-          "team": "Utah",
-          "yes_price": 0.34,
-          "yes_bid": 0.32,
-          "yes_ask": 0.34,
-          "previous_price": 0.34,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC12DENUTA-DEN",
-          "team": "Denver",
-          "yes_price": 0.68,
-          "yes_bid": 0.67,
-          "yes_ask": 0.68,
-          "previous_price": 0.67,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC12GSWCLE",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC12GSWCLE-GSW",
-          "team": "Golden State",
-          "yes_price": 0.44,
-          "yes_bid": 0.43,
-          "yes_ask": 0.44,
-          "previous_price": 0.46,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC12GSWCLE-CLE",
-          "team": "Cleveland",
-          "yes_price": 0.56,
-          "yes_bid": 0.56,
-          "yes_ask": 0.57,
-          "previous_price": 0.56,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        }
-      ]
-    },
-    {
-      "event_ticker": "KXNBAGAME-26DEC12MINPHX",
-      "markets": [
-        {
-          "ticker": "KXNBAGAME-26DEC12MINPHX-PHX",
-          "team": "Phoenix",
+          "ticker": "KXNBAGAME-26DEC13DETIND-DET",
+          "team": "Detroit",
           "yes_price": 0.47,
           "yes_bid": 0.46,
           "yes_ask": 0.47,
-          "previous_price": 0.44,
-          "volume": null,
-          "open_interest": null,
-          "status": "active"
-        },
-        {
-          "ticker": "KXNBAGAME-26DEC12MINPHX-MIN",
-          "team": "Minnesota",
-          "yes_price": 0.54,
-          "yes_bid": 0.53,
-          "yes_ask": 0.54,
-          "previous_price": 0.56,
+          "previous_price": 0.5,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -141,26 +60,26 @@
       ]
     },
     {
-      "event_ticker": "KXNBAGAME-26DEC12NYKMIA",
+      "event_ticker": "KXNBAGAME-26DEC13HOUCHI",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC12NYKMIA-NYK",
-          "team": "New York",
-          "yes_price": 0.49,
-          "yes_bid": 0.48,
-          "yes_ask": 0.49,
-          "previous_price": 0.43,
+          "ticker": "KXNBAGAME-26DEC13HOUCHI-HOU",
+          "team": "Houston",
+          "yes_price": 0.79,
+          "yes_bid": 0.78,
+          "yes_ask": 0.79,
+          "previous_price": 0.77,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC12NYKMIA-MIA",
-          "team": "Miami",
-          "yes_price": 0.53,
-          "yes_bid": 0.52,
-          "yes_ask": 0.53,
-          "previous_price": 0.57,
+          "ticker": "KXNBAGAME-26DEC13HOUCHI-CHI",
+          "team": "Chicago",
+          "yes_price": 0.22,
+          "yes_bid": 0.21,
+          "yes_ask": 0.22,
+          "previous_price": 0.25,
           "volume": null,
           "open_interest": null,
           "status": "active"
@@ -168,26 +87,80 @@
       ]
     },
     {
-      "event_ticker": "KXNBAGAME-26DEC12ORLPHI",
+      "event_ticker": "KXNBAGAME-26DEC13LACSAS",
       "markets": [
         {
-          "ticker": "KXNBAGAME-26DEC12ORLPHI-PHI",
-          "team": "Philadelphia",
-          "yes_price": 0.25,
-          "yes_bid": 0.24,
-          "yes_ask": 0.25,
-          "previous_price": 0.58,
+          "ticker": "KXNBAGAME-26DEC13LACSAS-SAS",
+          "team": "San Antonio",
+          "yes_price": 0.72,
+          "yes_bid": 0.71,
+          "yes_ask": 0.72,
+          "previous_price": 0.8,
           "volume": null,
           "open_interest": null,
           "status": "active"
         },
         {
-          "ticker": "KXNBAGAME-26DEC12ORLPHI-ORL",
-          "team": "Orlando",
-          "yes_price": 0.75,
-          "yes_bid": 0.75,
-          "yes_ask": 0.76,
-          "previous_price": 0.43,
+          "ticker": "KXNBAGAME-26DEC13LACSAS-LAC",
+          "team": "Los Angeles C",
+          "yes_price": 0.29,
+          "yes_bid": 0.28,
+          "yes_ask": 0.29,
+          "previous_price": 0.2,
+          "volume": null,
+          "open_interest": null,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXNBAGAME-26DEC13NOPSAC",
+      "markets": [
+        {
+          "ticker": "KXNBAGAME-26DEC13NOPSAC-SAC",
+          "team": "Sacramento",
+          "yes_price": 0.38,
+          "yes_bid": 0.37,
+          "yes_ask": 0.38,
+          "previous_price": 0.4,
+          "volume": null,
+          "open_interest": null,
+          "status": "active"
+        },
+        {
+          "ticker": "KXNBAGAME-26DEC13NOPSAC-NOP",
+          "team": "New Orleans",
+          "yes_price": 0.63,
+          "yes_bid": 0.62,
+          "yes_ask": 0.63,
+          "previous_price": 0.61,
+          "volume": null,
+          "open_interest": null,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "event_ticker": "KXNBAGAME-26DEC13TOROKC",
+      "markets": [
+        {
+          "ticker": "KXNBAGAME-26DEC13TOROKC-TOR",
+          "team": "Toronto",
+          "yes_price": 0.37,
+          "yes_bid": 0.37,
+          "yes_ask": 0.38,
+          "previous_price": 0.38,
+          "volume": null,
+          "open_interest": null,
+          "status": "active"
+        },
+        {
+          "ticker": "KXNBAGAME-26DEC13TOROKC-OKC",
+          "team": "Oklahoma City",
+          "yes_price": 0.64,
+          "yes_bid": 0.63,
+          "yes_ask": 0.64,
+          "previous_price": 0.66,
           "volume": null,
           "open_interest": null,
           "status": "active"
