@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:43:14Z",
+  "updated_at": "2026-12-15T03:58:19Z",
   "scored": 370,
   "won": 224,
   "lost": 146,
@@ -4099,6 +4099,24 @@
       "status": "OPEN",
       "price": 0.695,
       "price_source": "reference"
+    },
+    {
+      "game": "SA at CLE",
+      "pick": "CLE",
+      "prob": 0.6096,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.365,
+      "price_source": "reference"
+    },
+    {
+      "game": "DEN at POR",
+      "pick": "POR",
+      "prob": 0.5156,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.43,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -8070,7 +8088,7 @@
     "control_per_bet": -5.4,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 3,
-    "updated_at": "2026-12-15T03:43:52.029831+00:00"
+    "open_eligible": 4,
+    "updated_at": "2026-12-15T03:58:48.900757+00:00"
   }
 }
