@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-15T04:28:46Z",
-  "scored": 373,
-  "won": 226,
+  "updated_at": "2026-12-15T05:43:14Z",
+  "scored": 374,
+  "won": 227,
   "lost": 147,
-  "win_rate": 0.6058981233243967,
-  "brier": 0.2386,
-  "log_loss": 0.6723,
+  "win_rate": 0.606951871657754,
+  "brier": 0.2382,
+  "log_loss": 0.6716,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 345,
-      "won": 207,
+      "scored": 346,
+      "won": 208,
       "lost": 138,
-      "win_rate": 0.6,
-      "brier": 0.2397
+      "win_rate": 0.6011560693641619,
+      "brier": 0.2393
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4094,18 +4094,20 @@
       "result": "WON",
       "price": 0.655,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-14",
+      "game": "NO at LAL",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "LAL",
+      "prob": 0.6808,
+      "final": "LAL 111 \u00b7 NO 103",
+      "result": "WON",
+      "price": 0.695,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "NO at LAL",
-      "pick": "LAL",
-      "prob": 0.6808,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.695,
-      "price_source": "reference"
-    },
     {
       "game": "SA at CLE",
       "pick": "CLE",
@@ -8102,32 +8104,43 @@
       "price": 0.655,
       "price_source": "reference",
       "profit": 26.34
+    },
+    {
+      "date": "2026-12-14",
+      "game": "NO at LAL",
+      "pick": "LAL",
+      "prob": 0.6808,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.695,
+      "price_source": "reference",
+      "profit": 21.94
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -498.26,
-    "total_won": 5951.74,
+    "balance": -476.32,
+    "total_won": 5973.68,
     "total_lost": 6500.0,
-    "settled_count": 331,
-    "ref_priced_count": 331
+    "settled_count": 332,
+    "ref_priced_count": 332
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "48/50",
-    "scored": 48,
-    "won": 33,
+    "progress": "49/50",
+    "scored": 49,
+    "won": 34,
     "lost": 15,
-    "win_rate": 0.6875,
-    "net": 96.68,
-    "per_bet": 2.01,
-    "net_ex_top": 42.51,
-    "control_per_bet": -4.98,
+    "win_rate": 0.6939,
+    "net": 118.62,
+    "per_bet": 2.42,
+    "net_ex_top": 64.45,
+    "control_per_bet": -4.61,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 2,
-    "updated_at": "2026-12-15T04:29:19.727644+00:00"
+    "open_eligible": 1,
+    "updated_at": "2026-12-15T05:43:47.301900+00:00"
   }
 }
