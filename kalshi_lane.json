@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-14T13:37:57Z",
-  "scored": 363,
-  "won": 219,
+  "updated_at": "2026-12-15T02:28:22Z",
+  "scored": 364,
+  "won": 220,
   "lost": 144,
-  "win_rate": 0.6033057851239669,
-  "brier": 0.2377,
-  "log_loss": 0.6699,
+  "win_rate": 0.6043956043956044,
+  "brier": 0.2376,
+  "log_loss": 0.6697,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 335,
-      "won": 200,
+      "scored": 336,
+      "won": 201,
       "lost": 135,
-      "win_rate": 0.5970149253731343,
-      "brier": 0.2388
+      "win_rate": 0.5982142857142857,
+      "brier": 0.2387
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3984,6 +3984,17 @@
       "result": "WON",
       "price": 0.595,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-14",
+      "game": "PHI at ORL",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "ORL",
+      "prob": 0.5531,
+      "final": "ORL 133 \u00b7 PHI 101",
+      "result": "WON",
+      "price": 0.435,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
@@ -4003,15 +4014,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.705,
-      "price_source": "reference"
-    },
-    {
-      "game": "PHI at ORL",
-      "pick": "ORL",
-      "prob": 0.5531,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.435,
       "price_source": "reference"
     },
     {
@@ -7954,15 +7956,26 @@
       "price": 0.595,
       "price_source": "reference",
       "profit": 34.03
+    },
+    {
+      "date": "2026-12-14",
+      "game": "PHI at ORL",
+      "pick": "ORL",
+      "prob": 0.5531,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.435,
+      "price_source": "reference",
+      "profit": 64.94
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -583.63,
-    "total_won": 5716.37,
+    "balance": -518.69,
+    "total_won": 5781.31,
     "total_lost": 6350.0,
-    "settled_count": 321,
-    "ref_priced_count": 321
+    "settled_count": 322,
+    "ref_priced_count": 322
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -7980,6 +7993,6 @@
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 8,
-    "updated_at": "2026-12-14T13:38:23.628504+00:00"
+    "updated_at": "2026-12-15T02:28:56.764486+00:00"
   }
 }
