@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-15T04:13:11Z",
-  "scored": 371,
-  "won": 224,
+  "updated_at": "2026-12-15T04:28:46Z",
+  "scored": 373,
+  "won": 226,
   "lost": 147,
-  "win_rate": 0.6037735849056604,
-  "brier": 0.2388,
-  "log_loss": 0.6728,
+  "win_rate": 0.6058981233243967,
+  "brier": 0.2386,
+  "log_loss": 0.6723,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 343,
-      "won": 205,
+      "scored": 345,
+      "won": 207,
       "lost": 138,
-      "win_rate": 0.597667638483965,
-      "brier": 0.2399
+      "win_rate": 0.6,
+      "brier": 0.2397
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4072,27 +4072,31 @@
       "result": "LOST",
       "price": 0.625,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-14",
       "game": "ATL at PHX",
+      "model": "NBA v3.2 + PLATT",
       "pick": "PHX",
       "prob": 0.5085,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "PHX 124 \u00b7 ATL 106",
+      "result": "WON",
       "price": 0.57,
       "price_source": "reference"
     },
     {
+      "date": "2026-12-14",
       "game": "MIN at UTAH",
+      "model": "NBA v3.2 + PLATT",
       "pick": "MIN",
       "prob": 0.6028,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "UTAH 115 \u00b7 MIN 119",
+      "result": "WON",
       "price": 0.655,
       "price_source": "reference"
-    },
+    }
+  ],
+  "open_bets": [
     {
       "game": "NO at LAL",
       "pick": "LAL",
@@ -8076,32 +8080,54 @@
       "price": 0.625,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-14",
+      "game": "ATL at PHX",
+      "pick": "PHX",
+      "prob": 0.5085,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.57,
+      "price_source": "reference",
+      "profit": 37.72
+    },
+    {
+      "date": "2026-12-14",
+      "game": "MIN at UTAH",
+      "pick": "MIN",
+      "prob": 0.6028,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.655,
+      "price_source": "reference",
+      "profit": 26.34
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -562.31,
-    "total_won": 5887.69,
+    "balance": -498.26,
+    "total_won": 5951.74,
     "total_lost": 6500.0,
-    "settled_count": 329,
-    "ref_priced_count": 329
+    "settled_count": 331,
+    "ref_priced_count": 331
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "46/50",
-    "scored": 46,
-    "won": 31,
+    "progress": "48/50",
+    "scored": 48,
+    "won": 33,
     "lost": 15,
-    "win_rate": 0.6739,
-    "net": 32.62,
-    "per_bet": 0.71,
-    "net_ex_top": -21.55,
-    "control_per_bet": -6.04,
+    "win_rate": 0.6875,
+    "net": 96.68,
+    "per_bet": 2.01,
+    "net_ex_top": 42.51,
+    "control_per_bet": -4.98,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 4,
-    "updated_at": "2026-12-15T04:13:39.994074+00:00"
+    "open_eligible": 2,
+    "updated_at": "2026-12-15T04:29:19.727644+00:00"
   }
 }
