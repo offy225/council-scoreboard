@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-15T02:28:22Z",
-  "scored": 364,
+  "updated_at": "2026-12-15T02:43:11Z",
+  "scored": 366,
   "won": 220,
-  "lost": 144,
-  "win_rate": 0.6043956043956044,
-  "brier": 0.2376,
-  "log_loss": 0.6697,
+  "lost": 146,
+  "win_rate": 0.6010928961748634,
+  "brier": 0.2391,
+  "log_loss": 0.6733,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 336,
+      "scored": 338,
       "won": 201,
-      "lost": 135,
-      "win_rate": 0.5982142857142857,
-      "brier": 0.2387
+      "lost": 137,
+      "win_rate": 0.5946745562130178,
+      "brier": 0.2403
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -3987,6 +3987,28 @@
     },
     {
       "date": "2026-12-14",
+      "game": "TOR at CHA",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "TOR",
+      "prob": 0.5544,
+      "final": "CHA 110 \u00b7 TOR 99",
+      "result": "LOST",
+      "price": 0.51,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-14",
+      "game": "BKN at DET",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "DET",
+      "prob": 0.8429,
+      "final": "DET 106 \u00b7 BKN 108",
+      "result": "LOST",
+      "price": 0.705,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-14",
       "game": "PHI at ORL",
       "model": "NBA v3.2 + PLATT",
       "pick": "ORL",
@@ -3998,24 +4020,6 @@
     }
   ],
   "open_bets": [
-    {
-      "game": "TOR at CHA",
-      "pick": "TOR",
-      "prob": 0.5544,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.51,
-      "price_source": "reference"
-    },
-    {
-      "game": "BKN at DET",
-      "pick": "DET",
-      "prob": 0.8429,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.705,
-      "price_source": "reference"
-    },
     {
       "game": "WSH at BOS",
       "pick": "BOS",
@@ -7959,6 +7963,28 @@
     },
     {
       "date": "2026-12-14",
+      "game": "TOR at CHA",
+      "pick": "TOR",
+      "prob": 0.5544,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.51,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-14",
+      "game": "BKN at DET",
+      "pick": "DET",
+      "prob": 0.8429,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.705,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-14",
       "game": "PHI at ORL",
       "pick": "ORL",
       "prob": 0.5531,
@@ -7971,28 +7997,28 @@
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -518.69,
+    "balance": -618.69,
     "total_won": 5781.31,
-    "total_lost": 6350.0,
-    "settled_count": 322,
-    "ref_priced_count": 322
+    "total_lost": 6450.0,
+    "settled_count": 324,
+    "ref_priced_count": 324
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "41/50",
-    "scored": 41,
+    "progress": "42/50",
+    "scored": 42,
     "won": 27,
-    "lost": 14,
-    "win_rate": 0.6585,
-    "net": -23.75,
-    "per_bet": -0.58,
-    "net_ex_top": -76.84,
-    "control_per_bet": -7.16,
+    "lost": 15,
+    "win_rate": 0.6429,
+    "net": -73.75,
+    "per_bet": -1.76,
+    "net_ex_top": -126.84,
+    "control_per_bet": -7.37,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 8,
-    "updated_at": "2026-12-15T02:28:56.764486+00:00"
+    "open_eligible": 7,
+    "updated_at": "2026-12-15T02:43:41.604827+00:00"
   }
 }
