@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-15T03:28:20Z",
-  "scored": 368,
-  "won": 222,
+  "updated_at": "2026-12-15T03:43:14Z",
+  "scored": 370,
+  "won": 224,
   "lost": 146,
-  "win_rate": 0.6032608695652174,
-  "brier": 0.2383,
-  "log_loss": 0.6716,
+  "win_rate": 0.6054054054054054,
+  "brier": 0.2379,
+  "log_loss": 0.6706,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 340,
-      "won": 203,
+      "scored": 342,
+      "won": 205,
       "lost": 137,
-      "win_rate": 0.5970588235294118,
-      "brier": 0.2394
+      "win_rate": 0.5994152046783626,
+      "brier": 0.2389
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4031,6 +4031,17 @@
     },
     {
       "date": "2026-12-14",
+      "game": "MIA at CHI",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIA",
+      "prob": 0.7163,
+      "final": "CHI 120 \u00b7 MIA 125",
+      "result": "WON",
+      "price": 0.73,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-14",
       "game": "MIL at DAL",
       "model": "NBA v3.2 + PLATT",
       "pick": "DAL",
@@ -4039,27 +4050,20 @@
       "result": "WON",
       "price": 0.71,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-14",
+      "game": "GS at MEM",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MEM",
+      "prob": 0.5223,
+      "final": "MEM 135 \u00b7 GS 129",
+      "result": "WON",
+      "price": 0.48,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "MIA at CHI",
-      "pick": "MIA",
-      "prob": 0.7163,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.73,
-      "price_source": "reference"
-    },
-    {
-      "game": "GS at MEM",
-      "pick": "MEM",
-      "prob": 0.5223,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.48,
-      "price_source": "reference"
-    },
     {
       "game": "NY at HOU",
       "pick": "HOU",
@@ -8011,6 +8015,17 @@
     },
     {
       "date": "2026-12-14",
+      "game": "MIA at CHI",
+      "pick": "MIA",
+      "prob": 0.7163,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.73,
+      "price_source": "reference",
+      "profit": 18.49
+    },
+    {
+      "date": "2026-12-14",
       "game": "MIL at DAL",
       "pick": "DAL",
       "prob": 0.6312,
@@ -8019,32 +8034,43 @@
       "price": 0.71,
       "price_source": "reference",
       "profit": 20.42
+    },
+    {
+      "date": "2026-12-14",
+      "game": "GS at MEM",
+      "pick": "MEM",
+      "prob": 0.5223,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.48,
+      "price_source": "reference",
+      "profit": 54.17
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -584.97,
-    "total_won": 5815.03,
+    "balance": -512.31,
+    "total_won": 5887.69,
     "total_lost": 6450.0,
-    "settled_count": 326,
-    "ref_priced_count": 326
+    "settled_count": 328,
+    "ref_priced_count": 328
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "collecting",
-    "progress": "44/50",
-    "scored": 44,
-    "won": 29,
+    "progress": "46/50",
+    "scored": 46,
+    "won": 31,
     "lost": 15,
-    "win_rate": 0.6591,
-    "net": -40.04,
-    "per_bet": -0.91,
-    "net_ex_top": -93.13,
-    "control_per_bet": -6.65,
+    "win_rate": 0.6739,
+    "net": 32.62,
+    "per_bet": 0.71,
+    "net_ex_top": -21.55,
+    "control_per_bet": -5.4,
     "first_half_net": -58.92,
     "last_half_net": null,
-    "open_eligible": 5,
-    "updated_at": "2026-12-15T03:28:55.190475+00:00"
+    "open_eligible": 3,
+    "updated_at": "2026-12-15T03:43:52.029831+00:00"
   }
 }
