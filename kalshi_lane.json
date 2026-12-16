@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-16T03:57:47Z",
-  "scored": 374,
+  "updated_at": "2026-12-16T03:58:40Z",
+  "scored": 375,
   "won": 227,
-  "lost": 147,
-  "win_rate": 0.606951871657754,
-  "brier": 0.2382,
-  "log_loss": 0.6716,
+  "lost": 148,
+  "win_rate": 0.6053333333333333,
+  "brier": 0.2386,
+  "log_loss": 0.6723,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 346,
+      "scored": 347,
       "won": 208,
-      "lost": 138,
-      "win_rate": 0.6011560693641619,
-      "brier": 0.2393
+      "lost": 139,
+      "win_rate": 0.5994236311239193,
+      "brier": 0.2397
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4105,18 +4105,20 @@
       "result": "WON",
       "price": 0.695,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-15",
+      "game": "SA at CLE",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "CLE",
+      "prob": 0.6096,
+      "final": "CLE 113 \u00b7 SA 117",
+      "result": "LOST",
+      "price": 0.365,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "SA at CLE",
-      "pick": "CLE",
-      "prob": 0.6096,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.365,
-      "price_source": "reference"
-    },
     {
       "game": "DEN at POR",
       "pick": "POR",
@@ -4212,7 +4214,9 @@
       "pick": "NO",
       "prob": 0.5733,
       "stake": 50.0,
-      "status": "OPEN"
+      "status": "OPEN",
+      "price": 0.315,
+      "price_source": "reference"
     },
     {
       "game": "SAC at OKC",
@@ -8230,15 +8234,26 @@
       "price": 0.695,
       "price_source": "reference",
       "profit": 21.94
+    },
+    {
+      "date": "2026-12-15",
+      "game": "SA at CLE",
+      "pick": "CLE",
+      "prob": 0.6096,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.365,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -476.32,
+    "balance": -526.32,
     "total_won": 5973.68,
-    "total_lost": 6500.0,
-    "settled_count": 332,
-    "ref_priced_count": 332
+    "total_lost": 6550.0,
+    "settled_count": 333,
+    "ref_priced_count": 333
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -8256,6 +8271,6 @@
     "first_half_net": -58.92,
     "last_half_net": null,
     "open_eligible": 10,
-    "updated_at": "2026-12-16T03:58:23.061828+00:00"
+    "updated_at": "2026-12-16T03:59:15.457865+00:00"
   }
 }
