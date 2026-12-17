@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:43:12Z",
+  "updated_at": "2026-12-17T03:56:33Z",
   "scored": 386,
   "won": 231,
   "lost": 155,
@@ -4266,6 +4266,33 @@
       "status": "OPEN",
       "price": 0.555,
       "price_source": "reference"
+    },
+    {
+      "game": "POR at IND",
+      "pick": "POR",
+      "prob": 0.5408,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.56,
+      "price_source": "reference"
+    },
+    {
+      "game": "DAL at PHI",
+      "pick": "PHI",
+      "prob": 0.5528,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.695,
+      "price_source": "reference"
+    },
+    {
+      "game": "ATL at DEN",
+      "pick": "DEN",
+      "prob": 0.6387,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.665,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -8413,7 +8440,7 @@
     "control_per_bet": -7.5,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 2,
-    "updated_at": "2026-12-17T03:43:39.632604+00:00"
+    "open_eligible": 5,
+    "updated_at": "2026-12-17T03:56:59.820512+00:00"
   }
 }
