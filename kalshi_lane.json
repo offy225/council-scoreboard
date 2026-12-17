@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T03:58:05Z",
-  "scored": 387,
-  "won": 231,
+  "updated_at": "2026-12-17T04:12:59Z",
+  "scored": 388,
+  "won": 232,
   "lost": 156,
-  "win_rate": 0.5968992248062015,
-  "brier": 0.2395,
-  "log_loss": 0.6738,
+  "win_rate": 0.5979381443298969,
+  "brier": 0.239,
+  "log_loss": 0.6724,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 359,
-      "won": 212,
+      "scored": 360,
+      "won": 213,
       "lost": 147,
-      "win_rate": 0.5905292479108635,
-      "brier": 0.2406
+      "win_rate": 0.5916666666666667,
+      "brier": 0.24
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4248,18 +4248,20 @@
       "result": "WON",
       "price": 0.875,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-16",
+      "game": "MIL at HOU",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "HOU",
+      "prob": 0.8571,
+      "final": "HOU 122 \u00b7 MIL 111",
+      "result": "WON",
+      "price": 0.885,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "MIL at HOU",
-      "pick": "HOU",
-      "prob": 0.8571,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.885,
-      "price_source": "reference"
-    },
     {
       "game": "LAL at MIN",
       "pick": "MIN",
@@ -8428,32 +8430,43 @@
       "price": 0.875,
       "price_source": "reference",
       "profit": 7.14
+    },
+    {
+      "date": "2026-12-16",
+      "game": "MIL at HOU",
+      "pick": "HOU",
+      "prob": 0.8571,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.885,
+      "price_source": "reference",
+      "profit": 6.5
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -827.45,
-    "total_won": 6072.55,
+    "balance": -820.95,
+    "total_won": 6079.05,
     "total_lost": 6950.0,
-    "settled_count": 345,
-    "ref_priced_count": 345
+    "settled_count": 346,
+    "ref_priced_count": 346
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "57/50",
-    "scored": 57,
-    "won": 38,
+    "progress": "58/50",
+    "scored": 58,
+    "won": 39,
     "lost": 19,
-    "win_rate": 0.6667,
-    "net": 17.49,
-    "per_bet": 0.31,
-    "net_ex_top": -36.68,
-    "control_per_bet": -8.0,
+    "win_rate": 0.6724,
+    "net": 23.99,
+    "per_bet": 0.41,
+    "net_ex_top": -30.18,
+    "control_per_bet": -7.83,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 5,
-    "updated_at": "2026-12-17T03:58:31.775636+00:00"
+    "open_eligible": 4,
+    "updated_at": "2026-12-17T04:13:26.489429+00:00"
   }
 }
