@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-16T13:38:27Z",
-  "scored": 376,
-  "won": 227,
-  "lost": 149,
-  "win_rate": 0.6037234042553191,
-  "brier": 0.2387,
-  "log_loss": 0.6724,
+  "updated_at": "2026-12-17T02:28:41Z",
+  "scored": 379,
+  "won": 228,
+  "lost": 151,
+  "win_rate": 0.6015831134564644,
+  "brier": 0.2395,
+  "log_loss": 0.6742,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 348,
-      "won": 208,
-      "lost": 140,
-      "win_rate": 0.5977011494252874,
-      "brier": 0.2398
+      "scored": 351,
+      "won": 209,
+      "lost": 142,
+      "win_rate": 0.5954415954415955,
+      "brier": 0.2407
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4127,6 +4127,39 @@
       "result": "LOST",
       "price": 0.43,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-16",
+      "game": "LAC at CHA",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "LAC",
+      "prob": 0.5577,
+      "final": "CHA 109 \u00b7 LAC 86",
+      "result": "LOST",
+      "price": 0.42,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-16",
+      "game": "PHX at DET",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "DET",
+      "prob": 0.6976,
+      "final": "DET 108 \u00b7 PHX 120",
+      "result": "LOST",
+      "price": 0.64,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-16",
+      "game": "GS at IND",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "IND",
+      "prob": 0.5089,
+      "final": "IND 129 \u00b7 GS 106",
+      "result": "WON",
+      "price": 0.515,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
@@ -4137,33 +4170,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.825,
-      "price_source": "reference"
-    },
-    {
-      "game": "LAC at CHA",
-      "pick": "LAC",
-      "prob": 0.5577,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.42,
-      "price_source": "reference"
-    },
-    {
-      "game": "PHX at DET",
-      "pick": "DET",
-      "prob": 0.6976,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.64,
-      "price_source": "reference"
-    },
-    {
-      "game": "GS at IND",
-      "pick": "IND",
-      "prob": 0.5089,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.515,
       "price_source": "reference"
     },
     {
@@ -8258,32 +8264,65 @@
       "price": 0.43,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-16",
+      "game": "LAC at CHA",
+      "pick": "LAC",
+      "prob": 0.5577,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.42,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-16",
+      "game": "PHX at DET",
+      "pick": "DET",
+      "prob": 0.6976,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.64,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-16",
+      "game": "GS at IND",
+      "pick": "IND",
+      "prob": 0.5089,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.515,
+      "price_source": "reference",
+      "profit": 47.09
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -576.32,
-    "total_won": 5973.68,
-    "total_lost": 6600.0,
-    "settled_count": 334,
-    "ref_priced_count": 334
+    "balance": -629.23,
+    "total_won": 6020.77,
+    "total_lost": 6700.0,
+    "settled_count": 337,
+    "ref_priced_count": 337
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "passed_not_proven",
-    "progress": "50/50",
-    "scored": 50,
-    "won": 34,
-    "lost": 16,
-    "win_rate": 0.68,
-    "net": 68.62,
-    "per_bet": 1.37,
-    "net_ex_top": 14.45,
-    "control_per_bet": -5.82,
+    "progress": "52/50",
+    "scored": 52,
+    "won": 35,
+    "lost": 17,
+    "win_rate": 0.6731,
+    "net": 65.71,
+    "per_bet": 1.26,
+    "net_ex_top": 11.54,
+    "control_per_bet": -6.28,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 9,
-    "updated_at": "2026-12-16T13:38:51.448800+00:00"
+    "open_eligible": 7,
+    "updated_at": "2026-12-17T02:29:13.986108+00:00"
   }
 }
