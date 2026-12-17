@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T03:13:14Z",
-  "scored": 383,
-  "won": 230,
-  "lost": 153,
-  "win_rate": 0.6005221932114883,
-  "brier": 0.2393,
-  "log_loss": 0.6737,
+  "updated_at": "2026-12-17T03:28:52Z",
+  "scored": 385,
+  "won": 231,
+  "lost": 154,
+  "win_rate": 0.6,
+  "brier": 0.2389,
+  "log_loss": 0.6726,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 355,
-      "won": 211,
-      "lost": 144,
-      "win_rate": 0.5943661971830986,
-      "brier": 0.2405
+      "scored": 357,
+      "won": 212,
+      "lost": 145,
+      "win_rate": 0.5938375350140056,
+      "brier": 0.24
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4204,18 +4204,31 @@
       "result": "LOST",
       "price": 0.48,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-16",
       "game": "UTAH at CHI",
+      "model": "NBA v3.2 + PLATT",
       "pick": "UTAH",
       "prob": 0.5669,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "CHI 131 \u00b7 UTAH 96",
+      "result": "LOST",
       "price": 0.455,
       "price_source": "reference"
     },
+    {
+      "date": "2026-12-16",
+      "game": "SAC at OKC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "OKC",
+      "prob": 0.9066,
+      "final": "OKC 113 \u00b7 SAC 102",
+      "result": "WON",
+      "price": 0.875,
+      "price_source": "reference"
+    }
+  ],
+  "open_bets": [
     {
       "game": "MIA at MEM",
       "pick": "MIA",
@@ -4232,15 +4245,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.315,
-      "price_source": "reference"
-    },
-    {
-      "game": "SAC at OKC",
-      "pick": "OKC",
-      "prob": 0.9066,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.875,
       "price_source": "reference"
     },
     {
@@ -8349,32 +8353,54 @@
       "price": 0.48,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-16",
+      "game": "UTAH at CHI",
+      "pick": "UTAH",
+      "prob": 0.5669,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.455,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-16",
+      "game": "SAC at OKC",
+      "pick": "OKC",
+      "prob": 0.9066,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.875,
+      "price_source": "reference",
+      "profit": 7.14
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -684.59,
-    "total_won": 6065.41,
-    "total_lost": 6800.0,
-    "settled_count": 341,
-    "ref_priced_count": 341
+    "balance": -727.45,
+    "total_won": 6072.55,
+    "total_lost": 6850.0,
+    "settled_count": 343,
+    "ref_priced_count": 343
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "passed_not_proven",
-    "progress": "55/50",
-    "scored": 55,
-    "won": 37,
+    "progress": "56/50",
+    "scored": 56,
+    "won": 38,
     "lost": 18,
-    "win_rate": 0.6727,
-    "net": 60.35,
-    "per_bet": 1.1,
-    "net_ex_top": 6.18,
-    "control_per_bet": -6.65,
+    "win_rate": 0.6786,
+    "net": 67.49,
+    "per_bet": 1.21,
+    "net_ex_top": 13.32,
+    "control_per_bet": -7.0,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 4,
-    "updated_at": "2026-12-17T03:13:50.012210+00:00"
+    "open_eligible": 3,
+    "updated_at": "2026-12-17T03:29:46.721033+00:00"
   }
 }
