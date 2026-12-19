@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19T02:28:09Z",
-  "scored": 393,
-  "won": 234,
+  "updated_at": "2026-12-19T02:43:34Z",
+  "scored": 394,
+  "won": 235,
   "lost": 159,
-  "win_rate": 0.5954198473282443,
-  "brier": 0.2402,
-  "log_loss": 0.675,
+  "win_rate": 0.5964467005076142,
+  "brier": 0.2401,
+  "log_loss": 0.6747,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 365,
-      "won": 215,
+      "scored": 366,
+      "won": 216,
       "lost": 150,
-      "win_rate": 0.589041095890411,
-      "brier": 0.2414
+      "win_rate": 0.5901639344262295,
+      "brier": 0.2412
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4314,18 +4314,20 @@
       "result": "LOST",
       "price": 0.625,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-18",
+      "game": "NY at WSH",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "WSH",
+      "prob": 0.5733,
+      "final": "WSH 108 \u00b7 NY 105",
+      "result": "WON",
+      "price": 0.29,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "NY at WSH",
-      "pick": "WSH",
-      "prob": 0.5733,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.29,
-      "price_source": "reference"
-    },
     {
       "game": "GS at TOR",
       "pick": "TOR",
@@ -8614,15 +8616,26 @@
       "price": 0.625,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-18",
+      "game": "NY at WSH",
+      "pick": "WSH",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.29,
+      "price_source": "reference",
+      "profit": 122.41
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -909.72,
-    "total_won": 6140.28,
+    "balance": -787.31,
+    "total_won": 6262.69,
     "total_lost": 7100.0,
-    "settled_count": 351,
-    "ref_priced_count": 351
+    "settled_count": 352,
+    "ref_priced_count": 352
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -8636,10 +8649,10 @@
     "net": -64.78,
     "per_bet": -1.03,
     "net_ex_top": -118.95,
-    "control_per_bet": -8.37,
+    "control_per_bet": -6.96,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 7,
-    "updated_at": "2026-12-19T02:28:40.947765+00:00"
+    "updated_at": "2026-12-19T02:44:03.815460+00:00"
   }
 }
