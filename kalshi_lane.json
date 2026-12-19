@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19T02:58:31Z",
-  "scored": 396,
-  "won": 237,
+  "updated_at": "2026-12-19T03:13:25Z",
+  "scored": 398,
+  "won": 239,
   "lost": 159,
-  "win_rate": 0.5984848484848485,
-  "brier": 0.2393,
-  "log_loss": 0.673,
+  "win_rate": 0.6005025125628141,
+  "brier": 0.2386,
+  "log_loss": 0.6716,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 368,
-      "won": 218,
+      "scored": 370,
+      "won": 220,
       "lost": 150,
-      "win_rate": 0.592391304347826,
-      "brier": 0.2404
+      "win_rate": 0.5945945945945946,
+      "brier": 0.2396
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4347,27 +4347,31 @@
       "result": "WON",
       "price": 0.845,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-18",
       "game": "ORL at BKN",
+      "model": "NBA v3.2 + PLATT",
       "pick": "ORL",
       "prob": 0.7086,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "BKN 97 \u00b7 ORL 101",
+      "result": "WON",
       "price": 0.565,
       "price_source": "reference"
     },
     {
+      "date": "2026-12-18",
       "game": "CLE at DET",
+      "model": "NBA v3.2 + PLATT",
       "pick": "DET",
       "prob": 0.6474,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "DET 118 \u00b7 CLE 109",
+      "result": "WON",
       "price": 0.52,
       "price_source": "reference"
-    },
+    }
+  ],
+  "open_bets": [
     {
       "game": "LAC at MIA",
       "pick": "MIA",
@@ -8653,15 +8657,37 @@
       "price": 0.845,
       "price_source": "reference",
       "profit": 9.17
+    },
+    {
+      "date": "2026-12-18",
+      "game": "ORL at BKN",
+      "pick": "ORL",
+      "prob": 0.7086,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.565,
+      "price_source": "reference",
+      "profit": 38.5
+    },
+    {
+      "date": "2026-12-18",
+      "game": "CLE at DET",
+      "pick": "DET",
+      "prob": 0.6474,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.52,
+      "price_source": "reference",
+      "profit": 46.15
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -729.12,
-    "total_won": 6320.88,
+    "balance": -644.48,
+    "total_won": 6405.52,
     "total_lost": 7100.0,
-    "settled_count": 354,
-    "ref_priced_count": 354
+    "settled_count": 356,
+    "ref_priced_count": 356
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -8675,10 +8701,10 @@
     "net": -55.61,
     "per_bet": -0.87,
     "net_ex_top": -109.78,
-    "control_per_bet": -6.21,
+    "control_per_bet": -5.21,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 6,
-    "updated_at": "2026-12-19T02:58:59.582859+00:00"
+    "updated_at": "2026-12-19T03:13:54.648231+00:00"
   }
 }
