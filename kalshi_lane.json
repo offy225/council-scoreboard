@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-19T03:13:25Z",
-  "scored": 398,
-  "won": 239,
+  "updated_at": "2026-12-19T03:28:31Z",
+  "scored": 399,
+  "won": 240,
   "lost": 159,
-  "win_rate": 0.6005025125628141,
-  "brier": 0.2386,
-  "log_loss": 0.6716,
+  "win_rate": 0.6015037593984962,
+  "brier": 0.2383,
+  "log_loss": 0.671,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 370,
-      "won": 220,
+      "scored": 371,
+      "won": 221,
       "lost": 150,
-      "win_rate": 0.5945945945945946,
-      "brier": 0.2396
+      "win_rate": 0.5956873315363881,
+      "brier": 0.2393
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4369,6 +4369,17 @@
       "result": "WON",
       "price": 0.52,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-18",
+      "game": "HOU at MEM",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "HOU",
+      "prob": 0.6415,
+      "final": "MEM 104 \u00b7 HOU 131",
+      "result": "WON",
+      "price": 0.605,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
@@ -4379,15 +4390,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.79,
-      "price_source": "reference"
-    },
-    {
-      "game": "HOU at MEM",
-      "pick": "HOU",
-      "prob": 0.6415,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.605,
       "price_source": "reference"
     },
     {
@@ -8679,32 +8681,43 @@
       "price": 0.52,
       "price_source": "reference",
       "profit": 46.15
+    },
+    {
+      "date": "2026-12-18",
+      "game": "HOU at MEM",
+      "pick": "HOU",
+      "prob": 0.6415,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.605,
+      "price_source": "reference",
+      "profit": 32.64
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -644.48,
-    "total_won": 6405.52,
+    "balance": -611.83,
+    "total_won": 6438.17,
     "total_lost": 7100.0,
-    "settled_count": 356,
-    "ref_priced_count": 356
+    "settled_count": 357,
+    "ref_priced_count": 357
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "64/50",
-    "scored": 64,
-    "won": 42,
+    "progress": "65/50",
+    "scored": 65,
+    "won": 43,
     "lost": 22,
-    "win_rate": 0.6562,
-    "net": -55.61,
-    "per_bet": -0.87,
-    "net_ex_top": -109.78,
-    "control_per_bet": -5.21,
+    "win_rate": 0.6615,
+    "net": -22.97,
+    "per_bet": -0.35,
+    "net_ex_top": -77.14,
+    "control_per_bet": -4.82,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 6,
-    "updated_at": "2026-12-19T03:13:54.648231+00:00"
+    "open_eligible": 5,
+    "updated_at": "2026-12-19T03:28:59.998947+00:00"
   }
 }
