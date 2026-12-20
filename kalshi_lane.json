@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-20T23:13:37Z",
-  "scored": 410,
-  "won": 244,
+  "updated_at": "2026-12-20T23:28:18Z",
+  "scored": 411,
+  "won": 245,
   "lost": 166,
-  "win_rate": 0.5951219512195122,
+  "win_rate": 0.5961070559610706,
   "brier": 0.24,
   "log_loss": 0.6746,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 382,
-      "won": 225,
+      "scored": 383,
+      "won": 226,
       "lost": 157,
-      "win_rate": 0.5890052356020943,
+      "win_rate": 0.5900783289817232,
       "brier": 0.2411
     },
     {
@@ -4501,18 +4501,20 @@
       "result": "LOST",
       "price": 0.715,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-20",
+      "game": "PHX at MEM",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "PHX",
+      "prob": 0.5089,
+      "final": "MEM 96 \u00b7 PHX 105",
+      "result": "WON",
+      "price": 0.39,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "PHX at MEM",
-      "pick": "PHX",
-      "prob": 0.5089,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.39,
-      "price_source": "reference"
-    },
     {
       "game": "UTAH at CLE",
       "pick": "CLE",
@@ -8961,15 +8963,26 @@
       "price": 0.715,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-20",
+      "game": "PHX at MEM",
+      "pick": "PHX",
+      "prob": 0.5089,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.39,
+      "price_source": "reference",
+      "profit": 78.21
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -873.03,
-    "total_won": 6526.97,
+    "balance": -794.83,
+    "total_won": 6605.17,
     "total_lost": 7450.0,
-    "settled_count": 368,
-    "ref_priced_count": 368
+    "settled_count": 369,
+    "ref_priced_count": 369
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -8983,10 +8996,10 @@
     "net": -184.18,
     "per_bet": -2.49,
     "net_ex_top": -238.35,
-    "control_per_bet": -6.73,
+    "control_per_bet": -5.96,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 5,
-    "updated_at": "2026-12-20T23:14:19.152820+00:00"
+    "updated_at": "2026-12-20T23:28:57.964501+00:00"
   }
 }
