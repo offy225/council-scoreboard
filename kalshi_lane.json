@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-20T13:39:08Z",
-  "scored": 408,
+  "updated_at": "2026-12-20T22:43:26Z",
+  "scored": 409,
   "won": 244,
-  "lost": 164,
-  "win_rate": 0.5980392156862745,
-  "brier": 0.2394,
-  "log_loss": 0.6733,
+  "lost": 165,
+  "win_rate": 0.5965770171149144,
+  "brier": 0.2399,
+  "log_loss": 0.6742,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 380,
+      "scored": 381,
       "won": 225,
-      "lost": 155,
-      "win_rate": 0.5921052631578947,
-      "brier": 0.2405
+      "lost": 156,
+      "win_rate": 0.5905511811023622,
+      "brier": 0.2409
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4479,18 +4479,20 @@
       "result": "LOST",
       "price": 0.615,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-20",
+      "game": "WSH at BKN",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "WSH",
+      "prob": 0.648,
+      "final": "BKN 105 \u00b7 WSH 102",
+      "result": "LOST",
+      "price": 0.415,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "WSH at BKN",
-      "pick": "WSH",
-      "prob": 0.648,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.415,
-      "price_source": "reference"
-    },
     {
       "game": "HOU at TOR",
       "pick": "HOU",
@@ -8935,15 +8937,26 @@
       "price": 0.615,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-20",
+      "game": "WSH at BKN",
+      "pick": "WSH",
+      "prob": 0.648,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.415,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -773.03,
+    "balance": -823.03,
     "total_won": 6526.97,
-    "total_lost": 7350.0,
-    "settled_count": 366,
-    "ref_priced_count": 366
+    "total_lost": 7400.0,
+    "settled_count": 367,
+    "ref_priced_count": 367
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -8961,6 +8974,6 @@
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 6,
-    "updated_at": "2026-12-20T13:39:37.852236+00:00"
+    "updated_at": "2026-12-20T22:44:02.873820+00:00"
   }
 }
