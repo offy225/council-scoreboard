@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:28:21Z",
+  "updated_at": "2026-12-20T03:58:13Z",
   "scored": 407,
   "won": 244,
   "lost": 163,
@@ -4479,6 +4479,96 @@
       "status": "OPEN",
       "price": 0.615,
       "price_source": "reference"
+    },
+    {
+      "game": "WSH at BKN",
+      "pick": "WSH",
+      "prob": 0.648,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.415,
+      "price_source": "reference"
+    },
+    {
+      "game": "HOU at TOR",
+      "pick": "HOU",
+      "prob": 0.5641,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.715,
+      "price_source": "reference"
+    },
+    {
+      "game": "PHX at MEM",
+      "pick": "PHX",
+      "prob": 0.5089,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.39,
+      "price_source": "reference"
+    },
+    {
+      "game": "UTAH at CLE",
+      "pick": "CLE",
+      "prob": 0.6202,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.725,
+      "price_source": "reference"
+    },
+    {
+      "game": "SAC at MIA",
+      "pick": "MIA",
+      "prob": 0.802,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.845,
+      "price_source": "reference"
+    },
+    {
+      "game": "OKC at ATL",
+      "pick": "OKC",
+      "prob": 0.6218,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.535,
+      "price_source": "reference"
+    },
+    {
+      "game": "SA at NO",
+      "pick": "NO",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.205,
+      "price_source": "reference"
+    },
+    {
+      "game": "DET at BOS",
+      "pick": "BOS",
+      "prob": 0.6394,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.69,
+      "price_source": "reference"
+    },
+    {
+      "game": "GS at MIL",
+      "pick": "GS",
+      "prob": 0.6043,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.665,
+      "price_source": "reference"
+    },
+    {
+      "game": "IND at LAC",
+      "pick": "LAC",
+      "prob": 0.6807,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.4,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -8857,7 +8947,7 @@
     "control_per_bet": -5.5,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 1,
-    "updated_at": "2026-12-20T03:28:47.651362+00:00"
+    "open_eligible": 7,
+    "updated_at": "2026-12-20T03:58:42.249682+00:00"
   }
 }
