@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-21T04:13:13Z",
-  "scored": 417,
+  "updated_at": "2026-12-21T05:42:57Z",
+  "scored": 418,
   "won": 250,
-  "lost": 167,
-  "win_rate": 0.5995203836930456,
-  "brier": 0.2388,
-  "log_loss": 0.672,
+  "lost": 168,
+  "win_rate": 0.5980861244019139,
+  "brier": 0.2394,
+  "log_loss": 0.6732,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 389,
+      "scored": 390,
       "won": 231,
-      "lost": 158,
-      "win_rate": 0.5938303341902313,
-      "brier": 0.2398
+      "lost": 159,
+      "win_rate": 0.5923076923076923,
+      "brier": 0.2404
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4578,18 +4578,20 @@
       "result": "WON",
       "price": 0.665,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-20",
+      "game": "IND at LAC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "LAC",
+      "prob": 0.6807,
+      "final": "LAC 124 \u00b7 IND 132",
+      "result": "LOST",
+      "price": 0.4,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "IND at LAC",
-      "pick": "LAC",
-      "prob": 0.6807,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.4,
-      "price_source": "reference"
-    },
     {
       "game": "PHI at CHA",
       "pick": "CHA",
@@ -9142,15 +9144,26 @@
       "price": 0.665,
       "price_source": "reference",
       "profit": 25.19
+    },
+    {
+      "date": "2026-12-20",
+      "game": "IND at LAC",
+      "pick": "LAC",
+      "prob": 0.6807,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.4,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -725.58,
+    "balance": -775.58,
     "total_won": 6724.42,
-    "total_lost": 7500.0,
-    "settled_count": 375,
-    "ref_priced_count": 375
+    "total_lost": 7550.0,
+    "settled_count": 376,
+    "ref_priced_count": 376
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -9164,10 +9177,10 @@
     "net": -64.93,
     "per_bet": -0.82,
     "net_ex_top": -119.1,
-    "control_per_bet": -5.05,
+    "control_per_bet": -5.44,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 6,
-    "updated_at": "2026-12-21T04:13:48.332345+00:00"
+    "updated_at": "2026-12-21T05:43:22.043632+00:00"
   }
 }
