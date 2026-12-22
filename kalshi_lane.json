@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-22T03:28:11Z",
-  "scored": 425,
+  "updated_at": "2026-12-22T03:43:10Z",
+  "scored": 426,
   "won": 255,
-  "lost": 170,
-  "win_rate": 0.6,
-  "brier": 0.2387,
-  "log_loss": 0.6717,
+  "lost": 171,
+  "win_rate": 0.5985915492957746,
+  "brier": 0.2392,
+  "log_loss": 0.6727,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 397,
+      "scored": 398,
       "won": 236,
-      "lost": 161,
-      "win_rate": 0.5944584382871536,
-      "brier": 0.2397
+      "lost": 162,
+      "win_rate": 0.592964824120603,
+      "brier": 0.2402
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4647,6 +4647,17 @@
     },
     {
       "date": "2026-12-21",
+      "game": "PHX at MIN",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIN",
+      "prob": 0.66,
+      "final": "MIN 113 \u00b7 PHX 119",
+      "result": "LOST",
+      "price": 0.745,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-21",
       "game": "MEM at NO",
       "model": "NBA v3.2 + PLATT",
       "pick": "NO",
@@ -4669,15 +4680,6 @@
     }
   ],
   "open_bets": [
-    {
-      "game": "PHX at MIN",
-      "pick": "MIN",
-      "prob": 0.66,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.745,
-      "price_source": "reference"
-    },
     {
       "game": "IND at LAL",
       "pick": "LAL",
@@ -9227,6 +9229,17 @@
     },
     {
       "date": "2026-12-21",
+      "game": "PHX at MIN",
+      "pick": "MIN",
+      "prob": 0.66,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.745,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-21",
       "game": "MEM at NO",
       "pick": "NO",
       "prob": 0.5857,
@@ -9250,11 +9263,11 @@
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -739.7,
+    "balance": -789.7,
     "total_won": 6860.3,
-    "total_lost": 7650.0,
-    "settled_count": 383,
-    "ref_priced_count": 383
+    "total_lost": 7700.0,
+    "settled_count": 384,
+    "ref_priced_count": 384
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -9268,10 +9281,10 @@
     "net": -19.15,
     "per_bet": -0.23,
     "net_ex_top": -74.41,
-    "control_per_bet": -4.84,
+    "control_per_bet": -5.2,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 1,
-    "updated_at": "2026-12-22T03:28:41.599197+00:00"
+    "updated_at": "2026-12-22T03:43:46.183113+00:00"
   }
 }
