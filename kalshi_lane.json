@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:43:10Z",
+  "updated_at": "2026-12-22T03:58:23Z",
   "scored": 426,
   "won": 255,
   "lost": 171,
@@ -4697,6 +4697,33 @@
       "status": "OPEN",
       "price": 0.275,
       "price_source": "reference"
+    },
+    {
+      "game": "TOR at WSH",
+      "pick": "TOR",
+      "prob": 0.5125,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.505,
+      "price_source": "reference"
+    },
+    {
+      "game": "DET at OKC",
+      "pick": "OKC",
+      "prob": 0.6758,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.52,
+      "price_source": "reference"
+    },
+    {
+      "game": "DAL at GS",
+      "pick": "GS",
+      "prob": 0.5818,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.565,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -9284,7 +9311,7 @@
     "control_per_bet": -5.2,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 1,
-    "updated_at": "2026-12-22T03:43:46.183113+00:00"
+    "open_eligible": 2,
+    "updated_at": "2026-12-22T03:58:57.292091+00:00"
   }
 }
