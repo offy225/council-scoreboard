@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-22T13:40:36Z",
-  "scored": 428,
+  "updated_at": "2026-12-23T02:43:36Z",
+  "scored": 429,
   "won": 256,
-  "lost": 172,
-  "win_rate": 0.5981308411214953,
+  "lost": 173,
+  "win_rate": 0.5967365967365967,
   "brier": 0.2389,
-  "log_loss": 0.672,
+  "log_loss": 0.6721,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 400,
+      "scored": 401,
       "won": 237,
-      "lost": 163,
-      "win_rate": 0.5925,
-      "brier": 0.2398
+      "lost": 164,
+      "win_rate": 0.5910224438902744,
+      "brier": 0.2399
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4699,18 +4699,20 @@
       "result": "LOST",
       "price": 0.275,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-22",
+      "game": "TOR at WSH",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "TOR",
+      "prob": 0.5125,
+      "final": "WSH 109 \u00b7 TOR 102",
+      "result": "LOST",
+      "price": 0.505,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "TOR at WSH",
-      "pick": "TOR",
-      "prob": 0.5125,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.505,
-      "price_source": "reference"
-    },
     {
       "game": "DET at OKC",
       "pick": "OKC",
@@ -9312,15 +9314,26 @@
       "price": 0.275,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-22",
+      "game": "TOR at WSH",
+      "pick": "TOR",
+      "prob": 0.5125,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.505,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -826.81,
+    "balance": -876.81,
     "total_won": 6873.19,
-    "total_lost": 7750.0,
-    "settled_count": 386,
-    "ref_priced_count": 386
+    "total_lost": 7800.0,
+    "settled_count": 387,
+    "ref_priced_count": 387
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -9338,6 +9351,6 @@
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 1,
-    "updated_at": "2026-12-22T13:41:02.199223+00:00"
+    "updated_at": "2026-12-23T02:44:01.305318+00:00"
   }
 }
