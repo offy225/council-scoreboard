@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T02:43:36Z",
-  "scored": 429,
+  "updated_at": "2026-12-23T03:43:26Z",
+  "scored": 430,
   "won": 256,
-  "lost": 173,
-  "win_rate": 0.5967365967365967,
-  "brier": 0.2389,
-  "log_loss": 0.6721,
+  "lost": 174,
+  "win_rate": 0.5953488372093023,
+  "brier": 0.2394,
+  "log_loss": 0.6731,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 401,
+      "scored": 402,
       "won": 237,
-      "lost": 164,
-      "win_rate": 0.5910224438902744,
-      "brier": 0.2399
+      "lost": 165,
+      "win_rate": 0.5895522388059702,
+      "brier": 0.2404
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4710,18 +4710,20 @@
       "result": "LOST",
       "price": 0.505,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-22",
+      "game": "DET at OKC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "OKC",
+      "prob": 0.6758,
+      "final": "OKC 117 \u00b7 DET 127",
+      "result": "LOST",
+      "price": 0.52,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "DET at OKC",
-      "pick": "OKC",
-      "prob": 0.6758,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.52,
-      "price_source": "reference"
-    },
     {
       "game": "DAL at GS",
       "pick": "GS",
@@ -9325,15 +9327,26 @@
       "price": 0.505,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-22",
+      "game": "DET at OKC",
+      "pick": "OKC",
+      "prob": 0.6758,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.52,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -876.81,
+    "balance": -926.81,
     "total_won": 6873.19,
-    "total_lost": 7800.0,
-    "settled_count": 387,
-    "ref_priced_count": 387
+    "total_lost": 7850.0,
+    "settled_count": 388,
+    "ref_priced_count": 388
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -9351,6 +9364,6 @@
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 1,
-    "updated_at": "2026-12-23T02:44:01.305318+00:00"
+    "updated_at": "2026-12-23T03:43:50.559777+00:00"
   }
 }
