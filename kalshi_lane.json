@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-24T02:42:54Z",
-  "scored": 434,
+  "updated_at": "2026-12-24T02:58:14Z",
+  "scored": 435,
   "won": 257,
-  "lost": 177,
-  "win_rate": 0.5921658986175116,
-  "brier": 0.24,
-  "log_loss": 0.6743,
+  "lost": 178,
+  "win_rate": 0.5908045977011495,
+  "brier": 0.2407,
+  "log_loss": 0.6757,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 406,
+      "scored": 407,
       "won": 238,
-      "lost": 168,
-      "win_rate": 0.5862068965517241,
-      "brier": 0.2411
+      "lost": 169,
+      "win_rate": 0.5847665847665847,
+      "brier": 0.2417
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4765,6 +4765,17 @@
       "result": "WON",
       "price": 0.725,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-23",
+      "game": "CHI at MIA",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIA",
+      "prob": 0.7167,
+      "final": "MIA 110 \u00b7 CHI 143",
+      "result": "LOST",
+      "price": 0.745,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
@@ -4784,15 +4795,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.825,
-      "price_source": "reference"
-    },
-    {
-      "game": "CHI at MIA",
-      "pick": "MIA",
-      "prob": 0.7167,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.745,
       "price_source": "reference"
     },
     {
@@ -9525,32 +9527,43 @@
       "price": 0.725,
       "price_source": "reference",
       "profit": 18.97
+    },
+    {
+      "date": "2026-12-23",
+      "game": "CHI at MIA",
+      "pick": "MIA",
+      "prob": 0.7167,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.745,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1057.85,
+    "balance": -1107.85,
     "total_won": 6892.15,
-    "total_lost": 8000.0,
-    "settled_count": 392,
-    "ref_priced_count": 392
+    "total_lost": 8050.0,
+    "settled_count": 393,
+    "ref_priced_count": 393
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "89/50",
-    "scored": 89,
+    "progress": "90/50",
+    "scored": 90,
     "won": 58,
-    "lost": 31,
-    "win_rate": 0.6517,
-    "net": -137.29,
-    "per_bet": -1.54,
-    "net_ex_top": -192.55,
-    "control_per_bet": -6.9,
+    "lost": 32,
+    "win_rate": 0.6444,
+    "net": -187.29,
+    "per_bet": -2.08,
+    "net_ex_top": -242.55,
+    "control_per_bet": -7.23,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 9,
-    "updated_at": "2026-12-24T02:43:21.565023+00:00"
+    "open_eligible": 8,
+    "updated_at": "2026-12-24T02:58:38.424689+00:00"
   }
 }
