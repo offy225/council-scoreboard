@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-24T03:13:01Z",
-  "scored": 438,
-  "won": 259,
+  "updated_at": "2026-12-24T03:28:23Z",
+  "scored": 440,
+  "won": 261,
   "lost": 179,
-  "win_rate": 0.591324200913242,
-  "brier": 0.2403,
-  "log_loss": 0.6749,
+  "win_rate": 0.5931818181818181,
+  "brier": 0.2396,
+  "log_loss": 0.6735,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 410,
-      "won": 240,
+      "scored": 412,
+      "won": 242,
       "lost": 170,
-      "win_rate": 0.5853658536585366,
-      "brier": 0.2413
+      "win_rate": 0.587378640776699,
+      "brier": 0.2406
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4768,6 +4768,17 @@
     },
     {
       "date": "2026-12-23",
+      "game": "POR at BOS",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "BOS",
+      "prob": 0.7366,
+      "final": "BOS 107 \u00b7 POR 104",
+      "result": "WON",
+      "price": 0.785,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-23",
       "game": "SA at BKN",
       "model": "NBA v3.2 + PLATT",
       "pick": "SA",
@@ -4809,18 +4820,20 @@
       "result": "WON",
       "price": 0.675,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-23",
+      "game": "OKC at NO",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "OKC",
+      "prob": 0.6686,
+      "final": "NO 98 \u00b7 OKC 108",
+      "result": "WON",
+      "price": 0.515,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "POR at BOS",
-      "pick": "BOS",
-      "prob": 0.7366,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.785,
-      "price_source": "reference"
-    },
     {
       "game": "TOR at MEM",
       "pick": "TOR",
@@ -4837,15 +4850,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.795,
-      "price_source": "reference"
-    },
-    {
-      "game": "OKC at NO",
-      "pick": "OKC",
-      "prob": 0.6686,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.515,
       "price_source": "reference"
     },
     {
@@ -9536,6 +9540,17 @@
     },
     {
       "date": "2026-12-23",
+      "game": "POR at BOS",
+      "pick": "BOS",
+      "prob": 0.7366,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.785,
+      "price_source": "reference",
+      "profit": 13.69
+    },
+    {
+      "date": "2026-12-23",
       "game": "SA at BKN",
       "pick": "SA",
       "prob": 0.6497,
@@ -9577,32 +9592,43 @@
       "price": 0.675,
       "price_source": "reference",
       "profit": 24.07
+    },
+    {
+      "date": "2026-12-23",
+      "game": "OKC at NO",
+      "pick": "OKC",
+      "prob": 0.6686,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.515,
+      "price_source": "reference",
+      "profit": 47.09
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1123.16,
-    "total_won": 6926.84,
+    "balance": -1062.38,
+    "total_won": 6987.62,
     "total_lost": 8100.0,
-    "settled_count": 396,
-    "ref_priced_count": 396
+    "settled_count": 398,
+    "ref_priced_count": 398
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "93/50",
-    "scored": 93,
-    "won": 60,
+    "progress": "94/50",
+    "scored": 94,
+    "won": 61,
     "lost": 33,
-    "win_rate": 0.6452,
-    "net": -202.61,
-    "per_bet": -2.18,
-    "net_ex_top": -257.87,
-    "control_per_bet": -7.18,
+    "win_rate": 0.6489,
+    "net": -188.92,
+    "per_bet": -2.01,
+    "net_ex_top": -244.18,
+    "control_per_bet": -6.64,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 5,
-    "updated_at": "2026-12-24T03:13:27.772808+00:00"
+    "open_eligible": 4,
+    "updated_at": "2026-12-24T03:28:45.120090+00:00"
   }
 }
