@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-24T02:58:14Z",
-  "scored": 435,
-  "won": 257,
-  "lost": 178,
-  "win_rate": 0.5908045977011495,
-  "brier": 0.2407,
-  "log_loss": 0.6757,
+  "updated_at": "2026-12-24T03:13:01Z",
+  "scored": 438,
+  "won": 259,
+  "lost": 179,
+  "win_rate": 0.591324200913242,
+  "brier": 0.2403,
+  "log_loss": 0.6749,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 407,
-      "won": 238,
-      "lost": 169,
-      "win_rate": 0.5847665847665847,
-      "brier": 0.2417
+      "scored": 410,
+      "won": 240,
+      "lost": 170,
+      "win_rate": 0.5853658536585366,
+      "brier": 0.2413
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4768,6 +4768,17 @@
     },
     {
       "date": "2026-12-23",
+      "game": "SA at BKN",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "SA",
+      "prob": 0.6497,
+      "final": "BKN 90 \u00b7 SA 94",
+      "result": "WON",
+      "price": 0.825,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-23",
       "game": "CHI at MIA",
       "model": "NBA v3.2 + PLATT",
       "pick": "MIA",
@@ -4775,6 +4786,28 @@
       "final": "MIA 110 \u00b7 CHI 143",
       "result": "LOST",
       "price": 0.745,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-23",
+      "game": "UTAH at NY",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "NY",
+      "prob": 0.5733,
+      "final": "NY 114 \u00b7 UTAH 127",
+      "result": "LOST",
+      "price": 0.73,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-23",
+      "game": "HOU at PHI",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "HOU",
+      "prob": 0.6621,
+      "final": "PHI 97 \u00b7 HOU 124",
+      "result": "WON",
+      "price": 0.675,
       "price_source": "reference"
     }
   ],
@@ -4786,33 +4819,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.785,
-      "price_source": "reference"
-    },
-    {
-      "game": "SA at BKN",
-      "pick": "SA",
-      "prob": 0.6497,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.825,
-      "price_source": "reference"
-    },
-    {
-      "game": "UTAH at NY",
-      "pick": "NY",
-      "prob": 0.5733,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.73,
-      "price_source": "reference"
-    },
-    {
-      "game": "HOU at PHI",
-      "pick": "HOU",
-      "prob": 0.6621,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.675,
       "price_source": "reference"
     },
     {
@@ -9530,6 +9536,17 @@
     },
     {
       "date": "2026-12-23",
+      "game": "SA at BKN",
+      "pick": "SA",
+      "prob": 0.6497,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.825,
+      "price_source": "reference",
+      "profit": 10.61
+    },
+    {
+      "date": "2026-12-23",
       "game": "CHI at MIA",
       "pick": "MIA",
       "prob": 0.7167,
@@ -9538,32 +9555,54 @@
       "price": 0.745,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-23",
+      "game": "UTAH at NY",
+      "pick": "NY",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.73,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-23",
+      "game": "HOU at PHI",
+      "pick": "HOU",
+      "prob": 0.6621,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.675,
+      "price_source": "reference",
+      "profit": 24.07
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1107.85,
-    "total_won": 6892.15,
-    "total_lost": 8050.0,
-    "settled_count": 393,
-    "ref_priced_count": 393
+    "balance": -1123.16,
+    "total_won": 6926.84,
+    "total_lost": 8100.0,
+    "settled_count": 396,
+    "ref_priced_count": 396
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "90/50",
-    "scored": 90,
-    "won": 58,
-    "lost": 32,
-    "win_rate": 0.6444,
-    "net": -187.29,
-    "per_bet": -2.08,
-    "net_ex_top": -242.55,
-    "control_per_bet": -7.23,
+    "progress": "93/50",
+    "scored": 93,
+    "won": 60,
+    "lost": 33,
+    "win_rate": 0.6452,
+    "net": -202.61,
+    "per_bet": -2.18,
+    "net_ex_top": -257.87,
+    "control_per_bet": -7.18,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 8,
-    "updated_at": "2026-12-24T02:58:38.424689+00:00"
+    "open_eligible": 5,
+    "updated_at": "2026-12-24T03:13:27.772808+00:00"
   }
 }
