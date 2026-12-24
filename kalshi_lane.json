@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-24T05:45:08Z",
-  "scored": 445,
-  "won": 263,
+  "updated_at": "2026-12-24T06:13:04Z",
+  "scored": 446,
+  "won": 264,
   "lost": 182,
-  "win_rate": 0.5910112359550562,
-  "brier": 0.2398,
-  "log_loss": 0.6737,
+  "win_rate": 0.5919282511210763,
+  "brier": 0.2395,
+  "log_loss": 0.6732,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 417,
-      "won": 244,
+      "scored": 418,
+      "won": 245,
       "lost": 173,
-      "win_rate": 0.5851318944844125,
-      "brier": 0.2408
+      "win_rate": 0.5861244019138756,
+      "brier": 0.2405
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4886,19 +4886,20 @@
       "result": "WON",
       "price": 0.675,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-23",
       "game": "GS at LAC",
+      "model": "NBA v3.2 + PLATT",
       "pick": "LAC",
       "prob": 0.6251,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "LAC 114 \u00b7 GS 109",
+      "result": "WON",
       "price": 0.395,
       "price_source": "reference"
     }
   ],
+  "open_bets": [],
   "settled_bets": [
     {
       "date": "2026-10-16",
@@ -9668,15 +9669,26 @@
       "price": 0.675,
       "price_source": "reference",
       "profit": 24.07
+    },
+    {
+      "date": "2026-12-23",
+      "game": "GS at LAC",
+      "pick": "LAC",
+      "prob": 0.6251,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.395,
+      "price_source": "reference",
+      "profit": 76.58
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1175.42,
-    "total_won": 7024.58,
+    "balance": -1098.83,
+    "total_won": 7101.17,
     "total_lost": 8250.0,
-    "settled_count": 403,
-    "ref_priced_count": 403
+    "settled_count": 404,
+    "ref_priced_count": 404
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -9690,10 +9702,10 @@
     "net": -251.96,
     "per_bet": -2.57,
     "net_ex_top": -307.22,
-    "control_per_bet": -7.19,
+    "control_per_bet": -6.62,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 0,
-    "updated_at": "2026-12-24T05:45:29.462415+00:00"
+    "updated_at": "2026-12-24T06:13:28.557165+00:00"
   }
 }
