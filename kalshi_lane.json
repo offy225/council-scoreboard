@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-25T13:38:35Z",
-  "scored": 446,
+  "updated_at": "2026-12-25T19:58:41Z",
+  "scored": 447,
   "won": 264,
-  "lost": 182,
-  "win_rate": 0.5919282511210763,
-  "brier": 0.2395,
-  "log_loss": 0.6732,
+  "lost": 183,
+  "win_rate": 0.5906040268456376,
+  "brier": 0.2397,
+  "log_loss": 0.6736,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 418,
+      "scored": 419,
       "won": 245,
-      "lost": 173,
-      "win_rate": 0.5861244019138756,
-      "brier": 0.2405
+      "lost": 174,
+      "win_rate": 0.5847255369928401,
+      "brier": 0.2407
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -4897,18 +4897,20 @@
       "result": "WON",
       "price": 0.395,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-25",
+      "game": "SA at NY",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "NY",
+      "prob": 0.5733,
+      "final": "NY 91 \u00b7 SA 93",
+      "result": "LOST",
+      "price": 0.35,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "SA at NY",
-      "pick": "NY",
-      "prob": 0.5733,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.35,
-      "price_source": "reference"
-    },
     {
       "game": "MIA at BOS",
       "pick": "BOS",
@@ -9726,15 +9728,26 @@
       "price": 0.395,
       "price_source": "reference",
       "profit": 76.58
+    },
+    {
+      "date": "2026-12-25",
+      "game": "SA at NY",
+      "pick": "NY",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.35,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1098.83,
+    "balance": -1148.83,
     "total_won": 7101.17,
-    "total_lost": 8250.0,
-    "settled_count": 404,
-    "ref_priced_count": 404
+    "total_lost": 8300.0,
+    "settled_count": 405,
+    "ref_priced_count": 405
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -9752,6 +9765,6 @@
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 2,
-    "updated_at": "2026-12-25T13:39:06.646040+00:00"
+    "updated_at": "2026-12-25T19:59:03.617452+00:00"
   }
 }
