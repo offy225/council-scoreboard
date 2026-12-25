@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:38:03Z",
+  "updated_at": "2026-12-25T03:58:59Z",
   "scored": 446,
   "won": 264,
   "lost": 182,
@@ -4899,7 +4899,53 @@
       "price_source": "reference"
     }
   ],
-  "open_bets": [],
+  "open_bets": [
+    {
+      "game": "SA at NY",
+      "pick": "NY",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.35,
+      "price_source": "reference"
+    },
+    {
+      "game": "MIA at BOS",
+      "pick": "BOS",
+      "prob": 0.6558,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.675,
+      "price_source": "reference"
+    },
+    {
+      "game": "PHI at LAL",
+      "pick": "LAL",
+      "prob": 0.6901,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.505,
+      "price_source": "reference"
+    },
+    {
+      "game": "OKC at MIN",
+      "pick": "OKC",
+      "prob": 0.5379,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.355,
+      "price_source": "reference"
+    },
+    {
+      "game": "DEN at GS",
+      "pick": "DEN",
+      "prob": 0.5483,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.635,
+      "price_source": "reference"
+    }
+  ],
   "settled_bets": [
     {
       "date": "2026-10-16",
@@ -9705,7 +9751,7 @@
     "control_per_bet": -6.62,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 0,
-    "updated_at": "2026-12-24T13:38:26.625699+00:00"
+    "open_eligible": 2,
+    "updated_at": "2026-12-25T03:59:20.319138+00:00"
   }
 }
