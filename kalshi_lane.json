@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:43:16Z",
+  "updated_at": "2026-12-26T04:00:18Z",
   "scored": 450,
   "won": 266,
   "lost": 184,
@@ -4952,6 +4952,78 @@
       "status": "OPEN",
       "price": 0.635,
       "price_source": "reference"
+    },
+    {
+      "game": "POR at WSH",
+      "pick": "WSH",
+      "prob": 0.5306,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.315,
+      "price_source": "reference"
+    },
+    {
+      "game": "CHA at ATL",
+      "pick": "ATL",
+      "prob": 0.6067,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.635,
+      "price_source": "reference"
+    },
+    {
+      "game": "IND at UTAH",
+      "pick": "UTAH",
+      "prob": 0.5991,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.405,
+      "price_source": "reference"
+    },
+    {
+      "game": "NO at BKN",
+      "pick": "NO",
+      "prob": 0.635,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.435,
+      "price_source": "reference"
+    },
+    {
+      "game": "TOR at ORL",
+      "pick": "ORL",
+      "prob": 0.5414,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.595,
+      "price_source": "reference"
+    },
+    {
+      "game": "DET at CHI",
+      "pick": "DET",
+      "prob": 0.6827,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.61,
+      "price_source": "reference"
+    },
+    {
+      "game": "PHX at DAL",
+      "pick": "DAL",
+      "prob": 0.5001,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.605,
+      "price_source": "reference"
+    },
+    {
+      "game": "MEM at LAC",
+      "pick": "LAC",
+      "prob": 0.5985,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.255,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -9803,7 +9875,7 @@
     "control_per_bet": -6.34,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 1,
-    "updated_at": "2026-12-26T03:43:42.169512+00:00"
+    "open_eligible": 5,
+    "updated_at": "2026-12-26T04:00:43.233009+00:00"
   }
 }
