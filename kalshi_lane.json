@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-26T13:38:53Z",
-  "scored": 451,
-  "won": 267,
+  "updated_at": "2026-12-26T20:43:22Z",
+  "scored": 452,
+  "won": 268,
   "lost": 184,
-  "win_rate": 0.5920177383592018,
-  "brier": 0.2399,
-  "log_loss": 0.6739,
+  "win_rate": 0.5929203539823009,
+  "brier": 0.2398,
+  "log_loss": 0.6738,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 423,
-      "won": 248,
+      "scored": 424,
+      "won": 249,
       "lost": 175,
-      "win_rate": 0.5862884160756501,
+      "win_rate": 0.5872641509433962,
       "brier": 0.2408
     },
     {
@@ -4952,18 +4952,20 @@
       "result": "WON",
       "price": 0.635,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-26",
+      "game": "POR at WSH",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "WSH",
+      "prob": 0.5306,
+      "final": "WSH 123 \u00b7 POR 113",
+      "result": "WON",
+      "price": 0.315,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "POR at WSH",
-      "pick": "WSH",
-      "prob": 0.5306,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.315,
-      "price_source": "reference"
-    },
     {
       "game": "CHA at ATL",
       "pick": "ATL",
@@ -9863,15 +9865,26 @@
       "price": 0.635,
       "price_source": "reference",
       "profit": 28.74
+    },
+    {
+      "date": "2026-12-26",
+      "game": "POR at WSH",
+      "pick": "WSH",
+      "prob": 0.5306,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.315,
+      "price_source": "reference",
+      "profit": 108.73
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1055.17,
-    "total_won": 7244.83,
+    "balance": -946.44,
+    "total_won": 7353.56,
     "total_lost": 8350.0,
-    "settled_count": 409,
-    "ref_priced_count": 409
+    "settled_count": 410,
+    "ref_priced_count": 410
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -9889,6 +9902,6 @@
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 4,
-    "updated_at": "2026-12-26T13:39:15.182367+00:00"
+    "updated_at": "2026-12-26T20:43:44.700459+00:00"
   }
 }
