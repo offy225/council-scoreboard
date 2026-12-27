@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:43:32Z",
+  "updated_at": "2026-12-27T03:59:00Z",
   "scored": 458,
   "won": 271,
   "lost": 187,
@@ -5040,6 +5040,114 @@
       "status": "OPEN",
       "price": 0.255,
       "price_source": "reference"
+    },
+    {
+      "game": "OKC at HOU",
+      "pick": "HOU",
+      "prob": 0.5579,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.875,
+      "price_source": "reference"
+    },
+    {
+      "game": "WSH at CLE",
+      "pick": "CLE",
+      "prob": 0.6222,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.815,
+      "price_source": "reference"
+    },
+    {
+      "game": "CHA at MIA",
+      "pick": "MIA",
+      "prob": 0.6285,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.775,
+      "price_source": "reference"
+    },
+    {
+      "game": "BKN at NY",
+      "pick": "NY",
+      "prob": 0.7009,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.815,
+      "price_source": "reference"
+    },
+    {
+      "game": "MIL at ORL",
+      "pick": "ORL",
+      "prob": 0.7361,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.735,
+      "price_source": "reference"
+    },
+    {
+      "game": "UTAH at SAC",
+      "pick": "UTAH",
+      "prob": 0.6588,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.565,
+      "price_source": "reference"
+    },
+    {
+      "game": "POR at DET",
+      "pick": "DET",
+      "prob": 0.6665,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.585,
+      "price_source": "reference"
+    },
+    {
+      "game": "ATL at SA",
+      "pick": "ATL",
+      "prob": 0.5066,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.325,
+      "price_source": "reference"
+    },
+    {
+      "game": "IND at DEN",
+      "pick": "DEN",
+      "prob": 0.7363,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.775,
+      "price_source": "reference"
+    },
+    {
+      "game": "MIN at GS",
+      "pick": "MIN",
+      "prob": 0.5894,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.535,
+      "price_source": "reference"
+    },
+    {
+      "game": "PHI at LAC",
+      "pick": "LAC",
+      "prob": 0.6102,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.245,
+      "price_source": "reference"
+    },
+    {
+      "game": "MEM at LAL",
+      "pick": "LAL",
+      "prob": 0.6759,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.555,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -9979,7 +10087,7 @@
     "control_per_bet": -5.47,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 0,
-    "updated_at": "2026-12-27T03:43:55.315692+00:00"
+    "open_eligible": 9,
+    "updated_at": "2026-12-27T03:59:22.616602+00:00"
   }
 }
