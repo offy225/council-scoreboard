@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-27T01:58:01Z",
-  "scored": 455,
-  "won": 268,
+  "updated_at": "2026-12-27T02:28:37Z",
+  "scored": 456,
+  "won": 269,
   "lost": 187,
-  "win_rate": 0.589010989010989,
+  "win_rate": 0.5899122807017544,
   "brier": 0.2407,
-  "log_loss": 0.6756,
+  "log_loss": 0.6755,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 427,
-      "won": 249,
+      "scored": 428,
+      "won": 250,
       "lost": 178,
-      "win_rate": 0.5831381733021077,
+      "win_rate": 0.5841121495327103,
       "brier": 0.2417
     },
     {
@@ -4996,18 +4996,20 @@
       "result": "LOST",
       "price": 0.435,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-26",
+      "game": "TOR at ORL",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "ORL",
+      "prob": 0.5414,
+      "final": "ORL 94 \u00b7 TOR 84",
+      "result": "WON",
+      "price": 0.595,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "TOR at ORL",
-      "pick": "ORL",
-      "prob": 0.5414,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.595,
-      "price_source": "reference"
-    },
     {
       "game": "DET at CHI",
       "pick": "DET",
@@ -9915,32 +9917,43 @@
       "price": 0.435,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-26",
+      "game": "TOR at ORL",
+      "pick": "ORL",
+      "prob": 0.5414,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.595,
+      "price_source": "reference",
+      "profit": 34.03
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1096.44,
-    "total_won": 7353.56,
+    "balance": -1062.41,
+    "total_won": 7387.59,
     "total_lost": 8500.0,
-    "settled_count": 413,
-    "ref_priced_count": 413
+    "settled_count": 414,
+    "ref_priced_count": 414
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "101/50",
-    "scored": 101,
-    "won": 65,
+    "progress": "102/50",
+    "scored": 102,
+    "won": 66,
     "lost": 36,
-    "win_rate": 0.6436,
-    "net": -249.15,
-    "per_bet": -2.47,
-    "net_ex_top": -304.41,
-    "control_per_bet": -6.21,
+    "win_rate": 0.6471,
+    "net": -215.12,
+    "per_bet": -2.11,
+    "net_ex_top": -270.38,
+    "control_per_bet": -5.95,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 3,
-    "updated_at": "2026-12-27T01:58:25.019997+00:00"
+    "open_eligible": 2,
+    "updated_at": "2026-12-27T02:29:00.091857+00:00"
   }
 }
