@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-28T03:28:04Z",
-  "scored": 468,
+  "updated_at": "2026-12-28T04:01:11Z",
+  "scored": 469,
   "won": 277,
-  "lost": 191,
-  "win_rate": 0.5918803418803419,
-  "brier": 0.2393,
-  "log_loss": 0.6726,
+  "lost": 192,
+  "win_rate": 0.5906183368869936,
+  "brier": 0.2396,
+  "log_loss": 0.6731,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 440,
+      "scored": 441,
       "won": 258,
-      "lost": 182,
-      "win_rate": 0.5863636363636363,
-      "brier": 0.2402
+      "lost": 183,
+      "win_rate": 0.5850340136054422,
+      "brier": 0.2405
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -5139,18 +5139,20 @@
       "result": "WON",
       "price": 0.775,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-27",
+      "game": "MIN at GS",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIN",
+      "prob": 0.5894,
+      "final": "GS 105 \u00b7 MIN 104",
+      "result": "LOST",
+      "price": 0.535,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "MIN at GS",
-      "pick": "MIN",
-      "prob": 0.5894,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.535,
-      "price_source": "reference"
-    },
     {
       "game": "PHI at LAC",
       "pick": "LAC",
@@ -5167,6 +5169,42 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.555,
+      "price_source": "reference"
+    },
+    {
+      "game": "NO at TOR",
+      "pick": "TOR",
+      "prob": 0.6033,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.66,
+      "price_source": "reference"
+    },
+    {
+      "game": "CLE at BOS",
+      "pick": "BOS",
+      "prob": 0.7278,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.765,
+      "price_source": "reference"
+    },
+    {
+      "game": "GS at PHX",
+      "pick": "PHX",
+      "prob": 0.5738,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.665,
+      "price_source": "reference"
+    },
+    {
+      "game": "MIN at DEN",
+      "pick": "DEN",
+      "prob": 0.5661,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.59,
       "price_source": "reference"
     }
   ],
@@ -10192,32 +10230,43 @@
       "price": 0.775,
       "price_source": "reference",
       "profit": 14.52
+    },
+    {
+      "date": "2026-12-27",
+      "game": "MIN at GS",
+      "pick": "MIN",
+      "prob": 0.5894,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.535,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1068.59,
+    "balance": -1118.59,
     "total_won": 7581.41,
-    "total_lost": 8700.0,
-    "settled_count": 426,
-    "ref_priced_count": 426
+    "total_lost": 8750.0,
+    "settled_count": 427,
+    "ref_priced_count": 427
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "112/50",
-    "scored": 112,
+    "progress": "113/50",
+    "scored": 113,
     "won": 74,
-    "lost": 38,
-    "win_rate": 0.6607,
-    "net": -121.29,
-    "per_bet": -1.08,
-    "net_ex_top": -176.55,
-    "control_per_bet": -5.56,
+    "lost": 39,
+    "win_rate": 0.6549,
+    "net": -171.29,
+    "per_bet": -1.52,
+    "net_ex_top": -226.55,
+    "control_per_bet": -5.83,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 1,
-    "updated_at": "2026-12-28T03:28:28.759854+00:00"
+    "open_eligible": 4,
+    "updated_at": "2026-12-28T04:01:37.060698+00:00"
   }
 }
