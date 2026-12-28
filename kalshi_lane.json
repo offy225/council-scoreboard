@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-28T01:28:20Z",
-  "scored": 462,
-  "won": 273,
-  "lost": 189,
-  "win_rate": 0.5909090909090909,
-  "brier": 0.2402,
-  "log_loss": 0.6745,
+  "updated_at": "2026-12-28T01:43:19Z",
+  "scored": 465,
+  "won": 275,
+  "lost": 190,
+  "win_rate": 0.5913978494623656,
+  "brier": 0.2399,
+  "log_loss": 0.6739,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 434,
-      "won": 254,
-      "lost": 180,
-      "win_rate": 0.5852534562211982,
-      "brier": 0.2412
+      "scored": 437,
+      "won": 256,
+      "lost": 181,
+      "win_rate": 0.585812356979405,
+      "brier": 0.2409
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -5065,6 +5065,28 @@
     },
     {
       "date": "2026-12-27",
+      "game": "CHA at MIA",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIA",
+      "prob": 0.6285,
+      "final": "MIA 123 \u00b7 CHA 129",
+      "result": "LOST",
+      "price": 0.775,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-27",
+      "game": "BKN at NY",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "NY",
+      "prob": 0.7009,
+      "final": "NY 115 \u00b7 BKN 106",
+      "result": "WON",
+      "price": 0.815,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-27",
       "game": "MIL at ORL",
       "model": "NBA v3.2 + PLATT",
       "pick": "ORL",
@@ -5073,36 +5095,20 @@
       "result": "WON",
       "price": 0.735,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-27",
+      "game": "UTAH at SAC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "UTAH",
+      "prob": 0.6588,
+      "final": "SAC 117 \u00b7 UTAH 122",
+      "result": "WON",
+      "price": 0.565,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "CHA at MIA",
-      "pick": "MIA",
-      "prob": 0.6285,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.775,
-      "price_source": "reference"
-    },
-    {
-      "game": "BKN at NY",
-      "pick": "NY",
-      "prob": 0.7009,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.815,
-      "price_source": "reference"
-    },
-    {
-      "game": "UTAH at SAC",
-      "pick": "UTAH",
-      "prob": 0.6588,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.565,
-      "price_source": "reference"
-    },
     {
       "game": "POR at DET",
       "pick": "DET",
@@ -10106,6 +10112,28 @@
     },
     {
       "date": "2026-12-27",
+      "game": "CHA at MIA",
+      "pick": "MIA",
+      "prob": 0.6285,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.775,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-27",
+      "game": "BKN at NY",
+      "pick": "NY",
+      "prob": 0.7009,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.815,
+      "price_source": "reference",
+      "profit": 11.35
+    },
+    {
+      "date": "2026-12-27",
       "game": "MIL at ORL",
       "pick": "ORL",
       "prob": 0.7361,
@@ -10114,32 +10142,43 @@
       "price": 0.735,
       "price_source": "reference",
       "profit": 18.03
+    },
+    {
+      "date": "2026-12-27",
+      "game": "UTAH at SAC",
+      "pick": "UTAH",
+      "prob": 0.6588,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.565,
+      "price_source": "reference",
+      "profit": 38.5
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1068.42,
-    "total_won": 7481.58,
-    "total_lost": 8600.0,
-    "settled_count": 420,
-    "ref_priced_count": 420
+    "balance": -1068.58,
+    "total_won": 7531.42,
+    "total_lost": 8650.0,
+    "settled_count": 423,
+    "ref_priced_count": 423
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "107/50",
-    "scored": 107,
-    "won": 70,
-    "lost": 37,
-    "win_rate": 0.6542,
-    "net": -171.13,
-    "per_bet": -1.6,
-    "net_ex_top": -226.39,
-    "control_per_bet": -5.77,
+    "progress": "110/50",
+    "scored": 110,
+    "won": 72,
+    "lost": 38,
+    "win_rate": 0.6545,
+    "net": -171.28,
+    "per_bet": -1.56,
+    "net_ex_top": -226.54,
+    "control_per_bet": -5.66,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 6,
-    "updated_at": "2026-12-28T01:28:48.008990+00:00"
+    "open_eligible": 3,
+    "updated_at": "2026-12-28T01:43:49.812563+00:00"
   }
 }
