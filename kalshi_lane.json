@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:44:17Z",
+  "updated_at": "2026-12-29T03:58:05Z",
   "scored": 473,
   "won": 280,
   "lost": 193,
@@ -5214,6 +5214,87 @@
       "status": "OPEN",
       "price": 0.59,
       "price_source": "reference"
+    },
+    {
+      "game": "CHI at ATL",
+      "pick": "ATL",
+      "prob": 0.6361,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.63,
+      "price_source": "reference"
+    },
+    {
+      "game": "ORL at CHA",
+      "pick": "CHA",
+      "prob": 0.5321,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.485,
+      "price_source": "reference"
+    },
+    {
+      "game": "LAC at IND",
+      "pick": "LAC",
+      "prob": 0.5176,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.295,
+      "price_source": "reference"
+    },
+    {
+      "game": "MIA at DAL",
+      "pick": "MIA",
+      "prob": 0.5625,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.52,
+      "price_source": "reference"
+    },
+    {
+      "game": "SA at MEM",
+      "pick": "MEM",
+      "prob": 0.5561,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.365,
+      "price_source": "reference"
+    },
+    {
+      "game": "MIL at OKC",
+      "pick": "OKC",
+      "prob": 0.9008,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.825,
+      "price_source": "reference"
+    },
+    {
+      "game": "BKN at POR",
+      "pick": "POR",
+      "prob": 0.7275,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.665,
+      "price_source": "reference"
+    },
+    {
+      "game": "PHI at SAC",
+      "pick": "PHI",
+      "prob": 0.6674,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.725,
+      "price_source": "reference"
+    },
+    {
+      "game": "HOU at LAL",
+      "pick": "HOU",
+      "prob": 0.5351,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.51,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -10318,7 +10399,7 @@
     "control_per_bet": -5.51,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 2,
-    "updated_at": "2026-12-29T03:44:40.607946+00:00"
+    "open_eligible": 9,
+    "updated_at": "2026-12-29T03:58:26.878086+00:00"
   }
 }
