@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-30T03:28:24Z",
-  "scored": 480,
+  "updated_at": "2026-12-30T03:58:15Z",
+  "scored": 481,
   "won": 284,
-  "lost": 196,
-  "win_rate": 0.5916666666666667,
-  "brier": 0.2386,
-  "log_loss": 0.6708,
+  "lost": 197,
+  "win_rate": 0.5904365904365905,
+  "brier": 0.2387,
+  "log_loss": 0.6711,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 452,
+      "scored": 453,
       "won": 265,
-      "lost": 187,
-      "win_rate": 0.5862831858407079,
-      "brier": 0.2394
+      "lost": 188,
+      "win_rate": 0.5849889624724062,
+      "brier": 0.2396
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -5252,6 +5252,17 @@
     },
     {
       "date": "2026-12-29",
+      "game": "MIA at DAL",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MIA",
+      "prob": 0.5625,
+      "final": "DAL 115 \u00b7 MIA 99",
+      "result": "LOST",
+      "price": 0.52,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-29",
       "game": "SA at MEM",
       "model": "NBA v3.2 + PLATT",
       "pick": "MEM",
@@ -5274,15 +5285,6 @@
     }
   ],
   "open_bets": [
-    {
-      "game": "MIA at DAL",
-      "pick": "MIA",
-      "prob": 0.5625,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.52,
-      "price_source": "reference"
-    },
     {
       "game": "BKN at POR",
       "pick": "POR",
@@ -5308,6 +5310,60 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.51,
+      "price_source": "reference"
+    },
+    {
+      "game": "NO at DET",
+      "pick": "DET",
+      "prob": 0.704,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.77,
+      "price_source": "reference"
+    },
+    {
+      "game": "WSH at TOR",
+      "pick": "TOR",
+      "prob": 0.6046,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.735,
+      "price_source": "reference"
+    },
+    {
+      "game": "BOS at CHI",
+      "pick": "BOS",
+      "prob": 0.7876,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.825,
+      "price_source": "reference"
+    },
+    {
+      "game": "PHI at PHX",
+      "pick": "PHX",
+      "prob": 0.5682,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.585,
+      "price_source": "reference"
+    },
+    {
+      "game": "NY at UTAH",
+      "pick": "UTAH",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.355,
+      "price_source": "reference"
+    },
+    {
+      "game": "HOU at GS",
+      "pick": "HOU",
+      "prob": 0.6254,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.745,
       "price_source": "reference"
     }
   ],
@@ -10446,6 +10502,17 @@
     },
     {
       "date": "2026-12-29",
+      "game": "MIA at DAL",
+      "pick": "MIA",
+      "prob": 0.5625,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.52,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-29",
       "game": "SA at MEM",
       "pick": "MEM",
       "prob": 0.5561,
@@ -10469,28 +10536,28 @@
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1119.13,
+    "balance": -1169.13,
     "total_won": 7780.87,
-    "total_lost": 8950.0,
-    "settled_count": 438,
-    "ref_priced_count": 438
+    "total_lost": 9000.0,
+    "settled_count": 439,
+    "ref_priced_count": 439
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "120/50",
-    "scored": 120,
+    "progress": "121/50",
+    "scored": 121,
     "won": 80,
-    "lost": 40,
-    "win_rate": 0.6667,
-    "net": -61.91,
-    "per_bet": -0.52,
-    "net_ex_top": -117.17,
-    "control_per_bet": -5.47,
+    "lost": 41,
+    "win_rate": 0.6612,
+    "net": -111.91,
+    "per_bet": -0.92,
+    "net_ex_top": -167.17,
+    "control_per_bet": -5.72,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 4,
-    "updated_at": "2026-12-30T03:28:53.656612+00:00"
+    "open_eligible": 6,
+    "updated_at": "2026-12-30T03:58:45.465919+00:00"
   }
 }
