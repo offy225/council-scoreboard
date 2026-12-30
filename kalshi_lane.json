@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-29T13:38:14Z",
-  "scored": 475,
-  "won": 281,
-  "lost": 194,
-  "win_rate": 0.5915789473684211,
-  "brier": 0.2391,
-  "log_loss": 0.6721,
+  "updated_at": "2026-12-30T02:43:08Z",
+  "scored": 478,
+  "won": 283,
+  "lost": 195,
+  "win_rate": 0.5920502092050209,
+  "brier": 0.2389,
+  "log_loss": 0.6716,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 447,
-      "won": 262,
-      "lost": 185,
-      "win_rate": 0.5861297539149888,
-      "brier": 0.24
+      "scored": 450,
+      "won": 264,
+      "lost": 186,
+      "win_rate": 0.5866666666666667,
+      "brier": 0.2397
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -5216,36 +5216,42 @@
       "result": "LOST",
       "price": 0.59,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-29",
       "game": "CHI at ATL",
+      "model": "NBA v3.2 + PLATT",
       "pick": "ATL",
       "prob": 0.6361,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "ATL 112 \u00b7 CHI 111",
+      "result": "WON",
       "price": 0.63,
       "price_source": "reference"
     },
     {
+      "date": "2026-12-29",
       "game": "ORL at CHA",
+      "model": "NBA v3.2 + PLATT",
       "pick": "CHA",
       "prob": 0.5321,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "CHA 102 \u00b7 ORL 79",
+      "result": "WON",
       "price": 0.485,
       "price_source": "reference"
     },
     {
+      "date": "2026-12-29",
       "game": "LAC at IND",
+      "model": "NBA v3.2 + PLATT",
       "pick": "LAC",
       "prob": 0.5176,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "IND 120 \u00b7 LAC 118",
+      "result": "LOST",
       "price": 0.295,
       "price_source": "reference"
-    },
+    }
+  ],
+  "open_bets": [
     {
       "game": "MIA at DAL",
       "pick": "MIA",
@@ -10400,32 +10406,65 @@
       "price": 0.59,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-29",
+      "game": "CHI at ATL",
+      "pick": "ATL",
+      "prob": 0.6361,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.63,
+      "price_source": "reference",
+      "profit": 29.37
+    },
+    {
+      "date": "2026-12-29",
+      "game": "ORL at CHA",
+      "pick": "CHA",
+      "prob": 0.5321,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.485,
+      "price_source": "reference",
+      "profit": 53.09
+    },
+    {
+      "date": "2026-12-29",
+      "game": "LAC at IND",
+      "pick": "LAC",
+      "prob": 0.5176,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.295,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1112.2,
-    "total_won": 7687.8,
-    "total_lost": 8850.0,
-    "settled_count": 433,
-    "ref_priced_count": 433
+    "balance": -1079.74,
+    "total_won": 7770.26,
+    "total_lost": 8900.0,
+    "settled_count": 436,
+    "ref_priced_count": 436
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "117/50",
-    "scored": 117,
-    "won": 77,
+    "progress": "119/50",
+    "scored": 119,
+    "won": 79,
     "lost": 40,
-    "win_rate": 0.6581,
-    "net": -154.98,
-    "per_bet": -1.32,
-    "net_ex_top": -210.24,
-    "control_per_bet": -5.59,
+    "win_rate": 0.6639,
+    "net": -72.52,
+    "per_bet": -0.61,
+    "net_ex_top": -127.78,
+    "control_per_bet": -5.31,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 7,
-    "updated_at": "2026-12-29T13:38:38.156596+00:00"
+    "open_eligible": 5,
+    "updated_at": "2026-12-30T02:43:34.147156+00:00"
   }
 }
