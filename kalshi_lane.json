@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-30T02:43:08Z",
-  "scored": 478,
-  "won": 283,
-  "lost": 195,
-  "win_rate": 0.5920502092050209,
-  "brier": 0.2389,
-  "log_loss": 0.6716,
+  "updated_at": "2026-12-30T03:28:24Z",
+  "scored": 480,
+  "won": 284,
+  "lost": 196,
+  "win_rate": 0.5916666666666667,
+  "brier": 0.2386,
+  "log_loss": 0.6708,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 450,
-      "won": 264,
-      "lost": 186,
-      "win_rate": 0.5866666666666667,
-      "brier": 0.2397
+      "scored": 452,
+      "won": 265,
+      "lost": 187,
+      "win_rate": 0.5862831858407079,
+      "brier": 0.2394
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -5249,6 +5249,28 @@
       "result": "LOST",
       "price": 0.295,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-29",
+      "game": "SA at MEM",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "MEM",
+      "prob": 0.5561,
+      "final": "MEM 104 \u00b7 SA 123",
+      "result": "LOST",
+      "price": 0.365,
+      "price_source": "reference"
+    },
+    {
+      "date": "2026-12-29",
+      "game": "MIL at OKC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "OKC",
+      "prob": 0.9008,
+      "final": "OKC 116 \u00b7 MIL 104",
+      "result": "WON",
+      "price": 0.825,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
@@ -5259,24 +5281,6 @@
       "stake": 50.0,
       "status": "OPEN",
       "price": 0.52,
-      "price_source": "reference"
-    },
-    {
-      "game": "SA at MEM",
-      "pick": "MEM",
-      "prob": 0.5561,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.365,
-      "price_source": "reference"
-    },
-    {
-      "game": "MIL at OKC",
-      "pick": "OKC",
-      "prob": 0.9008,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.825,
       "price_source": "reference"
     },
     {
@@ -10439,32 +10443,54 @@
       "price": 0.295,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-29",
+      "game": "SA at MEM",
+      "pick": "MEM",
+      "prob": 0.5561,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.365,
+      "price_source": "reference",
+      "profit": -50.0
+    },
+    {
+      "date": "2026-12-29",
+      "game": "MIL at OKC",
+      "pick": "OKC",
+      "prob": 0.9008,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.825,
+      "price_source": "reference",
+      "profit": 10.61
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1079.74,
-    "total_won": 7770.26,
-    "total_lost": 8900.0,
-    "settled_count": 436,
-    "ref_priced_count": 436
+    "balance": -1119.13,
+    "total_won": 7780.87,
+    "total_lost": 8950.0,
+    "settled_count": 438,
+    "ref_priced_count": 438
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "119/50",
-    "scored": 119,
-    "won": 79,
+    "progress": "120/50",
+    "scored": 120,
+    "won": 80,
     "lost": 40,
-    "win_rate": 0.6639,
-    "net": -72.52,
-    "per_bet": -0.61,
-    "net_ex_top": -127.78,
-    "control_per_bet": -5.31,
+    "win_rate": 0.6667,
+    "net": -61.91,
+    "per_bet": -0.52,
+    "net_ex_top": -117.17,
+    "control_per_bet": -5.47,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 5,
-    "updated_at": "2026-12-30T02:43:34.147156+00:00"
+    "open_eligible": 4,
+    "updated_at": "2026-12-30T03:28:53.656612+00:00"
   }
 }
