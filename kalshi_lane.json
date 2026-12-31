@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-31T20:43:10Z",
-  "scored": 491,
-  "won": 290,
+  "updated_at": "2026-12-31T22:28:08Z",
+  "scored": 494,
+  "won": 293,
   "lost": 201,
-  "win_rate": 0.5906313645621182,
-  "brier": 0.238,
-  "log_loss": 0.6694,
+  "win_rate": 0.5931174089068826,
+  "brier": 0.2375,
+  "log_loss": 0.6685,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 463,
-      "won": 271,
+      "scored": 466,
+      "won": 274,
       "lost": 192,
-      "win_rate": 0.5853131749460043,
-      "brier": 0.2388
+      "win_rate": 0.5879828326180258,
+      "brier": 0.2383
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -5392,36 +5392,42 @@
       "result": "LOST",
       "price": 0.225,
       "price_source": "reference"
-    }
-  ],
-  "open_bets": [
+    },
     {
+      "date": "2026-12-31",
       "game": "MIL at ATL",
+      "model": "NBA v3.2 + PLATT",
       "pick": "ATL",
       "prob": 0.7482,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "ATL 128 \u00b7 MIL 111",
+      "result": "WON",
       "price": 0.795,
       "price_source": "reference"
     },
     {
+      "date": "2026-12-31",
       "game": "LAC at CLE",
+      "model": "NBA v3.2 + PLATT",
       "pick": "CLE",
       "prob": 0.5739,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "CLE 135 \u00b7 LAC 123",
+      "result": "WON",
       "price": 0.815,
       "price_source": "reference"
     },
     {
+      "date": "2026-12-31",
       "game": "ORL at IND",
+      "model": "NBA v3.2 + PLATT",
       "pick": "ORL",
       "prob": 0.5083,
-      "stake": 50.0,
-      "status": "OPEN",
+      "final": "IND 110 \u00b7 ORL 135",
+      "result": "WON",
       "price": 0.435,
       "price_source": "reference"
-    },
+    }
+  ],
+  "open_bets": [
     {
       "game": "DEN at MIN",
       "pick": "MIN",
@@ -10743,32 +10749,65 @@
       "price": 0.225,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-31",
+      "game": "MIL at ATL",
+      "pick": "ATL",
+      "prob": 0.7482,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.795,
+      "price_source": "reference",
+      "profit": 12.89
+    },
+    {
+      "date": "2026-12-31",
+      "game": "LAC at CLE",
+      "pick": "CLE",
+      "prob": 0.5739,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.815,
+      "price_source": "reference",
+      "profit": 11.35
+    },
+    {
+      "date": "2026-12-31",
+      "game": "ORL at IND",
+      "pick": "ORL",
+      "prob": 0.5083,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.435,
+      "price_source": "reference",
+      "profit": 64.94
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1245.94,
-    "total_won": 7904.06,
+    "balance": -1156.75,
+    "total_won": 7993.25,
     "total_lost": 9200.0,
-    "settled_count": 449,
-    "ref_priced_count": 449
+    "settled_count": 452,
+    "ref_priced_count": 452
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "127/50",
-    "scored": 127,
-    "won": 85,
+    "progress": "130/50",
+    "scored": 130,
+    "won": 88,
     "lost": 42,
-    "win_rate": 0.6693,
-    "net": -74.17,
-    "per_bet": -0.58,
-    "net_ex_top": -129.43,
-    "control_per_bet": -5.59,
+    "win_rate": 0.6769,
+    "net": 15.01,
+    "per_bet": 0.12,
+    "net_ex_top": -49.93,
+    "control_per_bet": -5.27,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 6,
-    "updated_at": "2026-12-31T20:43:49.114008+00:00"
+    "open_eligible": 3,
+    "updated_at": "2026-12-31T22:28:35.309129+00:00"
   }
 }
