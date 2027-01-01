@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:43:02Z",
+  "updated_at": "2027-01-01T03:57:52Z",
   "scored": 498,
   "won": 296,
   "lost": 202,
@@ -5480,6 +5480,60 @@
       "status": "OPEN",
       "price": 0.455,
       "price_source": "reference"
+    },
+    {
+      "game": "SA at WSH",
+      "pick": "WSH",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.145,
+      "price_source": "reference"
+    },
+    {
+      "game": "ORL at DET",
+      "pick": "DET",
+      "prob": 0.6616,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.66,
+      "price_source": "reference"
+    },
+    {
+      "game": "LAC at TOR",
+      "pick": "TOR",
+      "prob": 0.5516,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.735,
+      "price_source": "reference"
+    },
+    {
+      "game": "PHI at MIL",
+      "pick": "PHI",
+      "prob": 0.6403,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.825,
+      "price_source": "reference"
+    },
+    {
+      "game": "DAL at HOU",
+      "pick": "HOU",
+      "prob": 0.7505,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.875,
+      "price_source": "reference"
+    },
+    {
+      "game": "BOS at UTAH",
+      "pick": "BOS",
+      "prob": 0.7048,
+      "stake": 50.0,
+      "status": "OPEN",
+      "price": 0.735,
+      "price_source": "reference"
     }
   ],
   "settled_bets": [
@@ -10859,7 +10913,7 @@
     "control_per_bet": -4.99,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 0,
-    "updated_at": "2027-01-01T03:43:25.209888+00:00"
+    "open_eligible": 5,
+    "updated_at": "2027-01-01T03:58:14.347407+00:00"
   }
 }
