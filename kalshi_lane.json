@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-31T23:42:48Z",
-  "scored": 495,
-  "won": 293,
+  "updated_at": "2027-01-01T01:28:04Z",
+  "scored": 496,
+  "won": 294,
   "lost": 202,
-  "win_rate": 0.591919191919192,
-  "brier": 0.2377,
-  "log_loss": 0.6687,
+  "win_rate": 0.592741935483871,
+  "brier": 0.2376,
+  "log_loss": 0.6686,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 467,
-      "won": 274,
+      "scored": 468,
+      "won": 275,
       "lost": 193,
-      "win_rate": 0.5867237687366167,
+      "win_rate": 0.5876068376068376,
       "brier": 0.2384
     },
     {
@@ -5436,18 +5436,20 @@
       "result": "LOST",
       "price": 0.465,
       "price_source": "reference"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "BKN at SAC",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "BKN",
+      "prob": 0.5365,
+      "final": "SAC 105 \u00b7 BKN 129",
+      "result": "WON",
+      "price": 0.625,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "BKN at SAC",
-      "pick": "BKN",
-      "prob": 0.5365,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.625,
-      "price_source": "reference"
-    },
     {
       "game": "LAL at NO",
       "pick": "LAL",
@@ -10795,32 +10797,43 @@
       "price": 0.465,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2026-12-31",
+      "game": "BKN at SAC",
+      "pick": "BKN",
+      "prob": 0.5365,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.625,
+      "price_source": "reference",
+      "profit": 30.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1206.75,
-    "total_won": 7993.25,
+    "balance": -1176.75,
+    "total_won": 8023.25,
     "total_lost": 9250.0,
-    "settled_count": 453,
-    "ref_priced_count": 453
+    "settled_count": 454,
+    "ref_priced_count": 454
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "131/50",
-    "scored": 131,
-    "won": 88,
+    "progress": "132/50",
+    "scored": 132,
+    "won": 89,
     "lost": 43,
-    "win_rate": 0.6718,
-    "net": -34.99,
-    "per_bet": -0.27,
-    "net_ex_top": -99.93,
-    "control_per_bet": -5.5,
+    "win_rate": 0.6742,
+    "net": -4.99,
+    "per_bet": -0.04,
+    "net_ex_top": -69.93,
+    "control_per_bet": -5.32,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 2,
-    "updated_at": "2026-12-31T23:43:10.147895+00:00"
+    "open_eligible": 1,
+    "updated_at": "2027-01-01T01:28:28.339475+00:00"
   }
 }
