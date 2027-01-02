@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-02T03:57:49Z",
-  "scored": 504,
-  "won": 300,
+  "updated_at": "2027-01-02T04:57:53Z",
+  "scored": 505,
+  "won": 301,
   "lost": 204,
-  "win_rate": 0.5952380952380952,
-  "brier": 0.2374,
-  "log_loss": 0.6683,
+  "win_rate": 0.596039603960396,
+  "brier": 0.2371,
+  "log_loss": 0.6677,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 476,
-      "won": 281,
+      "scored": 477,
+      "won": 282,
       "lost": 195,
-      "win_rate": 0.5903361344537815,
-      "brier": 0.2382
+      "win_rate": 0.5911949685534591,
+      "brier": 0.2378
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -5535,18 +5535,20 @@
       "result": "LOST",
       "price": 0.875,
       "price_source": "reference"
+    },
+    {
+      "date": "2027-01-01",
+      "game": "BOS at UTAH",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "BOS",
+      "prob": 0.7048,
+      "final": "UTAH 107 \u00b7 BOS 121",
+      "result": "WON",
+      "price": 0.735,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "BOS at UTAH",
-      "pick": "BOS",
-      "prob": 0.7048,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.735,
-      "price_source": "reference"
-    },
     {
       "game": "CLE at CHA",
       "pick": "CHA",
@@ -11056,32 +11058,43 @@
       "price": 0.875,
       "price_source": "reference",
       "profit": -50.0
+    },
+    {
+      "date": "2027-01-01",
+      "game": "BOS at UTAH",
+      "pick": "BOS",
+      "prob": 0.7048,
+      "stake": 50.0,
+      "result": "WON",
+      "price": 0.735,
+      "price_source": "reference",
+      "profit": 18.03
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1109.14,
-    "total_won": 8190.86,
+    "balance": -1091.11,
+    "total_won": 8208.89,
     "total_lost": 9350.0,
-    "settled_count": 462,
-    "ref_priced_count": 462
+    "settled_count": 463,
+    "ref_priced_count": 463
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
     "rule": "v3.2 pick only when edge < 0.10 (edge = pick_prob - pick_price)",
     "status": "failed",
-    "progress": "137/50",
-    "scored": 137,
-    "won": 93,
+    "progress": "138/50",
+    "scored": 138,
+    "won": 94,
     "lost": 44,
-    "win_rate": 0.6788,
-    "net": 9.29,
-    "per_bet": 0.07,
-    "net_ex_top": -55.65,
-    "control_per_bet": -4.78,
+    "win_rate": 0.6812,
+    "net": 27.32,
+    "per_bet": 0.2,
+    "net_ex_top": -37.62,
+    "control_per_bet": -4.66,
     "first_half_net": -58.92,
     "last_half_net": 127.54,
-    "open_eligible": 10,
-    "updated_at": "2027-01-02T03:58:03.323390+00:00"
+    "open_eligible": 9,
+    "updated_at": "2027-01-02T04:58:07.840740+00:00"
   }
 }
