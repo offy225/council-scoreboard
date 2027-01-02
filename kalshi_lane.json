@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-01T04:42:52Z",
-  "scored": 499,
+  "updated_at": "2027-01-02T00:28:01Z",
+  "scored": 500,
   "won": 297,
-  "lost": 202,
-  "win_rate": 0.5951903807615231,
-  "brier": 0.2371,
-  "log_loss": 0.6676,
+  "lost": 203,
+  "win_rate": 0.594,
+  "brier": 0.2373,
+  "log_loss": 0.668,
   "gate_target": 200,
   "models": [
     {
       "name": "NBA v3.2 + PLATT",
-      "scored": 471,
+      "scored": 472,
       "won": 278,
-      "lost": 193,
-      "win_rate": 0.5902335456475584,
-      "brier": 0.2378
+      "lost": 194,
+      "win_rate": 0.5889830508474576,
+      "brier": 0.238
     },
     {
       "name": "NBA v3.1 + PLATT",
@@ -5480,18 +5480,20 @@
       "result": "WON",
       "price": 0.455,
       "price_source": "reference"
+    },
+    {
+      "date": "2027-01-01",
+      "game": "SA at WSH",
+      "model": "NBA v3.2 + PLATT",
+      "pick": "WSH",
+      "prob": 0.5733,
+      "final": "WSH 101 \u00b7 SA 120",
+      "result": "LOST",
+      "price": 0.145,
+      "price_source": "reference"
     }
   ],
   "open_bets": [
-    {
-      "game": "SA at WSH",
-      "pick": "WSH",
-      "prob": 0.5733,
-      "stake": 50.0,
-      "status": "OPEN",
-      "price": 0.145,
-      "price_source": "reference"
-    },
     {
       "game": "ORL at DET",
       "pick": "DET",
@@ -10901,15 +10903,26 @@
       "price": 0.455,
       "price_source": "reference",
       "profit": 59.89
+    },
+    {
+      "date": "2027-01-01",
+      "game": "SA at WSH",
+      "pick": "WSH",
+      "prob": 0.5733,
+      "stake": 50.0,
+      "result": "LOST",
+      "price": 0.145,
+      "price_source": "reference",
+      "profit": -50.0
     }
   ],
   "wallet": {
     "start": 50.0,
-    "balance": -1063.53,
+    "balance": -1113.53,
     "total_won": 8136.47,
-    "total_lost": 9250.0,
-    "settled_count": 457,
-    "ref_priced_count": 457
+    "total_lost": 9300.0,
+    "settled_count": 458,
+    "ref_priced_count": 458
   },
   "challenger_edge10": {
     "exam": "plugg-challenger-edge10-20261125",
@@ -10927,6 +10940,6 @@
     "first_half_net": -58.92,
     "last_half_net": 127.54,
     "open_eligible": 5,
-    "updated_at": "2027-01-01T04:43:14.461203+00:00"
+    "updated_at": "2027-01-02T00:28:24.066423+00:00"
   }
 }
